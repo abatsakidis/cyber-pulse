@@ -1,5 +1,60 @@
 [
   {
+    "id": "0add5707c43a7771",
+    "source": "Cyber Security News",
+    "title": "OpenSSH Dropped Ed25519 as Default Key and Upgraded to ECDSA P-384 Curve",
+    "description": "OpenSSH developers changed the project’s development branch on December 3, 2026, so ssh-keygen creates an ECDSA key using the NIST P-384 curve when users run it without options. The upstream commit replaces Ed25519 as the default key type and raises the default ECDSA key size from 256 to 384 bits. The change has not yet shipped in a stable OpenSSH release. Ed25519 is not being removed. Existing keys are not rewritten or invalidated, and users can still generate new ones explicitly with ssh-keygen -t ed25519 . The change matters most for scripts and setup guides that run ssh-keygen without spec",
+    "link": "https://cybersecuritynews.com/openssh-ecdsa-p-384-default-key/",
+    "date": "2026-12-07T01:40:19+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/OpenSSH-ECDSA-P-384-default-key.webp",
+    "category": "General Security",
+    "hot": false
+  },
+  {
+    "id": "76eb68235d2eba37",
+    "source": "Security Affairs",
+    "title": "Transnet declares force majeure after cyber incident disrupts South African ports",
+    "description": "Transnet declares force majeure after malware disrupts five South African container terminals, forcing NAVIS system isolation. Transnet Port Terminals (TPT) has declared force majeure after a cyber incident hit one of its core systems, and the effects reach all five of its container terminals in South Africa. Reuters says the state-owned logistics operator made the declaration on Sunday after a cybersecurity incident “led to the precautionary isolation of one of its terminal operating systems”. “The company had detected malicious ⁠software on one of ​its operating systems on Friday.” Reuters s",
+    "link": "https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html",
+    "date": "2026-12-07T00:12:57+00:00",
+    "image": "https://securityaffairs.com/wp-content/uploads/2026/12/immagine.jpg",
+    "category": "Ransomware",
+    "hot": true
+  },
+  {
+    "id": "d249ac93d237597d",
+    "source": "Help Net Security",
+    "title": "ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack",
+    "description": "ParrotOS 7.5 moves the distribution’s APT repository settings into a new file, fixes OpenVAS/GVM packages that failed to install on Echo, and adds a tiling Hyprland desktop. Users on 7.4 can upgrade in place with sudo parrot-upgrade, without reinstalling. If you run a custom mirror, check your settings after upgrading. Parrot now writes its official sources to /etc/apt/sources.list.d/parrot.sources in deb822, a format that puts each setting in its own named field. The change applies to … More → The post ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack appeared first on Hel",
+    "link": "https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/",
+    "date": "2026-12-06T23:15:50+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/01/13101014/parrotos-binary-1500.webp",
+    "category": "Cyberwarfare",
+    "hot": false
+  },
+  {
+    "id": "7a3f7396422586f6",
+    "source": "BleepingComputer",
+    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+    "description": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+    "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+    "date": "2026-12-06T21:27:55+00:00",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/artexpot.jpg",
+    "category": "AI Security",
+    "hot": false
+  },
+  {
+    "id": "33f18fa3e33021ce",
+    "source": "BleepingComputer",
+    "title": "Liberty Mutual investigates data breach after hackers email customers",
+    "description": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+    "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+    "date": "2026-12-06T21:01:30+00:00",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/liberty-header.jpg",
+    "category": "Ransomware",
+    "hot": true
+  },
+  {
     "id": "cc2eb3e7694cb44d",
     "source": "BleepingComputer",
     "title": "Principal Financial Group hit by cyberattack, takes systems offline",
@@ -25,23 +80,23 @@
     "id": "e5aee53ae0e10c4a",
     "source": "Security Affairs",
     "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 11",
-    "description": "Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape Artificial intelligence is rapidly changing cybersecurity, reshaping both the techniques used by attackers and the tools available to defenders. AI agents can automate tasks, analyze large amounts of data, discover vulnerabilities and accelerate offensive operations. At […]",
+    "description": "Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape Artificial intelligence is rapidly changing cybersecurity, reshaping both the techniques used by attackers and the tools available to defenders. AI agents can automate tasks, analyze large amounts of data, discover vulnerabilities and accelerate offensive operations. At the same time, AI is creating new capabilities for threat detection, incident analysis and response. Security Affairs’ new newsletter follows this evolution, covering every week the latest th",
     "link": "https://securityaffairs.com/204803/ai/security-affairs-ai-cybersecurity-newsletter-round-11.html",
     "date": "2026-12-06T17:17:20+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2026/09/Security-Affairs-NewsLetter-AI-Cyber.jpg",
     "category": "AI Security",
-    "hot": false
+    "hot": true
   },
   {
     "id": "db735d6a3af391fa",
     "source": "CyberScoop",
     "title": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
-    "description": "The joint statement strongly suggests that a cryptography apocalypse is not imminent, but the companies still recommended faster post-quantum migration. The post OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’ appeared first on CyberScoop .",
+    "description": "Following a week of intense speculation and online rumors, OpenAI and Anthropic joined together to provide further details about their cryptography research, stressing that the findings don’t present “an immediate threat” to encryption or the broader public. In a joint statement released Saturday, the companies said they both independently discovered the flaws and reported them to the federal government, adding that the findings do not aren’t on the cusp of breaking encryption standards today and will not affect post-quantum cryptographic standards. “In recent months, while testing unreleased ",
     "link": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
     "date": "2026-12-06T15:27:03+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/openai-anthropic.jpeg",
-    "category": "General Security",
-    "hot": false
+    "category": "Vulnerability",
+    "hot": true
   },
   {
     "id": "61d1404a95f4bec9",
@@ -58,18 +113,18 @@
     "id": "563b918928632afc",
     "source": "Security Affairs",
     "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 125",
-    "description": "Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter 182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal UltraMob: Android and iOS Spyware framework Government Malware Was Just Sitting on the Apple App Store for Months Monthly income could […]",
+    "description": "Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter 182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal UltraMob: Android and iOS Spyware framework Government Malware Was Just Sitting on the Apple App Store for Months Monthly income could reach 500,000 yuan: Unveiling the GreedyRat botnet’s black market monetization system built using global Android TV boxes Protopterus: Surfacing Malware Targeting Azerbaijani Civil Societ Silent takeover: New Android malware s",
     "link": "https://securityaffairs.com/204778/breaking-news/security-affairs-malware-newsletter-round-125.html",
     "date": "2026-12-06T14:41:08+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2026/09/securityaffairs-malware-newsletter.jpg",
-    "category": "Malware",
+    "category": "AI Security",
     "hot": false
   },
   {
     "id": "2d899d04ecc9b592",
     "source": "Cyber Security News",
     "title": "Hackers Use AI to Breach DoorDash and Steal Users’ Home Addresses and Phone Numbers",
-    "description": "On December 3, 2026, DoorDash disclosed that hackers used automated artificial intelligence tools to access user data, including phone numbers and delivery addresses. DoorDash discovered the breach in November, shut down unauthorized access, launched an investigation, and patched the affected systems but has not disclosed how many people were affected. CBC News reported that DoorDash […] The post Hackers Use AI to Breach DoorDash and Steal Users’ Home Addresses and Phone Numbers appeared first on Cyber Security News .",
+    "description": "On December 3, 2026, DoorDash disclosed that hackers used automated artificial intelligence tools to access user data, including phone numbers and delivery addresses. DoorDash discovered the breach in November, shut down unauthorized access , launched an investigation, and patched the affected systems but has not disclosed how many people were affected. CBC News reported that DoorDash said the information was taken between October 22 and November 25. The breach affected users in the United States, Canada, Australia, and New Zealand, according to CNN. DoorDash said it notified affected users bu",
     "link": "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/",
     "date": "2026-12-06T12:56:50+00:00",
     "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Use-AI-to-Breach-DoorDash-and-Steal-Users-Home-Addresses-and-Phone-Numbers.webp",
@@ -80,11 +135,11 @@
     "id": "2b67147a93ccf670",
     "source": "Security Affairs",
     "title": "Security Affairs newsletter Round 607 by Pierluigi Paganini – INTERNATIONAL EDITION",
-    "description": "A new round of the weekly Security Affairs newsletter has arrived! Every week, the best security articles from Security Affairs are free in your email box. Enjoy a new round of the weekly SecurityAffairs newsletter, including international press. BreachForums leak was copied on handover day in August, not stolen in November Hackers exploit critical JetBrains […]",
+    "description": "A new round of the weekly Security Affairs newsletter has arrived! Every week, the best security articles from Security Affairs are free in your email box. Enjoy a new round of the weekly SecurityAffairs newsletter, including international press. BreachForums leak was copied on handover day in August, not stolen in November Hackers exploit critical JetBrains TeamCity flaw one day after disclosure U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog Kaspersky uncovers new HiveMind backdoor targeting Russia and Belarus U.S. CISA adds A",
     "link": "https://securityaffairs.com/204767/security/security-affairs-newsletter-round-607-by-pierluigi-paganini-international-edition.html",
     "date": "2026-12-06T10:31:55+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2026/09/securityaffairs-newsletter.jpg",
-    "category": "Vulnerability",
+    "category": "AI Security",
     "hot": true
   },
   {
@@ -102,33 +157,33 @@
     "id": "f0df2e254122973d",
     "source": "Cyber Security News",
     "title": "FBI Warns Hackers Are Using ARTEX AI to Automate Cyberattacks on US Government and Businesses",
-    "description": "The Federal Bureau of Investigation (FBI) has warned that hackers are using an AI tool called ARTEX to automate cyberattacks against US government agencies and private companies. The warning came on December 5, 2026, in a Public Service Announcement numbered I-120526-PSA, published through the Internet Crime Complaint Center. The FBI says threat actors now use […] The post FBI Warns Hackers Are Using ARTEX AI to Automate Cyberattacks on US Government and Businesses appeared first on Cyber Security News .",
+    "description": "The Federal Bureau of Investigation (FBI) has warned that hackers are using an AI tool called ARTEX to automate cyberattacks against US government agencies and private companies. The warning came on December 5, 2026, in a Public Service Announcement numbered I-120526-PSA , published through the Internet Crime Complaint Center. The FBI says threat actors now use what it calls Super Intelligence (SI) to run agentic attacks. In these attacks, AI agents handle most steps of a break-in, from the first scan of a target to stealing its data. The bureau says these campaigns have been active since at l",
     "link": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/",
     "date": "2026-12-06T06:08:51+00:00",
     "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/FBI-Warns-ARTEX-Automated-Cyberattacks.webp",
     "category": "AI Security",
-    "hot": false
+    "hot": true
   },
   {
     "id": "f98e9a1b689b078c",
     "source": "Security Affairs",
     "title": "Greece takes tax portal offline after cyberattack on government systems",
-    "description": "Greece takes its tax portal offline after hackers target government systems, raising concerns over public services and sensitive data. Greece took its tax portal offline on Saturday afternoon, and the reason goes beyond a routine upgrade. The BBC reports that the site, which residents use to manage tax payments, stayed down for nearly three hours. […]",
+    "description": "Greece takes its tax portal offline after hackers target government systems, raising concerns over public services and sensitive data. Greece took its tax portal offline on Saturday afternoon, and the reason goes beyond a routine upgrade. The BBC reports that the site, which residents use to manage tax payments, stayed down for nearly three hours. “Greece temporarily took its tax portal down as it responds to a cyber-attack targeting the government’s core digital system.” states BBC . “The site, used by Greek residents to manage tax payments, was taken offline for nearly three hours on Saturda",
     "link": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
     "date": "2026-12-06T05:49:22+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2022/08/greece.jpg",
-    "category": "Hacking",
+    "category": "AI Security",
     "hot": false
   },
   {
     "id": "f103ba01e469ac6c",
     "source": "Cyber Security News",
     "title": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
-    "description": "Woolworths Group has confirmed that cybercriminals stole customer information after breaking into a database holding about 14 million Australian customer and Everyday Rewards member records. The supermarket operator disclosed the breach on 4 December 2026. Chief executive Amanda Bardwell later confirmed the theft in an email to customers. Woolworths has not said how many customers […] The post Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database appeared first on Cyber Security News .",
+    "description": "Woolworths Group has confirmed that cybercriminals stole customer information after breaking into a database holding about 14 million Australian customer and Everyday Rewards member records. The supermarket operator disclosed the breach on 4 December 2026. Chief executive Amanda Bardwell later confirmed the theft in an email to customers. Woolworths has not said how many customers had their information stolen. The 14 million figure refers to the number of records in the database, not the number of people affected. Woolworths Data Breach As Cyber Security News reported in its initial coverage ,",
     "link": "https://cybersecuritynews.com/woolworths-data-breach-2/",
     "date": "2026-12-06T02:34:06+00:00",
     "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Woolworths-Data-Breach-1.webp",
-    "category": "Hacking",
+    "category": "Privacy",
     "hot": true
   },
   {
@@ -168,12 +223,12 @@
     "id": "76d92f70e035ad67",
     "source": "Cyber Security News",
     "title": "OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography",
-    "description": "OpenAI and Anthropic confirmed that researchers at the two companies independently discovered weaknesses in some of the cryptography that protects the internet while testing unreleased AI models. The companies said the weaknesses had always existed in the underlying mathematics, rather than being introduced by a software update. They said the findings do not pose an […] The post OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography appeared first on Cyber Security News .",
+    "description": "OpenAI and Anthropic confirmed that researchers at the two companies independently discovered weaknesses in some of the cryptography that protects the internet while testing unreleased AI models. The companies said the weaknesses had always existed in the underlying mathematics, rather than being introduced by a software update. They said the findings do not pose an immediate threat to the public and do not affect U.S. post-quantum cryptography standards. The companies reported their findings to the U.S. government and consulted officials on what to disclose and when. A December 2 joint statem",
     "link": "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/",
     "date": "2026-12-05T18:25:15+00:00",
     "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/OpenAI-and-Anthropic-Cryptography-Weaknesses.webp",
     "category": "AI Security",
-    "hot": false
+    "hot": true
   },
   {
     "id": "31b2a4ee6732fbc4",
@@ -223,11 +278,11 @@
     "id": "ff2b5e1d82880071",
     "source": "Security Affairs",
     "title": "BreachForums leak was copied on handover day in August, not stolen in November",
-    "description": "Ransomnews says the bf.st BreachForums dump was copied on 11 August, not in a November breach, as a new admin took over. Check the file, not the claim. The BreachForums database that a rival forum published on 1 December wasn’t stolen in November. The files say it was copied on 11 August, the day the […]",
+    "description": "Ransomnews says the bf.st BreachForums dump was copied on 11 August, not in a November breach, as a new admin took over. Check the file, not the claim. The BreachForums database that a rival forum published on 1 December wasn’t stolen in November. The files say it was copied on 11 August, the day the old administrator handed the site to someone else. Ransomnews went through the package and built a timeline that contradicts the leaker’s story. The leaker posts as “diencracked” and runs Breached, a competing forum. He wrote that his group broke into bf.st “in retaliation against the clone forum”",
     "link": "https://securityaffairs.com/204734/security/breachforums-leak-was-copied-on-handover-day-in-august-not-stolen-in-november.html",
     "date": "2026-12-05T14:03:53+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-8.png",
-    "category": "General Security",
+    "category": "Privacy",
     "hot": true
   },
   {
@@ -245,18 +300,18 @@
     "id": "6464f135db716c71",
     "source": "Security Affairs",
     "title": "Hackers exploit critical JetBrains TeamCity flaw one day after disclosure",
-    "description": "Hackers exploited a critical JetBrains TeamCity flaw one day after disclosure, impersonating build agents to steal secrets and tamper with software builds. JetBrains disclosed CVE-2026-136858 (CVSS score of 9.1), a critical authentication bypass in TeamCity On-Premises, on December 2. The vulnerability affects all TeamCity On-Premises versions, according to the JetBrains advisory. Attackers can impersonate an […]",
+    "description": "Hackers exploited a critical JetBrains TeamCity flaw one day after disclosure, impersonating build agents to steal secrets and tamper with software builds. JetBrains disclosed CVE-2026-136858 (CVSS score of 9.1), a critical authentication bypass in TeamCity On-Premises, on December 2. The vulnerability affects all TeamCity On-Premises versions, according to the JetBrains advisory. Attackers can impersonate an existing build agent, the machine that runs software build jobs. This allows them to intercept builds, steal secrets, and change build results and software artifacts. “A critical security",
     "link": "https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html",
     "date": "2026-12-05T12:50:15+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2023/09/teamcity-logo.png",
-    "category": "Vulnerability",
+    "category": "Ransomware",
     "hot": true
   },
   {
     "id": "929d6bd56d58e30b",
     "source": "Cyber Security News",
     "title": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents",
-    "description": "Attackers began targeting a critical vulnerability in JetBrains TeamCity On-Premises just one day after its public disclosure. The issue, tracked as CVE-2026-136858, allows an attacker without a TeamCity account to impersonate an authorized build agent. Security firm watchTowr detected exploitation attempts on December 3, 2026, through its Attacker Eye network of decoy systems. Those observations […] The post Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents appeared first on Cyber Security News .",
+    "description": "Attackers began targeting a critical vulnerability in JetBrains TeamCity On-Premises just one day after its public disclosure. The issue, tracked as CVE-2026-136858, allows an attacker without a TeamCity account to impersonate an authorized build agent. Security firm watchTowr detected exploitation attempts on December 3, 2026, through its Attacker Eye network of decoy systems. Those observations confirm that attackers are trying to hijack build agents, but do not establish that any production environment was compromised. JetBrains disclosed the vulnerability on December 2 and said it had not ",
     "link": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
     "date": "2026-12-05T11:52:13+00:00",
     "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/TeamCity-Vulnerability-Exploited.webp",
@@ -300,18 +355,29 @@
     "id": "0de57e874ac8886d",
     "source": "Security Affairs",
     "title": "U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog",
-    "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities (KEV) catalog. The first flaw, tracked as CVE-2026-80325 (CVSS score of […]",
+    "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities (KEV) catalog . CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability CVE-2026-139934 Microsoft Azure API Management In",
     "link": "https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
     "date": "2026-12-05T11:01:05+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg",
     "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "fd69102c2c63db6e",
+    "source": "Cyber Security News",
+    "title": "DDoS Protection: How PingPlayers Defends Small Game ServersDDoS Protection: How PingPlayers Defends Small Game Servers",
+    "description": "Owners of small multiplayer servers often assume that DDoS attackers have bigger targets to chase. The attack data, however, points the other way. In Cloudflare’s DDoS Threat Report for the first half of 2026, 96.62% of network-layer attacks stayed under 500 Mbps, and Cloudflare notes that a 100 Mbps attack is enough to overwhelm a server. Small attacks are therefore the norm, and a small game server is exactly the kind of target they can take down. This post explains why DDoS protection for small game servers matters as much as it does for large ones. It covers who attacks small servers, how ",
+    "link": "https://cybersecuritynews.com/ddos-protection-for-small-game-servers/",
+    "date": "2026-12-05T10:39:08+00:00",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgI1Sj6-8KyDLQnvyFmzhH3D27XZOkqeqjNv4cZ82hfSCz3MX6UZDjXWC7PMjg5zRkXW04cu5j52CVCGh6PekmUkUYMW-wLLef7CR_ZfYe_IThKvlX3D5ITxbeu8NdiEVSV1RV7K0IBp7nnHYMdoBkPIfYXp8PL-a7XOsbixKNZD__JuaFylskzX_tIj2yK/s1600/DDoS%20Protection%20for%20Game%20Servers.webp",
+    "category": "Malware",
     "hot": false
   },
   {
     "id": "3252e4b8556193db",
     "source": "Cyber Security News",
     "title": "NIST Urges Urgent Shift to Quantum-Safe Encryption Following Anthropic AI Research",
-    "description": "The U.S. National Institute of Standards and Technology (NIST) plans to speed up the retirement of cryptography that future quantum computers could break. In a Dec. 3 statement, the agency said it would soon publish a tighter phaseout schedule and urged public and private organizations to move their highest-risk systems to post-quantum cryptography first. NIST […] The post NIST Urges Urgent Shift to Quantum-Safe Encryption Following Anthropic AI Research appeared first on Cyber Security News .",
+    "description": "The U.S. National Institute of Standards and Technology (NIST) plans to speed up the retirement of cryptography that future quantum computers could break. In a Dec. 3 statement , the agency said it would soon publish a tighter phaseout schedule and urged public and private organizations to move their highest-risk systems to post-quantum cryptography first. NIST did not announce new deadlines, and it said it remains confident in its post-quantum standards after reviewing Anthropic’s research. The announcement follows a Dec. 2 advisory from the National Security Agency urging owners, operators, ",
     "link": "https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/",
     "date": "2026-12-05T06:47:40+00:00",
     "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/nist-zero-trust-implementations.webp",
@@ -322,11 +388,11 @@
     "id": "2c77f33f675f3eb9",
     "source": "Cyber Security News",
     "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
-    "description": "The Cybersecurity and Infrastructure Security Agency has warned that attackers are exploiting a critical Microsoft Azure API Management vulnerability that allows unauthorized administrative operations. CISA added CVE-2026-139934 to its Known Exploited Vulnerabilities catalog on December 4, 2026, setting a December 7 remediation deadline for federal agencies covered by its requirements. The entry also requires forensic […] The post CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks appeared first on Cyber Security News .",
+    "description": "The Cybersecurity and Infrastructure Security Agency has warned that attackers are exploiting a critical Microsoft Azure API Management vulnerability that allows unauthorized administrative operations. CISA added CVE-2026-139934 to its Known Exploited Vulnerabilities catalog on December 4, 2026, setting a December 7 remediation deadline for federal agencies covered by its requirements. The entry also requires forensic triage to check for compromise. Microsoft rates the vulnerability Critical, with a CVSS base score of 9.8. An attacker needs no existing privileges or user interaction to exploit",
     "link": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/",
     "date": "2026-12-05T06:30:10+00:00",
     "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-Azure-API-Authorization-Vulnerability.webp",
-    "category": "Vulnerability",
+    "category": "Ransomware",
     "hot": true
   },
   {
@@ -355,7 +421,7 @@
     "id": "d670fef600c32f6c",
     "source": "Cyber Security News",
     "title": "G.SKILL’s Official Website Hacked to Deliver Windows Malware Via Software Downloads",
-    "description": "Download links on G.SKILL’s official website sent Windows users to a lookalike domain serving malicious installers disguised as the company’s software. The issue came to light on December 4, 2026, when users reported that links for Trident Z Lighting Control no longer fetched files from gskill.com. The altered links exposed users who visited the correct […] The post G.SKILL’s Official Website Hacked to Deliver Windows Malware Via Software Downloads appeared first on Cyber Security News .",
+    "description": "Download links on G.SKILL’s official website sent Windows users to a lookalike domain serving malicious installers disguised as the company’s software. The issue came to light on December 4, 2026, when users reported that links for Trident Z Lighting Control no longer fetched files from gskill.com . The altered links exposed users who visited the correct website and followed its download buttons. G.SKILL Official Website Hacked International Cyber Digest checked the official download page for the Trident Z, Trident Z5 and Ripjaws M5 RGB families. All four Windows software links, covering versi",
     "link": "https://cybersecuritynews.com/g-skills-official-website-hacked/",
     "date": "2026-12-05T02:12:14+00:00",
     "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/G.SKILLs-Official-Website-Hacked.webp",
@@ -366,7 +432,7 @@
     "id": "53417479e29afa66",
     "source": "Security Affairs",
     "title": "Kaspersky uncovers new HiveMind backdoor targeting Russia and Belarus",
-    "description": "Kaspersky uncovers HiveMind and links three backdoors to an espionage campaign targeting organizations in Russia and Belarus. HiveMind is a previously unknown plugin discovered by Kaspersky researchers while investigating EAGERBEE, a modular backdoor used by Chinese-speaking groups such as CoughingDown, Worok, and Obstinate Mogwai for cyber espionage. During routine threat hunting, researchers found the new […]",
+    "description": "Kaspersky uncovers HiveMind and links three backdoors to an espionage campaign targeting organizations in Russia and Belarus. HiveMind is a previously unknown plugin discovered by Kaspersky researchers while investigating EAGERBEE, a modular backdoor used by Chinese-speaking groups such as CoughingDown, Worok, and Obstinate Mogwai for cyber espionage. During routine threat hunting, researchers found the new tool in data collected from dozens of infected systems in Russia and Belarus. The initial infection method remains unknown. However, attackers install EAGERBEE as a DLL file (zomnet.dll or ",
     "link": "https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html",
     "date": "2026-12-04T22:34:20+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2016/12/Consular-Department-of-the-Embassy-of-the-Russian-Federation.jpg",
@@ -379,7 +445,7 @@
     "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
     "description": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
     "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-    "date": "2026-12-04T22:03:25+00:00",
+    "date": "2026-12-04T22:03:12+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -410,7 +476,7 @@
     "id": "4e37b1849b0aaa35",
     "source": "Security Affairs",
     "title": "U.S. CISA adds Acronis Backup flaw to its Known Exploited Vulnerabilities catalog",
-    "description": "U.S. CISA adds Acronis Backup vulnerability CVE-2026-87887 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Perforce Puppet Enterprise flaw, tracked as CVE-2026-87887 (CVSS score of 7.5), to its Known Exploited Vulnerabilities (KEV) catalog. The vulnerability CVE-2026-87887 is an authorization flaw affecting Acronis Backup plugins for cPanel/WHM and Plesk […]",
+    "description": "U.S. CISA adds Acronis Backup vulnerability CVE-2026-87887 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Perforce Puppet Enterprise flaw, tracked as CVE-2026-87887 (CVSS score of 7.5), to its Known Exploited Vulnerabilities (KEV) catalog . The vulnerability CVE-2026-87887 is an authorization flaw affecting Acronis Backup plugins for cPanel/WHM and Plesk on Linux that could expose sensitive information. “High severity issue was identified in Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk an",
     "link": "https://securityaffairs.com/204669/hacking/u-s-cisa-adds-acronis-backup-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
     "date": "2026-12-04T20:53:27+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg",
@@ -432,12 +498,12 @@
     "id": "cfe69cde253c2090",
     "source": "CyberScoop",
     "title": "Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients",
-    "description": "VulnCheck said the first attacks came within 24 hours of public disclosures of the vulnerabilities. The post Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients appeared first on CyberScoop .",
+    "description": "Hackers began exploiting vulnerabilities in an open-source electronic health record and medical practice management platform that serves hundreds of millions of patients within 24 hours of the flaws’ disclosures, VulnCheck said Friday. An estimated 100,000 medical providers use the free platform, OpenEMR . Last month, more than 100 CVEs covering OpenEMR vulnerabilities were published. Attackers began hitting VulnCheck’s honeypots almost immediately to steal database credentials and deploy webshells over the course of November. “This wasn’t background noise or unfocused scanning,” wrote Jacob B",
     "link": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/",
     "date": "2026-12-04T19:21:23+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2227572984.jpg",
     "category": "Vulnerability",
-    "hot": false
+    "hot": true
   },
   {
     "id": "05981b8755c05b4d",
@@ -446,7 +512,7 @@
     "description": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
     "date": "2026-12-04T19:18:19+00:00",
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/09/24/TeamCity.jpg",
+    "image": "",
     "category": "Vulnerability",
     "hot": true
   },
@@ -479,7 +545,7 @@
     "description": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
     "date": "2026-12-04T18:09:49+00:00",
-    "image": "https://www.bleepstatic.com/content/hl-images/2021/09/23/Chrome.jpg",
+    "image": "",
     "category": "General Security",
     "hot": false
   },
@@ -487,12 +553,12 @@
     "id": "10b6e79dec8bfba9",
     "source": "CyberScoop",
     "title": "NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption",
-    "description": "Some former government experts suggested the moves are more about preparing for future uncertainty than responding to a current or significant break in encryption. The post NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption appeared first on CyberScoop .",
+    "description": "As the public continues to sift through a series of cryptic announcements from government and industry urging faster implementation of newer, “post-quantum” forms of encryption, the National Institute for Standards and Technology stood behind its security vetting process and said it was mulling a more “aggressive” timeline in response. In a statement sent to CyberScoop Thursday, the agency said it had reviewed research by AI company Anthropic alleging new theoretical weaknesses in two algorithms, ML-KEM and ML-DSA, that NIST has endorsed for post-quantum encryption and “remains confident in th",
     "link": "https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/",
     "date": "2026-12-04T17:40:19+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/padlock.jpeg",
-    "category": "General Security",
-    "hot": false
+    "category": "AI Security",
+    "hot": true
   },
   {
     "id": "e3658973e841b961",
@@ -556,7 +622,7 @@
     "description": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
     "date": "2026-12-04T15:00:10+00:00",
-    "image": "https://www.bleepstatic.com/content/posts/2026/12/03/gendigital-can-you-hack-this.jpg",
+    "image": "",
     "category": "AI Security",
     "hot": false
   },
@@ -583,32 +649,10 @@
     "hot": false
   },
   {
-    "id": "fcab1ce6504eee2f",
-    "source": "Security Affairs",
-    "title": "Operation Silent Payout: hackers steal $265,000 through legitimate payment systems",
-    "description": "Operation Silent Payout: hackers stole $265,000 by abusing SMS gateways and payment certificates across nine Latin American countries. A fraud operation called Operation Silent Payout linked compromised SMS gateways, phishing, identity systems and payment infrastructure across Latin America. Hunt.io says the campaign targeted financial institutions and payment platforms in at least nine countries, with Chile […]",
-    "link": "https://securityaffairs.com/204654/cyber-crime/operation-silent-payout-hackers-steal-265000-through-legitimate-payment-systems.html",
-    "date": "2026-12-04T14:45:09+00:00",
-    "image": "https://securityaffairs.com/wp-content/uploads/2026/12/Operation-Silent-Payout.png",
-    "category": "Hacking",
-    "hot": false
-  },
-  {
-    "id": "067bad1dcda32e96",
-    "source": "Cyber Security News",
-    "title": "80,409 Espionage Commands by Chinese-Speaking Hackers Exposed on GitHub",
-    "description": "A Chinese-speaking cyber espionage operation used public GitHub repositories to send commands to compromised computers for two years. In a December 2 report, Apiiro said it recovered 80,409 commands linked to organizations in at least 23 countries. The orders targeted a website vendor serving Donald Trump’s clubs, a major U.S. industrial union, Taiwan’s main opposition […] The post 80,409 Espionage Commands by Chinese-Speaking Hackers Exposed on GitHub appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/chinese-espionage-commands-exposed/",
-    "date": "2026-12-04T14:24:17+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/80409-Espionage-Commands-Exposed-in-GitHub.webp",
-    "category": "Cyberwarfare",
-    "hot": false
-  },
-  {
     "id": "a4aa8e9f88e6e622",
     "source": "CyberScoop",
     "title": "F5 to buy AI agent security firm Zenity for about $700 million",
-    "description": "F5 said Thursday it will acquire Zenity, a New York-based company specializing in AI agent security, for approximately $700 million, pairing two approaches to securing software that acts on its own. AI agents plan with a model, then call APIs, tools and other agents, often with an employee’s authority, and act non-deterministically. “A perfectly valid […] The post F5 to buy AI agent security firm Zenity for about $700 million appeared first on CyberScoop .",
+    "description": "F5 said Thursday it will acquire Zenity, a New York-based company specializing in AI agent security, for approximately $700 million, pairing two approaches to securing software that acts on its own. AI agents plan with a model, then call APIs, tools and other agents, often with an employee’s authority, and act non-deterministically. “A perfectly valid request can still be the wrong action,” Kunal Anand, F5’s chief product officer, wrote in a blog post . “Inspecting traffic is necessary but no longer sufficient. You have to know what the agent is supposed to be doing.” “An attacker doesn’t go a",
     "link": "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/",
     "date": "2026-12-04T14:22:21+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2025/09/F5-Tower-Exterior-Lobby-01.jpg",
@@ -622,7 +666,7 @@
     "description": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
     "date": "2026-12-04T14:15:23+00:00",
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/Roblox.jpg",
+    "image": "",
     "category": "Malware",
     "hot": false
   },
@@ -646,17 +690,6 @@
     "date": "2026-12-04T14:13:00+00:00",
     "image": "http://cms.therecord.media/uploads/poland_national_institut_public_health_Jolanta_Dyr_deec175735.jpg",
     "category": "General Security",
-    "hot": false
-  },
-  {
-    "id": "a9cedb6cb9c894b7",
-    "source": "Cyber Security News",
-    "title": "Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers",
-    "description": "Hackers are exploiting 4EverAble2Shell to gain root access on vulnerable N-able N-central servers, giving them control of the operating system that runs the remote IT management platform. The first known campaign installed a Monero miner on live servers on November 12. Over the next three weeks, researchers recorded attempts to deliver a remote-control implant, look […] The post Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/4everable2shell-flaw/",
-    "date": "2026-12-04T14:10:29+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Exploit-N-able-N-central-4EverAble2Shell-Flaw-to-Gain-Root-Access-on-IT-Servers.webp",
-    "category": "Vulnerability",
     "hot": false
   },
   {
@@ -688,7 +721,7 @@
     "description": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
     "date": "2026-12-04T13:05:24+00:00",
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/hospital.jpg",
+    "image": "",
     "category": "Vulnerability",
     "hot": false
   },
@@ -709,7 +742,7 @@
     "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
     "description": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: “SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.” “A signal or manufacturer match is context, not proof of who owns a device or what it’s being used for. SØPHIA does not read private messages or pinpoint a transmitter’s location.? For spotting police cars, this could be a great companion to a",
     "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-    "date": "2026-12-04T12:02:54+00:00",
+    "date": "2026-12-04T12:02:30+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "Cyberwarfare",
     "hot": false
@@ -814,17 +847,6 @@
     "hot": false
   },
   {
-    "id": "0b9f0225d7b1e5d0",
-    "source": "BleepingComputer",
-    "title": "Hackers now exploiting critical Veeam flaws patched in August",
-    "description": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-    "date": "2026-12-04T10:50:25+00:00",
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/11/06/Veeam-headpic.jpg",
-    "category": "Vulnerability",
-    "hot": true
-  },
-  {
     "id": "23d9e0a563a2c922",
     "source": "SecurityWeek",
     "title": "UK Advances Targeted Ransomware Payment Ban",
@@ -844,17 +866,6 @@
     "date": "2026-12-04T10:24:12+00:00",
     "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
     "category": "AI Security",
-    "hot": false
-  },
-  {
-    "id": "fa7bbbf0764f063a",
-    "source": "BleepingComputer",
-    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-    "description": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
-    "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-    "date": "2026-12-04T09:44:22+00:00",
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/Meta-headpic.jpg",
-    "category": "General Security",
     "hot": false
   },
   {
@@ -933,17 +944,6 @@
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png",
     "category": "Ransomware",
     "hot": true
-  },
-  {
-    "id": "bc8876d24bb86df8",
-    "source": "Help Net Security",
-    "title": "Slow security in a hospital doesn’t stop attackers, it stops doctors",
-    "description": "In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. He says hospitals must put availability and integrity first, because downtime or altered records can harm patients. When old medical devices cannot be patched, teams should isolate them and segment networks, an approach that manufacturing and energy can borrow. He warns that controls … More → The post Slow security in a hospital doesn’t stop attackers, it stops doctors appeared first on Help Net S",
-    "link": "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/",
-    "date": "2026-12-04T06:30:51+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/02160808/evangelos_markatos-2-crete.webp",
-    "category": "Vulnerability",
-    "hot": false
   },
   {
     "id": "a37feb6a2c174fa5",
@@ -1026,7 +1026,7 @@
     "id": "53217b362436af2f",
     "source": "CyberScoop",
     "title": "Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping",
-    "description": "NSO has long denied having any operational or access role with its Pegasus spyware. The post Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping appeared first on CyberScoop .",
+    "description": "Polish Prime Minister Donald Tusk said Wednesday that Pegasus spyware maker NSO Group “had full access” to information the former governing party of the country collected from eavesdropping on communications involving himself and others — the latest allegation that the firm has greater entrée to the information its spyware gathers than previously claimed or known. “Poland was ruled for years by an organized criminal group,” Tusk wrote on X about former national prosecutor Bogdan Święczkowski and the Law and Justice (PiS) party, led by Jarosław Kaczyński, “wiretapping the opposition.” “The Isra",
     "link": "https://cyberscoop.com/poland-tusk-nso-group-pegasus-spyware-access/",
     "date": "2026-12-03T18:38:52+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2306539575.jpg",
@@ -1078,17 +1078,6 @@
     "hot": false
   },
   {
-    "id": "e51a2fa3a5647751",
-    "source": "Schneier on Security",
-    "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-    "description": "The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communica",
-    "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-    "date": "2026-12-03T17:10:39+00:00",
-    "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
-    "category": "Vulnerability",
-    "hot": true
-  },
-  {
     "id": "9c86fdbe6e9ff424",
     "source": "The Hacker News",
     "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
@@ -1133,12 +1122,23 @@
     "hot": false
   },
   {
+    "id": "e51a2fa3a5647751",
+    "source": "Schneier on Security",
+    "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+    "description": "The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communica",
+    "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "date": "2026-12-03T12:25:37+00:00",
+    "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
     "id": "a3fa111c2635b23a",
     "source": "Schneier on Security",
     "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
     "description": "We all kind of knew this, but the UK government has been forced to admit it: Up until today, the UK government’s position has essentially been that it would neither confirm nor deny whether it issued Apple with a Technical Capability Notice (TCN). These are secret orders issued under Section 253 of the Investigatory Powers Act 2016 , which gives the UK government powers to require technology companies to make changes to their services to facilitate the exercise of investigatory powers. Today, the Investigatory Powers Tribunal has ruled that the UK government must acknowledge that it issued App",
     "link": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
-    "date": "2026-12-03T12:08:45+00:00",
+    "date": "2026-12-03T12:07:51+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -1268,12 +1268,12 @@
     "id": "90e15ed937ef4e78",
     "source": "CyberScoop",
     "title": "House Dems foreshadow an aggressive tone on AI, regulation",
-    "description": "While Democrats signal a desire for new security guardrails on AI companies in response to agentic hacks, Republicans complain the feds aren’t enforcing laws already on the books. The post House Dems foreshadow an aggressive tone on AI, regulation appeared first on CyberScoop .",
+    "description": "House Democrats previewed a more adversarial relationship between Congress and the AI sector come January, promising in a hearing Wednesday to launch investigations and place new regulatory constraints on AI companies in response to a wave of AI agent-led hacks. After a midterm election in which anti-AI backlash featured prominently across the political spectrum , the House Oversight Committee heard testimony from technology and cybersecurity experts on how to respond to a series of hacks carried out in the past six months by frontier AI models belonging to OpenAI, Anthropic, Google, Meta and ",
     "link": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/",
     "date": "2026-12-02T21:31:19+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/Congress.jpeg",
     "category": "AI Security",
-    "hot": false
+    "hot": true
   },
   {
     "id": "b0cdef3f564328c4",
@@ -1290,12 +1290,12 @@
     "id": "e5a93a5a555a4dbc",
     "source": "CyberScoop",
     "title": "NSA urges faster move to quantum-resistant encryption",
-    "description": "Officials say there is no immediate threat, but researchers expect attacks to improve, and the episode has made agility, not faith in any single algorithm, the real measure of readiness. The post NSA urges faster move to quantum-resistant encryption appeared first on CyberScoop .",
+    "description": "The National Security Agency is pressing owners, operators and vendors of U.S. national security systems to move faster on post-quantum cryptography. The advisory, released Wednesday, tells organizations to inventory public-key algorithms, modernize public key infrastructure, triage unpatchable equipment and move TLS services to TLS 1.3 with approved cryptographic profiles. Under the Commercial National Security Algorithm (CNSA) Suite 2.0, new national security acquisitions must use quantum-resistant algorithms beginning Jan. 1. The advisory lands 30 days before that gate. The push comes follo",
     "link": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/",
     "date": "2026-12-02T20:19:03+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2271848034-2-1.jpg",
-    "category": "General Security",
-    "hot": false
+    "category": "Vulnerability",
+    "hot": true
   },
   {
     "id": "259703b250a6fe10",
@@ -1334,11 +1334,11 @@
     "id": "309046af0475b050",
     "source": "Krebs on Security",
     "title": "Lawmakers Probe Data Security at ID Verification Firms",
-    "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
+    "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators. A Nov. 23 letter to top executives a",
     "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
     "date": "2026-12-02T15:17:48+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
-    "category": "Privacy",
+    "image": "https://krebsonsecurity.com/b-flashpoint/1.png",
+    "category": "Vulnerability",
     "hot": true
   },
   {
@@ -1380,7 +1380,7 @@
     "title": "Location Detection Using Quantum Mechanics",
     "description": "Totally impractical, but interesting : Here’s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn’t a phishing scam. You and a trusted second party are the “verifiers,” whereas whoever made the call is the “prover.” Each verifier sends random bits to the location the prover claims they’re at, along with a photon carrying that non-duplicable quantum information. The two verifier-photons become entangled, with correlations that can “only be fully recovered when measuring both particles,” Shalm",
     "link": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
-    "date": "2026-12-02T12:05:09+00:00",
+    "date": "2026-12-02T12:04:37+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "Hacking",
     "hot": false
@@ -1455,12 +1455,12 @@
     "id": "77f169175f9dc88c",
     "source": "CyberScoop",
     "title": "AI hacking frameworks are speeding up cyberattacks in every corner of the world",
-    "description": "CISA's guide lands alongside similar alerts from Switzerland, Italy and Germany, each describing familiar attacks that now move faster and reach further. The post AI hacking frameworks are speeding up cyberattacks in every corner of the world appeared first on CyberScoop .",
+    "description": "Governments on both sides of the Atlantic sounded the alarm in the past week on artificial intelligence frameworks that can find software flaws, take advantage of poor system configurations, and breach networks at machine speed. The latest was released Tuesday , as the Cybersecurity and Infrastructure Security Agency published a guide on how organizations can defend against malicious actors who are leveraging the tools. While numerous security incidents involving these frameworks have focused on ARTEX, CISA calls out several different versions: Cairn, PentAGI, HexStrike and CyberStrikeAI. Inci",
     "link": "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/",
     "date": "2026-12-01T21:13:17+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2280857036.jpg",
     "category": "AI Security",
-    "hot": false
+    "hot": true
   },
   {
     "id": "138074b42bf1a426",
@@ -1477,11 +1477,11 @@
     "id": "caac96d22f79ddb2",
     "source": "CyberScoop",
     "title": "Bipartisan lawmakers press ID verification companies on Nexus breach",
-    "description": "Five identity verification companies, including CLEAR and ID.me, face questions about how they collect, share and protect Americans' data. The post Bipartisan lawmakers press ID verification companies on Nexus breach appeared first on CyberScoop .",
+    "description": "A bipartisan group of lawmakers is pressing five leading identity verification companies on how they handle Americans’ personal data, after reports that data on more than 100 million people may have been stolen and sold on the dark web. Sens. Katie Britt, R-Ala., Brian Schatz, D-Hawaii, Marsha Blackburn, R-Tenn., and Andy Kim, D-N.J., joined Reps. Kweisi Mfume, D-Md., and Pete Sessions, R-Texas, in the letter, which was sent last week. It went to the chief executives of IDScan.net, Persona Identities, CLEAR, Intellicheck and ID.me. The letter follows the September discovery of Nexus , an ident",
     "link": "https://cyberscoop.com/bipartisan-lawmakers-press-id-verification-companies-on-nexus-breach/",
     "date": "2026-12-01T16:58:35+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2283773237.jpg",
-    "category": "General Security",
+    "category": "AI Security",
     "hot": true
   },
   {
@@ -1532,12 +1532,12 @@
     "id": "bbbdf9680a840bc8",
     "source": "CyberScoop",
     "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
-    "description": "A new 90-day FBI campaign addresses how quickly attackers can take control of computer networks with tools like ARTEX. The post FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools appeared first on CyberScoop .",
+    "description": "The FBI launched a national cybersecurity campaign Monday focused on how quickly attackers can gain control of computer systems and how organizations can contain an intrusion without interrupting essential services. The effort, called Countershift , follows the FBI’s warning earlier this month about ARTEX, an artificial intelligence tool that has helped attackers gain elevated access in organizations and been responsible for several security incidents in the past few weeks. The FBI said in its advisory that multiple groups had used it in attacks since at least August. The 90-day campaign build",
     "link": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/",
     "date": "2026-12-01T14:53:36+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2025/11/GettyImages-2215825582-2.jpg",
     "category": "AI Security",
-    "hot": false
+    "hot": true
   },
   {
     "id": "d0e58dd6e0e72d81",
@@ -1556,7 +1556,7 @@
     "title": "A Three-Point Plan for AI Regulation",
     "description": "This essay was written with Nathan E. Sanders, and originally appeared in The Guardian . This month’s elections demonstrated the American public’s urgent demand for change. But they also revealed a glaring problem for the Democrats’ policy agenda: they haven’t presented a compelling plan around AI. This is important, because AI isn’t just a political issue in itself: it’s also a primary force behind both the economic disruption and political corruption that drove so many voters to the polls. As AI companies and their boosters tossed around hundreds of millions of dollars in the 2026 elections,",
     "link": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
-    "date": "2026-12-01T12:02:56+00:00",
+    "date": "2026-12-01T12:02:04+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "AI Security",
     "hot": true
@@ -1694,17 +1694,6 @@
     "hot": false
   },
   {
-    "id": "67a6e86f02bcc842",
-    "source": "Schneier on Security",
-    "title": "Will AI Break Cryptography This Week?",
-    "description": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography. I have no inside knowledge—annoyingly!—but here are my thoughts: One, there is a big difference between a publishable cryptanalytic result, even one that is a bombshell to the field, and a result that breaks operational traff",
-    "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-    "date": "2026-12-01T02:01:25+00:00",
-    "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
-    "category": "Vulnerability",
-    "hot": false
-  },
-  {
     "id": "28b6697133d99c24",
     "source": "Dark Reading",
     "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
@@ -1782,6 +1771,17 @@
     "hot": false
   },
   {
+    "id": "67a6e86f02bcc842",
+    "source": "Schneier on Security",
+    "title": "Will AI Break Cryptography This Week?",
+    "description": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography. I have no inside knowledge—annoyingly!—but here are my thoughts: One, there is a big difference between a publishable cryptanalytic result, even one that is a bombshell to the field, and a result that breaks operational traff",
+    "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+    "date": "2026-11-30T17:45:16+00:00",
+    "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
+    "category": "Vulnerability",
+    "hot": false
+  },
+  {
     "id": "e1ac8c41feb1f8ee",
     "source": "The Hacker News",
     "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
@@ -1831,7 +1831,7 @@
     "title": "Reclaiming AI for the Public Good",
     "description": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good nor bad; nor is it neutral.\" This is certainly true of AI. It can support human agency. It can also diminish human agency. How much of each comes to pass depends on the affordances of the technology, but mostly on the economic system in which it is embedded. In my book \" Rewiring Democracy ,\" my co-author and I discuss many ways AI can sup",
     "link": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-    "date": "2026-11-30T12:03:55+00:00",
+    "date": "2026-11-30T12:03:29+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -1886,7 +1886,7 @@
     "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
     "description": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
     "link": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
-    "date": "2026-11-27T22:02:20+00:00",
+    "date": "2026-11-27T22:01:25+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -1908,7 +1908,7 @@
     "title": "Recent Outages Have Economic Causes",
     "description": "This essay originally appeared in The Guardian . It’s an expanded version of the one I posted as “ We Get the Infrastructure We Pay For .” It’s been a bad week for our computerized infrastructure. We’ve seen outages at Microsoft , the FAA , a handful of banks , United Airlines , an unnamed classified NSA network , and Apple . People should be forgiven for suspecting a coordinated cyberattack, a common cause, or at least a conspiracy. But there is none. The incidents are unrelated. They’re not the result of any cyberattack, coordinated or not. And, even more surprising, they don’t seem to be th",
     "link": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-    "date": "2026-11-27T12:02:49+00:00",
+    "date": "2026-11-27T12:02:23+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "Vulnerability",
     "hot": false
@@ -2247,7 +2247,7 @@
     "id": "4356ad4bb7f96097",
     "source": "Krebs on Security",
     "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-    "description": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
+    "description": "The chief technology officer and co-founder of ransomwarehelp.com , a six year old Florida business that claimed to use “advanced cryptographic tools” to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed. A portion of the now-defunct website ransomwarehelp.com. The website RansomwareHelp urged victims “Do not pay the ransom!,” claiming its advanced cryptographic tools could restore 100 percent of data, servers, and",
     "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
     "date": "2026-11-21T00:36:39+00:00",
     "image": "https://krebsonsecurity.com/b-flashpoint/1.png",
@@ -2423,12 +2423,12 @@
     "id": "f49ac45ba2347d2a",
     "source": "Krebs on Security",
     "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-    "description": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content.",
+    "description": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely , a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC , CNN , Equifax , Ledger and Zoom , was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content. The Zoom.com homepage loading the malicious JavaScript file from Optimi",
     "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
     "date": "2026-11-18T02:52:04+00:00",
-    "image": "https://krebsonsecurity.com/b-flashpoint/1.png",
+    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
     "category": "Malware",
-    "hot": false
+    "hot": true
   },
   {
     "id": "cf11ebc9207a163e",
@@ -2566,10 +2566,10 @@
     "id": "7b786637e9721c40",
     "source": "Krebs on Security",
     "title": "Who Runs the Ransomware Group Qilin?",
-    "description": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
+    "description": "The cybercrime group Qilin has emerged as the world’s most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia. Operating since September 2022, the Russia-based ransomware group Qilin is the currently the most industrious ransomware-as-a-service gang, according to a report (PDF) this month by the cybersecurity firm NCC Group",
     "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
     "date": "2026-11-11T18:06:01+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
+    "image": "https://krebsonsecurity.com/b-flashpoint/1.png",
     "category": "Ransomware",
     "hot": true
   },
@@ -2577,34 +2577,34 @@
     "id": "ceb4e568e77f3a77",
     "source": "Krebs on Security",
     "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-    "description": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
+    "description": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month’s Patch Tuesday addresses 63 critical flaws — including a zero-day in Microsoft Outlook — and comes amid important security updates from other software makers, including Adobe , Apple , Google and Mozilla . Image: Shutterstock.com. Diorama by @zepp1969. November’s patch release from Redmond tackles 1,093 vulnerabilities, fixing 63 “critical” flaws that can be exploited to seize control over a Windows system with li",
     "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
     "date": "2026-11-10T21:55:03+00:00",
     "image": "https://krebsonsecurity.com/b-flashpoint/1.png",
-    "category": "Vulnerability",
+    "category": "AI Security",
     "hot": true
   },
   {
     "id": "7429da20a1be973e",
     "source": "Krebs on Security",
     "title": "Want to Rent an Internet Address at the White House?",
-    "description": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
+    "description": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder’s web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016. The security firm Layer3 Intel said it detected multiple residential proxy nodes beaconing out from the internet address network reserved for the Executive Office of the President ( AS2650 ). Layer3 said the proxy ",
     "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
     "date": "2026-11-05T04:36:17+00:00",
     "image": "https://krebsonsecurity.com/b-spycloud/5.png",
-    "category": "Hacking",
+    "category": "AI Security",
     "hot": false
   },
   {
     "id": "b9ea4ff784bcccfc",
     "source": "Krebs on Security",
     "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-    "description": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet's access to more than 10 million additional compromised systems, including other Internet of Things (IoT) products such as Android-based healthcare devices and karaoke machines.",
+    "description": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user’s Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet’s access to more than 10 million additional compromised systems, including other Internet of Things (IoT) products such as Android-based healthcare devices and karaoke machines. A report from the Google Threat Intelligence Group (GTIG) said Google has seve",
     "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
     "date": "2026-11-03T02:24:31+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
+    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
     "category": "Malware",
-    "hot": false
+    "hot": true
   },
   {
     "id": "567265d6ada8534f",
@@ -2621,21 +2621,21 @@
     "id": "eec90e9acc6bcca5",
     "source": "Krebs on Security",
     "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
-    "description": "Expect to see quite a few websites serving \"404\" or \"Page Not Found\" errors today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attacker to seize full control over affected servers. Experts say there are working exploits for the flaws, and that these critical bugs are already being exploited in the wild.",
+    "description": "Expect to see quite a few websites serving error pages today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attacker to seize full control over affected servers. Experts say there are working exploits for the flaws, and that these critical bugs are already being exploited in the wild. Image: Shutterstock.com, Sashkin. The flaws at issue are present in PHP , the programming language that powers sites running on a large number of web publishing systems, including Drupal , Magento , Joomla and WordPress . Earlier today, PHP release",
     "link": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
     "date": "2026-10-21T15:26:07+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
-    "category": "Vulnerability",
+    "image": "https://krebsonsecurity.com/b-flashpoint/1.png",
+    "category": "AI Security",
     "hot": true
   },
   {
     "id": "bc9c2f95a9294fdd",
     "source": "Krebs on Security",
     "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
-    "description": "U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who maintained unusually close relations with the extortion group, KrebsOnSecurity has learned. Sources close to the investigation say one of the executives in the United States even helped ShinyHunters operate a website that pressured victims into paying a ransom.",
+    "description": "U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who maintained unusually close relations with the extortion group, KrebsOnSecurity has learned. Sources close to the investigation say one of the executives in the United States even helped ShinyHunters operate a website that pressured victims into paying a ransom. Hackers aligned with ShinyHunters have claimed credit for dozens of major data breaches since 2019, when the group was primarily operated b",
     "link": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
     "date": "2026-10-19T13:48:56+00:00",
-    "image": "https://krebsonsecurity.com/b-flashpoint/5.png",
+    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
     "category": "Ransomware",
     "hot": true
   },
@@ -2643,10 +2643,10 @@
     "id": "064694cebfd2555d",
     "source": "Krebs on Security",
     "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
-    "description": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent existing financial restrictions.",
+    "description": "The United Kingdom has issued economic sanctions against Cryptomus , a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent existing financial restrictions. Heleket’s support agent on Telegram claims, despite all evidence to the contrary, that it is not affiliated with Cryptomus. Image: Richard Sanders. On October 8, the U.K. issued sanctions (PDF) against Cryptomus — previously known as Certa Payments and Xeltox Enterprises — for processing",
     "link": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
     "date": "2026-10-14T14:22:49+00:00",
-    "image": "https://krebsonsecurity.com/b-flashpoint/5.png",
+    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
     "category": "Ransomware",
     "hot": true
   },
