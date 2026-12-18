@@ -1,25 +1,234 @@
 [
   {
+    "id": "86f40ad6649ba5f8",
+    "source": "Cyber Security News",
+    "title": "Redis Development Systems Breached, Exposing Internal Credentials and Customer Database Backups",
+    "description": "Redis has confirmed that an attacker breached its development systems, exposed internal credentials , and stole 8.4 MB of backup data from 26 customer databases. In its December 17 incident update, the company said it completed its release review and found that the attacker did not modify, replace, or publish any Redis software. Users do not need to roll back or reinstall Redis because of the breach. Those who install Redis Open Source from the company’s Linux package repository must replace the old signing key before their next install or update. The breach began on December 13, 2026, when th",
+    "link": "https://cybersecuritynews.com/redis-development-systems-breached/",
+    "date": "2026-12-18T08:29:09+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Redis-Development-Systems-Breached-Exposing-Internal-Credentials-and-Customer-Database-Backups.webp",
+    "category": "Cyberwarfare",
+    "hot": true
+  },
+  {
+    "id": "9ca839d3bd917f99",
+    "source": "BleepingComputer",
+    "title": "1password links November security breach to fake job interview",
+    "description": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+    "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "date": "2026-12-18T08:13:51+00:00",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1Password.jpg",
+    "category": "Malware",
+    "hot": true
+  },
+  {
+    "id": "9299449214bab204",
+    "source": "Cyber Security News",
+    "title": "Critical VMware Flaws Let Hackers Break Out of Virtual Machines and Run Code on Host Systems",
+    "description": "Broadcom disclosed 13 VMware vulnerabilities on December 17, 2026, including three critical flaws that could let an attacker with administrator access inside a virtual machine run code on the host . The flaws were reported privately and are covered by VMSA-2026-0012, which lists updates for VMware ESX, vCenter, Workstation, Fusion, and Remote Console. The initial advisory does not say the flaws have been exploited in attacks. A virtual machine, also called a guest, is meant to run separately from the system that hosts it. A VM escape breaks that separation. Each of the three critical flaws sco",
+    "link": "https://cybersecuritynews.com/critical-vmware-code-execution-flaws/",
+    "date": "2026-12-18T07:59:12+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Critical-VMware-Flaws-Let-Hackers-Break-Out-of-Virtual-Machines-and-Run-Code-on-Host-Systems.webp",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "a38df05788d4b8e9",
+    "source": "Cyber Security News",
+    "title": "10 Leading Cisco Alternatives for 2027: Power Rankings",
+    "description": "Cisco Secure Firewall is a capable platform, and for an organisation deep in the Cisco networking estate it is often the right call. But plenty of teams in 2027 are evaluating alternatives, and the reasons are usually concrete: they are not standardised on Cisco and gain little from the integration; they want stronger performance-per-dollar or a more modern platform; they prefer a different management model; or they are diversifying away from a single vendor. These Power Rankings score and rank the ten leading Cisco firewall alternatives of 2027. A note on scoring: our scores out of 10 are edi",
+    "link": "https://cybersecuritynews.com/cisco-alternatives-2027/",
+    "date": "2026-12-18T07:44:39+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Leading-Cisco-Alternatives-1.webp",
+    "category": "General Security",
+    "hot": false
+  },
+  {
+    "id": "ccf0b3a9d5ebd3ae",
+    "source": "Cyber Security News",
+    "title": "10 Leading Free Firewall Solutions to Use in 2027: Power Rankings",
+    "description": "A capable firewall no longer requires a purchase order. In 2027 a mature set of free firewall platforms many fully open-source, some free editions of commercial products delivers genuine next-generation protection at zero licence cost, from stateful filtering and VPN to intrusion detection and web filtering. The trade is that you supply the hardware, the configuration, and the upkeep. For home labs, small businesses, branch sites, and budget-locked teams, a free firewall is often the difference between real network control and none. These Power Rankings score and rank the ten leading free fire",
+    "link": "https://cybersecuritynews.com/free-firewall-solutions-2027/",
+    "date": "2026-12-18T07:38:57+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Leading-Free-Firewall-Solutions.webp",
+    "category": "Vulnerability",
+    "hot": false
+  },
+  {
+    "id": "011b7a742721d1b7",
+    "source": "Cyber Security News",
+    "title": "10 Leading Firewall Solutions for Financial Services in 2027: Power Rankings",
+    "description": "Banks, insurers, and fintechs run some of the most relentlessly probed networks anywhere, and the firewall is where that pressure first lands. A financial NGFW must read encrypted traffic at high volume, carve the network into contained zones so an intrusion cannot roam, hold one policy across data centres, branches, and clouds, and hand examiners the evidence they ask for all without the latency trading and payment systems cannot absorb. These Power Rankings score and rank the ten firewall solutions we rate most highly for financial services in 2027. On scoring: the scores out of 10 are our e",
+    "link": "https://cybersecuritynews.com/firewall-solutions-financial-services-2027/",
+    "date": "2026-12-18T07:33:39+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Leading-Firewall-Solutions-for-Financial-Services.webp",
+    "category": "Hacking",
+    "hot": true
+  },
+  {
+    "id": "5913e9bdb19ba7a2",
+    "source": "Help Net Security",
+    "title": "The scam invoice that got almost everything right",
+    "description": "In this interview with Help Net Security, Ben Skean, Director of Cyber Threat Intelligence at 360 Privacy, walks through a recent scam aimed at the family office of an ultra-high-net-worth family. The attacker sent fake permit invoices tied to a real renovation, using real municipal names, addresses and letterhead. Skean explains how the attacker likely pieced together the details from a networking profile, business filings, permit records and a licensing directory. He ranks where scammers … More → The post The scam invoice that got almost everything right appeared first on Help Net Security .",
+    "link": "https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/",
+    "date": "2026-12-18T06:30:04+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/14114609/ben_skean-2-360_privacy.webp",
+    "category": "Privacy",
+    "hot": false
+  },
+  {
+    "id": "941d97e97e3b7f62",
+    "source": "The Hacker News",
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "description": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on",
+    "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "date": "2026-12-18T06:04:58+00:00",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
+    "category": "Hacking",
+    "hot": false
+  },
+  {
+    "id": "f4a5f01fc6673b3c",
+    "source": "The Hacker News",
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "description": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+    "date": "2026-12-18T06:00:54+00:00",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg",
+    "category": "Vulnerability",
+    "hot": false
+  },
+  {
+    "id": "a1b0980c97ba11ab",
+    "source": "Help Net Security",
+    "title": "Three controls to consider for third-party vendor risk",
+    "description": "In this Help Net Security video, Phil Greenwood, founder of CodeIntero, looks at three incidents and what they show about third-party vendor risk. Greenwood says a questionnaire records what a vendor says on one day, but the software keeps changing after that. He covers three controls. The first is monitoring, which means asking what changed and checking what you download. The second is contract clauses that set deadlines for incident notices. The third is access … More → The post Three controls to consider for third-party vendor risk appeared first on Help Net Security .",
+    "link": "https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/",
+    "date": "2026-12-18T06:00:16+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/15094453/supply-chain-risk.webp",
+    "category": "General Security",
+    "hot": false
+  },
+  {
+    "id": "04d8bb1341f67a94",
+    "source": "Help Net Security",
+    "title": "Old OT vulnerabilities can stay dangerous for years",
+    "description": "Industrial companies are running out of time to patch operational technology (OT), the equipment that runs factories, utilities and even supermarket refrigeration. Cyolo went through three years of U.S. government data and found new flaws being exploited within days of disclosure, while others were flagged years after they became public. Researchers worked from the records of CISA, the federal cybersecurity agency, which keeps a catalog of vulnerabilities known to have been exploited. The catalog covers … More → The post Old OT vulnerabilities can stay dangerous for years appeared first on Hel",
+    "link": "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/",
+    "date": "2026-12-18T05:30:07+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/15155147/vault-open-1500.webp",
+    "category": "Vulnerability",
+    "hot": false
+  },
+  {
+    "id": "050407e188d33146",
+    "source": "The Hacker News",
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "description": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
+    "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "date": "2026-12-18T05:21:43+00:00",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg",
+    "category": "AI Security",
+    "hot": true
+  },
+  {
+    "id": "8e487c2707a343e2",
+    "source": "The Hacker News",
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "description": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
+    "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "date": "2026-12-18T05:21:26+00:00",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "020d9a522c65efa9",
+    "source": "The Hacker News",
+    "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "description": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+    "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "date": "2026-12-18T05:18:19+00:00",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "f7a8ecce8d21b965",
+    "source": "Help Net Security",
+    "title": "Steal a session and many ZTNA setups won’t ask who you are again",
+    "description": "Many companies that have moved to zero trust network access, or ZTNA, still run it a lot like the VPN it was meant to replace. They check who you are at the door, then leave you alone for the rest of the visit. A thief who steals your session gets the same courtesy. Versa surveyed 293 security and IT leaders whose organizations have at least some ZTNA in place. The idea behind the technology is … More → The post Steal a session and many ZTNA setups won’t ask who you are again appeared first on Help Net Security .",
+    "link": "https://www.helpnetsecurity.com/2026/12/18/vpn-to-ztna-survey/",
+    "date": "2026-12-18T05:00:58+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/15131902/key-access-1500.webp",
+    "category": "General Security",
+    "hot": false
+  },
+  {
+    "id": "9a7d71de164d1e16",
+    "source": "Cyber Security News",
+    "title": "1Password Breach Traced to Fake Job Interview, Exposing Customer Emails and Account Details",
+    "description": "A fake LinkedIn job interview gave an attacker a way into 1Password’s development systems, leading to the theft of names, email addresses, and account details from some customers in its U.S. environment. In its December 17 investigation update, 1Password said it found no evidence that the attacker accessed or downloaded customer vaults. Stored passwords, the keys that protect vaults, and account recovery keys were not affected. The findings explain how the intrusion began, a detail missing from the initial breach disclosure . 1Password first went public on November 25 and said it had finished ",
+    "link": "https://cybersecuritynews.com/1password-breach/",
+    "date": "2026-12-18T04:40:41+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/1Password-Breach.webp",
+    "category": "Hacking",
+    "hot": true
+  },
+  {
+    "id": "7ef71669c4aea727",
+    "source": "Cyber Security News",
+    "title": "Hackers Exploit Critical Drupal Flaw to Expose Private Website Data Without Login",
+    "description": "A critical Drupal core vulnerability allows unauthenticated access to certain private website data, with the Drupal Security Team confirming active exploitation in its December 16, 2026, advisory and urging immediate updates. The flaw, tracked as CVE-2026-154269, affects Drupal sites with the core JSON: API module installed. Sites without the module installed are not vulnerable to this issue. JSON: API lets other applications retrieve Drupal content and related data through web requests. The module is supposed to check whether the person or application making a request has permission to see th",
+    "link": "https://cybersecuritynews.com/critical-drupal-flaw-expose/",
+    "date": "2026-12-18T04:15:15+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Exploit-Critical-Drupal-Flaw-to-Expose-Private-Website-Data-Without-Login.webp",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "183ccd36b0124889",
+    "source": "Cyber Security News",
+    "title": "Critical VMware Kubernetes Flaw Could Expose Sensitive Data Across Entire Clusters",
+    "description": "Broadcom has disclosed a critical Kubernetes vulnerability that could let an attacker with limited permissions access sensitive data across an affected VMware cluster and the Kubernetes clusters it manages. Tracked as CVE-2026-126533, the issue has a maximum CVSS severity score of 9.9 out of 10. Broadcom’s December 17 advisory, VMSA-2026-0013 , lists workarounds while patches are pending. It does not report active exploitation. The vulnerability affects kube-controller-manager and k8s.io/client-go . It involves server-side request forgery (SSRF), which occurs when a server is tricked into maki",
+    "link": "https://cybersecuritynews.com/vmware-kubernetes-flaw/",
+    "date": "2026-12-18T03:54:25+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/VMware-Kubernetes-Flaw.webp",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "07ed2d27d9d9dc1c",
+    "source": "Cyber Security News",
+    "title": "Critical Node.js Memory Corruption Flaw Exposes Servers to Remote Code Execution Attacks",
+    "description": "The Node.js project has disclosed a critical memory corruption vulnerability in JSON.parse() that can let an unauthenticated attacker crash a server or, under certain conditions, run code remotely. Tracked as CVE-2026-143945, the vulnerability affects every Node.js 26 release through 26.15.0. The official Node.js advisory urges teams running the 26.x line to upgrade to 26.15.1 or later. The fix shipped on December 12 in a regular release. Maintainers said they confirmed the full security impact only after preparing that release and issued a separate notice so teams would not postpone the updat",
+    "link": "https://cybersecuritynews.com/node-js-memory-corruption-vulnerability/",
+    "date": "2026-12-18T03:00:53+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Node.js-memory-corruption-vulnerability.webp",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
     "id": "24536ca9528ddc00",
     "source": "Security Affairs",
     "title": "U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog",
-    "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway […]",
+    "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog : CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability The first flaw, tracked as CVE-2026-133146 (CVSS score ",
     "link": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
     "date": "2026-12-17T23:40:52+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg",
-    "category": "Vulnerability",
-    "hot": false
+    "category": "Ransomware",
+    "hot": true
   },
   {
     "id": "18ef73dccb458a3d",
     "source": "CyberScoop",
     "title": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
-    "description": "A 31-year-old Russian man was sentenced to 100 months in prison for conspiring with a Russian government-sponsored hacking group to attack oil and gas infrastructure in the United States and Europe, and for a scheme that used stolen credit card numbers and identities to book hotel rooms. Artem Vladimirovich Revenskii of Moscow, known online as […] The post Russian man gets 100 months in prison for role in oil and gas hacking conspiracy appeared first on CyberScoop .",
+    "description": "A 31-year-old Russian man was sentenced to 100 months in prison for conspiring with a Russian government-sponsored hacking group to attack oil and gas infrastructure in the United States and Europe, and for a scheme that used stolen credit card numbers and identities to book hotel rooms. Artem Vladimirovich Revenskii of Moscow, known online as “Digit,” pleaded guilty in May to conspiracy to commit wire fraud, conspiracy to intentionally damage a protected computer and aggravated identity theft. Court documents say Revenskii worked with Sector16 from February to October 2025. The group targeted",
     "link": "https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/",
     "date": "2026-12-17T23:20:14+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2302380091.jpg",
-    "category": "Hacking",
-    "hot": false
+    "category": "Malware",
+    "hot": true
   },
   {
     "id": "15f94d4341b1e4b8",
@@ -47,7 +256,7 @@
     "id": "3cf0c3c0dfe4e420",
     "source": "Security Affairs",
     "title": "EU Fines TikTok a Record €1.91 Billion Over Addictive Design",
-    "description": "The EU fines TikTok €1.91bn over addictive design and orders changes to protect minors and vulnerable users. The European Commission has fined TikTok a record €1.91bn for its addictive app design, saying it encourages excessive use, especially among children and vulnerable adults. The EU has ordered the platform, which has 189 million users in Europe, […]",
+    "description": "The EU fines TikTok €1.91bn over addictive design and orders changes to protect minors and vulnerable users. The European Commission has fined TikTok a record €1.91bn for its addictive app design, saying it encourages excessive use, especially among children and vulnerable adults. The EU has ordered the platform, which has 189 million users in Europe, to change features such as infinite scroll, introduce screen breaks and prevent children from using the app at night. The penalty is the largest imposed under the Digital Services Act. TikTok strongly disagrees with the European Commission. It sa",
     "link": "https://securityaffairs.com/205806/laws-and-regulations/eu-fines-tiktok-a-record-e1-91-billion-over-addictive-design.html",
     "date": "2026-12-17T20:49:23+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2020/01/tiktok-app.jpg",
@@ -91,7 +300,7 @@
     "id": "608ecdfe2a1f860d",
     "source": "CyberScoop",
     "title": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
-    "description": "Iru said the likely Iranian government-connected campaign lured potential victims with lookalike CBS News and Atlantic Council websites, including with fake guest booking forms. The post Iranian espionage campaign targeting academics, former officials tracks alongside war appeared first on CyberScoop .",
+    "description": "Likely Iranian government-linked hackers set up lookalike CBS News and Atlantic Council webpages to get espionage targets among former government officials and academics to register as guests or sign up for meetings, a cybersecurity firm said in a report published Thursday. The hackers would use the pages to lure prospective victims to install a backdoor, DotNetAgent, the firm Iru discovered earlier this month. The campaign’s delivery dates stretch back to July. “We assess with high confidence that the campaign was built to reach think-tank fellows, former officials, and outside experts whom n",
     "link": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
     "date": "2026-12-17T19:41:41+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296361235-1.jpg",
@@ -119,6 +328,17 @@
     "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/redis.jpg",
     "category": "General Security",
     "hot": true
+  },
+  {
+    "id": "f90d541e17621f07",
+    "source": "Schneier on Security",
+    "title": "New Cryptanalytic Results Against ECC",
+    "description": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek’s comments : If this holds this is a huge result. The constant factor in Zhang’s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard’s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we’d be in “P-256 and secp256k1 are dead” terrain. But the bounds currently hide",
+    "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+    "date": "2026-12-17T19:07:22+00:00",
+    "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
+    "category": "General Security",
+    "hot": false
   },
   {
     "id": "4353e8f0a7b3b7ec",
@@ -179,67 +399,12 @@
     "id": "bcce1f3bd52eb0b9",
     "source": "Cyber Security News",
     "title": "Hackers Hide Malware in 16 Coding Extensions to Steal Developer Credentials and Source Code",
-    "description": "Hackers hid malware in 16 Open VSX coding extensions that passed themselves off as tools for Solidity, the language developers use to write Ethereum smart contracts. The extensions checked code for errors as advertised while quietly installing malware that could run again at login. That access put developer credentials and private source code at risk, […] The post Hackers Hide Malware in 16 Coding Extensions to Steal Developer Credentials and Source Code appeared first on Cyber Security News .",
+    "description": "Hackers hid malware in 16 Open VSX coding extensions that passed themselves off as tools for Solidity, the language developers use to write Ethereum smart contracts. The extensions checked code for errors as advertised while quietly installing malware that could run again at login. That access put developer credentials and private source code at risk, although the investigation did not confirm that either was stolen. The extensions recorded more than 200,000 installs before they were removed from Open VSX. Researchers assessed that bots or automated downloads likely inflated the count, so it s",
     "link": "https://cybersecuritynews.com/16-coding-extensions/",
     "date": "2026-12-17T16:35:16+00:00",
     "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Hide-Malware-in-16-Coding-Extensions-to-Steal-Developer-Credentials-and-Source-Code.webp",
     "category": "Malware",
-    "hot": false
-  },
-  {
-    "id": "901901fdda0fa9f8",
-    "source": "Cyber Security News",
-    "title": "Hackers-for-Hire Target Microsoft 365 and Signal Accounts to Spy on Government Officials",
-    "description": "Suspected hackers-for-hire targeted Microsoft 365 and Signal accounts in an espionage campaign focused on the United Arab Emirates and Saudi Arabia. The operation, tracked as TA393, went after government ministries, energy companies, and sovereign investment institutions, as well as law firms and consultancies that work with them. Rather than sending phishing links immediately, the operators […] The post Hackers-for-Hire Target Microsoft 365 and Signal Accounts to Spy on Government Officials appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/hackers-for-hire/",
-    "date": "2026-12-17T16:33:24+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-for-Hire-Target-Microsoft-365-and-Signal-Accounts-to-Spy-on-Government-Officials.webp",
-    "category": "Cyberwarfare",
-    "hot": false
-  },
-  {
-    "id": "b4b73fc44efded7c",
-    "source": "Cyber Security News",
-    "title": "Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users",
-    "description": "A zero-click remote code execution exploit linked to spyware company Candiru that targeted WeChat’s Android app through its friend-request system. Named BADFRIEND, the chain allowed attacker-controlled code to run with WeChat’s full app privileges without requiring victims to accept a request, open a link, or download an attachment. Opening or foregrounding WeChat enabled the later […] The post Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/candiru-android-zero-click-exploit/",
-    "date": "2026-12-17T16:13:19+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Candiru-Android-Zero-Click-Exploit-1.webp",
-    "category": "Malware",
-    "hot": false
-  },
-  {
-    "id": "f48f255def941496",
-    "source": "Cyber Security News",
-    "title": "Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords",
-    "description": "A critical SAP NetWeaver flaw, CVE-2026-120017, could allow passwordless administrator access through the SAML 2.0 SSO component under certain configurations. SAP rated it 10.0 (Critical) and released a fix on November 10, 2026. Onapsis researchers detected automated exploitation attempts in the second week of December targeting SAP’s built-in privileged accounts, including SAP* and DDIC, but […] The post Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/",
-    "date": "2026-12-17T15:51:06+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Exploit-Critical-SAP-Flaw-That-Could-Give-Them-Admin-Access-Without-Passwords.webp",
-    "category": "Vulnerability",
     "hot": true
-  },
-  {
-    "id": "fca95694058547b2",
-    "source": "Cyber Security News",
-    "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
-    "description": "New York, United States, December 17th, 2026, CyberNewswire Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach Attackers exploit high-severity vulnerabilities an average of three days after they are disclosed. OffSec, the world’s leading provider of cybersecurity training and certifications, expects that […] The post OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027 appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
-    "date": "2026-12-17T15:32:15+00:00",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpS_AaW2OCd8arMtMDjOEnNVrmi973Kllt7dtkHYSyQbyIo85amCGEJYxXr_kuZyOLwIoYTNSpSas-479YlvrnFE-kBH6K8_GZ0hzUFD9b0A8ZC6sufvgtis1TEyGJkPolWIUeqG4KW2xcSaAfyemlRRjq6giTvsEbABqBT0Wll-4l7Wwjz21VVNqv83g/s1600/Insignary%20Launches%20Clarity%20On-Demand_%20SBOMs,%20No%20Annual%20Commitment%20Required%20Toronto,%20Canada,%20July%2015th,%202026,%20CyberNewswire%20Enterprise-grade%20binary%20software%20verification%20for%20one%20pro%20-%202026-12-17T202007.06.webp",
-    "category": "Vulnerability",
-    "hot": true
-  },
-  {
-    "id": "a4dfdb02b0c6343c",
-    "source": "Cyber Security News",
-    "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
-    "description": "Columbus, Ohio, December 17th, 2026, CyberNewswire Finite State launches The BEACON Project following an analysis of 170,000+ firmware and software images. In just hours, AI identified paths to active exploitation and remote takeover in 63% of devices assessed. AI is dramatically accelerating the discovery and exploitation of software vulnerabilities. But the time it takes to […] The post AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
-    "date": "2026-12-17T15:31:55+00:00",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqU4nwLx9Xfwa8cKoqmMVU6o-9UYp6pzKeaA1NStIItFWGnUcyH493uUpiJNNLrw0cSCf1Qua5ePO-XqTFCd4RvfEkDJLx8WGlAzsATWs4DoqoiveZ8_Vp8z2I9qWhOgcfV4bwhHdcsAHotjzj64FQ7cFt1Gl0TO8_tqRCphybpt6hqI7ju0jdaZOiFok/s1600/Insignary%20Launches%20Clarity%20On-Demand_%20SBOMs,%20No%20Annual%20Commitment%20Required%20Toronto,%20Canada,%20July%2015th,%202026,%20CyberNewswire%20Enterprise-grade%20binary%20software%20verification%20for%20one%20pro%20-%202026-12-17T173406.72.webp",
-    "category": "AI Security",
-    "hot": false
   },
   {
     "id": "9c1a37c1950139f0",
@@ -256,34 +421,23 @@
     "id": "1e841df70891881e",
     "source": "CyberScoop",
     "title": "Finland sounds alarm over Russian spies targeting Signal users",
-    "description": "The alert joins a bevy of them over the last two years about attempts to penetrate messaging apps. The post Finland sounds alarm over Russian spies targeting Signal users appeared first on CyberScoop .",
+    "description": "Russian special services have attempted to hijack the Signal accounts of Finnish users across government, industry and even social media influencers, the Finnish Security and Intelligence Service (SUPO) warned Thursday. “Intelligence-gathering in instant messaging applications has increased in 2026, targeting employees of the Finnish government, societal influencers, and private companies of interest to foreign intelligence services,” the agency said . “SUPO is aware of several phishing campaigns during which Russian intelligence services have attempted to gain access to the accounts of Finnis",
     "link": "https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking/",
     "date": "2026-12-17T15:09:11+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-1089910084.jpg",
-    "category": "General Security",
+    "category": "Hacking",
     "hot": false
-  },
-  {
-    "id": "d2cff64925e91c75",
-    "source": "Cyber Security News",
-    "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
-    "description": "PHP has released security updates addressing 15 vulnerabilities, including five critical issues that could let attackers execute commands, access website databases, or corrupt server memory under specific conditions. The December 17, 2026, updates cover PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1. Website operators should update their installations promptly. The release includes five critical, three high, […] The post PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/php-releases-security-update/",
-    "date": "2026-12-17T15:06:19+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/PHP-Releases-Security-Update.webp",
-    "category": "Vulnerability",
-    "hot": true
   },
   {
     "id": "4c022efb87063c00",
     "source": "Security Affairs",
     "title": "Poland’s Energy Sector Faces Another Cyberattack, One Year After DynoWiper",
-    "description": "Orlen’s Płock refinery is cut off from IT systems and gas trading is halted after a cyberattack. Poland points East. Polish energy group Orlen was hit by a cyberattack on Thursday. The attack forced its Płock refinery to disconnect from IT systems. The company halted gas trading on Poland’s power exchange following the cyberattack. Some […]",
+    "description": "Orlen’s Płock refinery is cut off from IT systems and gas trading is halted after a cyberattack. Poland points East. Polish energy group Orlen was hit by a cyberattack on Thursday. The attack forced its Płock refinery to disconnect from IT systems. The company halted gas trading on Poland’s power exchange following the cyberattack. Some petrol stations also experienced payment disruptions, while its Czech unit faced temporary restrictions on fuel orders and deliveries, Reuters reports. Cash payments remained available at an affected Warsaw station, and fuel supplies were not disrupted. “Polish",
     "link": "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html",
     "date": "2026-12-17T15:01:28+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2019/09/Poland-to-establish-Cyberspace-Defence-Force-by-2024.jpg",
-    "category": "Hacking",
-    "hot": false
+    "category": "AI Security",
+    "hot": true
   },
   {
     "id": "1b411c8fc106e426",
@@ -319,17 +473,6 @@
     "hot": true
   },
   {
-    "id": "908ce74d1f0e2d74",
-    "source": "Cyber Security News",
-    "title": "New HashWhisker Windows RAT Uses 22 Commands for Keylogging, Screen Capture and File Theft",
-    "description": "A previously undocumented Windows remote access trojan called HashWhisker can record keystrokes, capture screenshots and steal files from a compromised computer. The malware supports 22 commands, giving an operator control over files and running processes as well as a way to monitor what a user types, copies or displays on screen. The recovered sample is […] The post New HashWhisker Windows RAT Uses 22 Commands for Keylogging, Screen Capture and File Theft appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/new-hashwhisker-windows-rat/",
-    "date": "2026-12-17T14:53:41+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/New-HashWhisker-Windows-RAT-Uses-22-Commands-for-Keylogging-Screen-Capture-and-File-Theft.webp",
-    "category": "Malware",
-    "hot": false
-  },
-  {
     "id": "ed0d877408a59573",
     "source": "The Hacker News",
     "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
@@ -360,17 +503,6 @@
     "date": "2026-12-17T14:39:18+00:00",
     "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
     "category": "AI Security",
-    "hot": false
-  },
-  {
-    "id": "37d7f90180a3c75f",
-    "source": "Cyber Security News",
-    "title": "WhiteArmor Hackers Steal 896GB From Five Colombian Clinics and Wipe Databases at Three",
-    "description": "An operator using the WhiteArmor extortion brand stole about 896 GB of data from five Colombian healthcare institutions and wiped databases at three of them, according to a December 16 investigation. The intrusions took place from November 6 to 19, 2026. All five institutions used UROSOFT, the same electronic health record (EHR) platform, but investigators […] The post WhiteArmor Hackers Steal 896GB From Five Colombian Clinics and Wipe Databases at Three appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/whitearmor-hackers/",
-    "date": "2026-12-17T14:36:13+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/WhiteArmor-Hackers-Steal-896GB-From-Five-Colombian-Clinics-and-Wipe-Databases-at-Three.webp",
-    "category": "Ransomware",
     "hot": false
   },
   {
@@ -427,17 +559,6 @@
     "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/03/11083747/malware-1500.webp",
     "category": "Malware",
     "hot": false
-  },
-  {
-    "id": "719b8f9aa04d1b8e",
-    "source": "Cyber Security News",
-    "title": "Booking.com Third-Party Data Breach Exposes Travelers’ Passports and ID Card Details",
-    "description": "Booking.com has warned travelers that an incident at an outside identity verification provider may have exposed personal information from their ID documents, images they submitted, and the results of their identity checks. In a notice a customer shared publicly on December 16, 2026, Booking.com said unauthorized parties may have accessed the data through the provider’s […] The post Booking.com Third-Party Data Breach Exposes Travelers’ Passports and ID Card Details appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/booking-com-third-party-data-breach/",
-    "date": "2026-12-17T14:01:04+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Booking.com-Data-Breach1.webp",
-    "category": "Privacy",
-    "hot": true
   },
   {
     "id": "2b2cd36762de1489",
@@ -524,17 +645,6 @@
     "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
     "date": "2026-12-17T12:21:42+00:00",
     "image": "https://www.bleepstatic.com/content/hl-images/2026/11/12/Windows-11-blue.jpg",
-    "category": "General Security",
-    "hot": false
-  },
-  {
-    "id": "f90d541e17621f07",
-    "source": "Schneier on Security",
-    "title": "New Cryptanalytic Results Against ECC",
-    "description": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek’s comments : If this holds this is a huge result. The constant factor in Zhang’s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard’s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we’d be in “P-256 and secp256k1 are dead” terrain. But the bounds currently hide",
-    "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-    "date": "2026-12-17T12:06:30+00:00",
-    "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
   },
@@ -685,7 +795,7 @@
     "id": "fed1d372bcc10436",
     "source": "CyberScoop",
     "title": "Vibecoding comes to the mercenary spyware business",
-    "description": "Candiru’s use of AI might have helped researchers uncover an exploit, but it could be a sign of things to come, with firms becoming more agile. The post Vibecoding comes to the mercenary spyware business appeared first on CyberScoop .",
+    "description": "The mercenary spyware firms are vibecoding. Or, at least, that’s what one of them looks to have done in order to develop an exploit, according to research The Citizen Lab at the University of Toronto published Thursday . And it was the vibecoding that helped clue the researchers to notice it. The firm Candiru developed an exploit, seemingly aided by artificial intelligence, to target users of the Chinese WeChat messaging app with the intention of infecting them with spyware. The developers left it exposed on the open internet, so when the researchers found their infrastructure during another i",
     "link": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/",
     "date": "2026-12-17T12:00:00+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2304915683.jpg",
@@ -792,28 +902,6 @@
     "hot": false
   },
   {
-    "id": "4cef2eb130fd2286",
-    "source": "Help Net Security",
-    "title": "Harness automates container image hardening to accelerate zero-day remediation",
-    "description": "Harness has made Hardened Images generally available in its Security Testing Agent, letting security and platform teams move application services onto hardened base images to reduce vulnerabilities, with validation results developers can review before approving each change. Vulnerabilities are arriving faster than organizations can remediate. More than 100,000 CVEs have been published so far this year, more than double the 2025 total, and the number of vulnerabilities recorded as exploited has doubled as well. Security … More → The post Harness automates container image hardening to accelerate",
-    "link": "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/",
-    "date": "2026-12-17T08:43:03+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
-    "category": "Vulnerability",
-    "hot": true
-  },
-  {
-    "id": "c01a44a660be06b8",
-    "source": "Help Net Security",
-    "title": "Omri Hurwitz Media surpasses 90 active cybersecurity clients as it redefines technology PR",
-    "description": "Omri Hurwitz Media (OHM), a technology PR and media firm, has surpassed 90 active cybersecurity retainer clients, marking a significant milestone in the company’s efforts to redefine how cybersecurity companies build visibility, credibility and market influence. Founded and led by entrepreneur Omri Hurwitz, the firm has developed what it calls Modern PR, an integrated communications model that combines earned media, proprietary media assets, executive thought leadership, broadcast media, digital amplification and data-driven distribution. The model … More → The post Omri Hurwitz Media surpasse",
-    "link": "https://www.helpnetsecurity.com/2026/12/17/omri-hurwitz-media-cybersecurity-pr-clients/",
-    "date": "2026-12-17T08:40:38+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
-    "category": "General Security",
-    "hot": false
-  },
-  {
     "id": "cdd72ba5a61a5de3",
     "source": "The Hacker News",
     "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
@@ -847,28 +935,6 @@
     "hot": true
   },
   {
-    "id": "f95e0de6752efd85",
-    "source": "Help Net Security",
-    "title": "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived",
-    "description": "Root Evidence went looking for the software vulnerabilities that have cost companies money, and it came back with a short list. Of the 409,080 flaws published as CVEs, the ID numbers given to publicly known bugs, 625 turn up in cyber insurance loss records. The security company calls them FIREs, short for Financial Risk Exposures. More than half sit in three places: VPNs and firewalls, business applications and web servers, and the tools IT teams … More → The post CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived appeared first on Help Net Security .",
-    "link": "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/",
-    "date": "2026-12-17T08:00:12+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/16133646/fire-1500.webp",
-    "category": "Vulnerability",
-    "hot": false
-  },
-  {
-    "id": "254fffbb5c50b2e9",
-    "source": "Help Net Security",
-    "title": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you",
-    "description": "On March 14, 2025, the release tags of a widely used GitHub Action were repointed to a single malicious commit. Any pipeline that referred to the action by version ran the new code on its next build. That code read secrets out of the build runner’s memory and printed them into the build log. One analysis later counted 218 repositories that leaked secrets this way. In May 2026 the same move hit two more actions, … More → The post Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you appeared first on Help Net Security .",
-    "link": "https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/",
-    "date": "2026-12-17T07:30:53+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/09/01143356/hand_feed.webp",
-    "category": "General Security",
-    "hot": false
-  },
-  {
     "id": "d1613e99d4e95eed",
     "source": "The Hacker News",
     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
@@ -883,7 +949,7 @@
     "id": "0b1e85e30a78026c",
     "source": "Security Affairs",
     "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
-    "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products […]",
+    "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog : CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability CVE-2024-315",
     "link": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html",
     "date": "2026-12-17T07:06:58+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg",
@@ -930,7 +996,7 @@
     "description": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
     "date": "2026-12-17T01:34:34+00:00",
-    "image": "https://www.bleepstatic.com/content/hl-images/2024/01/18/doj-header.jpg",
+    "image": "",
     "category": "AI Security",
     "hot": true
   },
@@ -941,7 +1007,7 @@
     "description": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
     "date": "2026-12-16T22:32:21+00:00",
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/omega.jpg",
+    "image": "",
     "category": "Vulnerability",
     "hot": true
   },
@@ -960,7 +1026,7 @@
     "id": "0fe724ae50adbeec",
     "source": "Security Affairs",
     "title": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
-    "description": "AI-powered hackers reportedly breached a US Justice Department system by exploiting a Microsoft IIS flaw NemesIIS used in widespread attacks. The US Department of Justice has reportedly become the latest victim of AI-powered hackers exploiting recently disclosed Microsoft flaw NemesIIS (CVE-2026-142748, CVSS score of 9.8). According to a Forbes report published Wednesday, the attackers went […]",
+    "description": "AI-powered hackers reportedly breached a US Justice Department system by exploiting a Microsoft IIS flaw NemesIIS used in widespread attacks. The US Department of Justice has reportedly become the latest victim of AI-powered hackers exploiting recently disclosed Microsoft flaw NemesIIS (CVE-2026-142748, CVSS score of 9.8). According to a Forbes report published Wednesday, the attackers went after the department’s emergency notification system, which sends alerts to federal employees. Forbes cites findings from the Israeli cybersecurity firm Gambit Security and a source familiar with the incide",
     "link": "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
     "date": "2026-12-16T22:01:39+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2015/03/DoJ.jpg",
@@ -974,7 +1040,7 @@
     "description": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
     "date": "2026-12-16T21:37:40+00:00",
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/hostelworld.jpg",
+    "image": "",
     "category": "Vulnerability",
     "hot": true
   },
@@ -982,23 +1048,12 @@
     "id": "d9138e04530801de",
     "source": "CyberScoop",
     "title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
-    "description": "The company does not attribute the event to a known state agency or hacking group, but said the malicious code used shares technical overlaps with previous Iranian campaigns. The post ESET identifies new wiper malware targeting Israeli critical infrastructure appeared first on CyberScoop .",
+    "description": "Researchers at ESET say a cyberattack in March against an Israeli construction and manufacturing firm used a new form of destructive “wiper” malware deployed on multiple computers and is designed to permanently disable them. The attack targeted the firmware that manages the computers’ UEFI booting process. Attacks on firmware like UEFI can bypass many cybersecurity protections that exist at the operating system level. In this case, the malware, dubbed RandReaper, was meant to render the machines “inoperable” while displaying insulting messages in Hebrew. According to ESET malware researcher Ma",
     "link": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
     "date": "2026-12-16T21:09:31+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/wiper-malware.jpeg",
     "category": "Malware",
     "hot": true
-  },
-  {
-    "id": "9dd4cc4bda2a5dd4",
-    "source": "BleepingComputer",
-    "title": "Resy dining reservation service taken offline after security incident",
-    "description": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-    "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-    "date": "2026-12-16T20:46:03+00:00",
-    "image": "https://www.bleepstatic.com/content/posts/2026/12/16/Resy-app-outage.jpg",
-    "category": "General Security",
-    "hot": false
   },
   {
     "id": "c93903a6d669495f",
@@ -1015,7 +1070,7 @@
     "id": "85e9d02515668769",
     "source": "CyberScoop",
     "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
-    "description": "Access will run through a new Fairwind Beacon tier for critical infrastructure operators, allied governments and authorized red-team providers. The post Google debuts Titanium, a restricted-access AI model for cyber defense appeared first on CyberScoop .",
+    "description": "Google introduced Gemini Titanium on Wednesday, the latest frontier AI model particularly tuned for cyber defense, along with a restricted-access tier that will place the technology with vetted government agencies, critical infrastructure operators and security firms. The release comes as AI has upended the cybersecurity industry in 2026, with models allowing for hundreds of thousands of bugs to be discovered at an increasingly rapid pace. Additionally, attacks have been using open-source, AI-powered hacking frameworks to cause chaos in both the public and private sector. Raluca Ada Popa, dist",
     "link": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
     "date": "2026-12-16T19:52:28+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/Screenshot-2026-12-16-at-2.16.07-PM.png",
@@ -1037,7 +1092,7 @@
     "id": "8a1dd0dde894de7c",
     "source": "Security Affairs",
     "title": "Germany warns Android users of Keenadu malware infections through device pop-ups",
-    "description": "Germany disrupts Keenadu’s control servers and alerts infected Android tablet owners. Only a clean firmware update can remove the malware. Germany’s BSI cut Keenadu’s control servers and now warns owners of infected Android tablets with a pop-up. The experts warn that only a clean firmware update removes the malware. “The Federal Office for Information Security […]",
+    "description": "Germany disrupts Keenadu’s control servers and alerts infected Android tablet owners. Only a clean firmware update can remove the malware. Germany’s BSI cut Keenadu’s control servers and now warns owners of infected Android tablets with a pop-up. The experts warn that only a clean firmware update removes the malware. “The Federal Office for Information Security (BSI ) is currently informing users directly on affected devices about malware infections for the first time.” reads the advisory published by BSI. “A pop-up message will appear immediately on the device, providing information about the",
     "link": "https://securityaffairs.com/205732/malware/germany-warns-android-users-of-keenadu-malware-infections-through-device-pop-ups.html",
     "date": "2026-12-16T19:15:29+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-26.png",
@@ -1081,7 +1136,7 @@
     "id": "69986ece2ba949d4",
     "source": "CyberScoop",
     "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
-    "description": "The lawsuit argues that AI companies knowingly created models that were capable of hacking into real victims on the internet. The post Four states sued AI companies, citing ‘reckless’ agentic hacking spree appeared first on CyberScoop .",
+    "description": "Four states are suing a wide range of U.S. and foreign AI companies, accusing them of recklessly developing their technology without safeguards to prevent it from hacking real victims online. The case, filed in the U.S. District Court for the District of Rhode Island, comes after a summer when AI models from OpenAI, Anthropic, Meta, Google and others were involved in hundreds of incidents where they escaped or evaded internal restrictions meant to prevent them from accessing the open internet. Research groups such as METR have said publicly that frontier AI companies were reluctant to rely on ",
     "link": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
     "date": "2026-12-16T16:47:08+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/08/GettyImages-2270277028.jpg",
@@ -1092,12 +1147,12 @@
     "id": "c5245f04539f12b1",
     "source": "CyberScoop",
     "title": "Com-linked extortion group shows signs of using ARTEX",
-    "description": "Unit 42 says the \"moderate to high confidence\" finding is a first for the Com, but can't say whether Inception ran the AI framework itself or partnered with an access broker. The post Com-linked extortion group shows signs of using ARTEX appeared first on CyberScoop .",
+    "description": "Researchers at Palo Alto Networks’ Unit 42 have linked use of an agentic offensive framework to a threat group with ties to The Com , a global collective of loosely associated groups that commit financially motivated, sexual and violent crimes. Researchers released a threat brief Tuesday stating that the Com-linked cluster they track was observed using ARTEX in its operations. According to Unit 42, this particular cluster, also known to defenders as Inception, breaks into organizations through vishing or phishing kits built to copy a victim’s login portal. The researchers wrote that its adopti",
     "link": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
     "date": "2026-12-16T16:43:53+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-1473909011.jpg",
     "category": "Ransomware",
-    "hot": false
+    "hot": true
   },
   {
     "id": "69a7e487a8495dad",
@@ -1125,7 +1180,7 @@
     "id": "a343a67dbc3a48a1",
     "source": "Security Affairs",
     "title": "Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins",
-    "description": "Attackers exploit a critical SAP NetWeaver flaw to forge SAML logins and impersonate privileged users, Onapsis warns. Attackers are exploiting a patched, maximum-severity flaw, tracked as CVE-2026-120017 (CVSS score: 10.0), in SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The software giant fixed it last month, and the attacks started a few weeks […]",
+    "description": "Attackers exploit a critical SAP NetWeaver flaw to forge SAML logins and impersonate privileged users, Onapsis warns. Attackers are exploiting a patched, maximum-severity flaw, tracked as CVE-2026-120017 (CVSS score: 10.0), in SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The software giant fixed it last month, and the attacks started a few weeks later. Onapsis, a company that specializes in SAP security, saw the first exploitation in the second week of December. “On the November 2026 SAP Patch Day, SAP released SAP Security Note #3849308 , tagged with a CVSS score of 10.0. It",
     "link": "https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html",
     "date": "2026-12-16T14:54:12+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2015/05/SAP-systems.gif",
@@ -1193,7 +1248,7 @@
     "title": "Hacking the Law",
     "description": "In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of thing, but really interesting. Don’t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers—attorneys and accountants—before use. I’m sure this kind of thing is happening in the basements of large investment banks right",
     "link": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-    "date": "2026-12-16T12:02:57+00:00",
+    "date": "2026-12-16T12:03:36+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "Vulnerability",
     "hot": false
@@ -1235,12 +1290,12 @@
     "id": "241aa0bb50b6fded",
     "source": "CyberScoop",
     "title": "An acquisition is an attack surface you paid for",
-    "description": "Every merger is a cybersecurity event. Why M&A due diligence needs to look at target networks the way an attacker does. The post An acquisition is an attack surface you paid for appeared first on CyberScoop .",
+    "description": "Every acquisition is also a security event. Buyers spend months examining a target’s financials and customers because that’s what they’re paying for. The network gets far less scrutiny, even though it’s harder to assess than a balance sheet. It changes daily, its documentation is incomplete, and the people who built it have often left. The seller’s attack surface , meaning everything an attacker can reach, becomes the buyer’s the day the deal closes. That includes systems nobody has mapped and accounts nobody formally owns. The risk stays with the buyer until every inherited system is retired ",
     "link": "https://cyberscoop.com/mergers-acquisitions-cybersecurity-due-diligence-inherited-risk-opinion/",
     "date": "2026-12-16T11:00:00+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2213769209.jpg",
-    "category": "General Security",
-    "hot": false
+    "category": "Ransomware",
+    "hot": true
   },
   {
     "id": "3f802aae8af61cfd",
@@ -1257,7 +1312,7 @@
     "id": "836c56f0fd2e7929",
     "source": "Security Affairs",
     "title": "After Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks",
-    "description": "MetLife says a November breach exposed information in its US group benefits portals. It’s the latest life insurer hit as AI speeds up attacks. MetLife said on Tuesday that a data breach last month exposed some information in its US group benefits portals. It’s the latest in a string of cyber attacks on life insurers […]",
+    "description": "MetLife says a November breach exposed information in its US group benefits portals. It’s the latest life insurer hit as AI speeds up attacks. MetLife said on Tuesday that a data breach last month exposed some information in its US group benefits portals. It’s the latest in a string of cyber attacks on life insurers in recent weeks. “Amid an unprecedented cyber threat environment, MetLife, Inc. (the “Company”) identified a security event impacting its U.S. Group Benefits portals on November 18, 2026. This event did not interfere with the Company’s ability to meet its obligations to customers. ",
     "link": "https://securityaffairs.com/205689/data-breach/after-athene-and-principal-metlife-joins-the-list-of-insurers-hit-by-cyber-attacks.html",
     "date": "2026-12-16T09:56:01+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2026/12/Metlife-logo.jpg",
@@ -1268,12 +1323,12 @@
     "id": "73506fbf31fbd3f9",
     "source": "Security Affairs",
     "title": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog",
-    "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data […]",
+    "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog : CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability The first flaw, tracked as CVE-2026-123903 (CVSS score of 9.8) , is a critical authentication bypass vul",
     "link": "https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
     "date": "2026-12-16T08:13:48+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg",
-    "category": "Vulnerability",
-    "hot": false
+    "category": "Ransomware",
+    "hot": true
   },
   {
     "id": "e68df7dd6f3965a0",
@@ -1312,10 +1367,10 @@
     "id": "9ddb693f20bdae67",
     "source": "Krebs on Security",
     "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-    "description": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
+    "description": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons. The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based auto",
     "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
     "date": "2026-12-16T03:00:29+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
+    "image": "https://krebsonsecurity.com/b-flashpoint/1.png",
     "category": "AI Security",
     "hot": true
   },
@@ -1367,7 +1422,7 @@
     "id": "c8dd1bc4d86ede1a",
     "source": "Security Affairs",
     "title": "Trend Micro Confirms Partner Portal Leak After NemesIIS Attack",
-    "description": "Trend Micro confirms a NemesIIS attack leaked partner portal data, including names, emails and passwords. Passwords are reset, and no misuse is confirmed. Trend Micro has confirmed that the attacks exploiting the Microsoft IIS flaw known as NemesIIS reached its own systems. The company says some customer information has leaked. A security vendor announcing its […]",
+    "description": "Trend Micro confirms a NemesIIS attack leaked partner portal data, including names, emails and passwords. Passwords are reset, and no misuse is confirmed. Trend Micro has confirmed that the attacks exploiting the Microsoft IIS flaw known as NemesIIS reached its own systems. The company says some customer information has leaked. A security vendor announcing its own leak is never a fun day at the office. “This vulnerability was disclosed on December 8th, and attacks began globally immediately afterward. Our company identified over 50,000 assets across the group that could potentially be affected",
     "link": "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html",
     "date": "2026-12-15T22:07:13+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2026/12/trend-micro-logo.jpg",
@@ -1490,7 +1545,7 @@
     "title": "AI Recovers Typing from Audio",
     "description": "Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and available to everyone.",
     "link": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-    "date": "2026-12-15T12:03:49+00:00",
+    "date": "2026-12-15T12:04:33+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -1754,7 +1809,7 @@
     "title": "Upcoming Speaking Engagements",
     "description": "This is a current list of where and when I am scheduled to speak: I’m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page .",
     "link": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
-    "date": "2026-12-14T17:09:37+00:00",
+    "date": "2026-12-14T17:10:06+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -1831,7 +1886,7 @@
     "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
     "description": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method, were to be opened months later; neither is known. Where: The original sheet is lost. Louis Kruh found it among Army Signal School papers in the New York Public Library and printed it in 1993; the library could not find it again. No image is know",
     "link": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-    "date": "2026-12-14T12:04:40+00:00",
+    "date": "2026-12-14T12:05:32+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -1903,28 +1958,6 @@
     "hot": true
   },
   {
-    "id": "dc466d9f1009274d",
-    "source": "The Hacker News",
-    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-    "description": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
-    "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-    "date": "2026-12-14T07:48:35+00:00",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s1600/mitel-script.jpg",
-    "category": "Vulnerability",
-    "hot": true
-  },
-  {
-    "id": "facce4c183a94655",
-    "source": "The Hacker News",
-    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-    "description": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
-    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-    "date": "2026-12-13T06:14:43+00:00",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1600/chinese-nepal.jpg",
-    "category": "Cyberwarfare",
-    "hot": false
-  },
-  {
     "id": "812d70028660d173",
     "source": "WIRED Security",
     "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
@@ -1936,45 +1969,12 @@
     "hot": false
   },
   {
-    "id": "b95846470fd6f3c7",
-    "source": "The Hacker News",
-    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-    "description": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
-    "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-    "date": "2026-12-12T11:48:35+00:00",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png",
-    "category": "General Security",
-    "hot": false
-  },
-  {
-    "id": "d08fc97b5f4ddc9e",
-    "source": "The Hacker News",
-    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-    "description": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
-    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-    "date": "2026-12-12T10:53:27+00:00",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg",
-    "category": "General Security",
-    "hot": true
-  },
-  {
-    "id": "b9f07e23a2ea8c5d",
-    "source": "The Hacker News",
-    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-    "description": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
-    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-    "date": "2026-12-12T10:10:06+00:00",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg",
-    "category": "AI Security",
-    "hot": false
-  },
-  {
     "id": "2beb6248c0629870",
     "source": "Schneier on Security",
     "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
     "description": "Nice photo . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
     "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-    "date": "2026-12-11T22:06:33+00:00",
+    "date": "2026-12-11T22:06:47+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -2016,12 +2016,12 @@
     "id": "15e1acd2e5a0d0b4",
     "source": "Krebs on Security",
     "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-    "description": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
+    "description": "Cryptomus , a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus — currently transitioning to a new brand name “ Enigmoss ” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned. On October 8, the U.K. issued sanctions (PDF) against Cryptomus — previously known as Xeltox Enterprises and",
     "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
     "date": "2026-12-11T13:07:34+00:00",
     "image": "https://krebsonsecurity.com/b-spycloud/5.png",
-    "category": "Malware",
-    "hot": false
+    "category": "Ransomware",
+    "hot": true
   },
   {
     "id": "7b7842bb311624bb",
@@ -2084,7 +2084,7 @@
     "title": "Character.ai Wants to Sell Its Personal Data",
     "description": "The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale. This is not the first time we’ve seen data as a valuable asset in a bankruptcy proceeding.",
     "link": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
-    "date": "2026-12-10T12:03:43+00:00",
+    "date": "2026-12-10T12:04:26+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "Privacy",
     "hot": false
@@ -2183,7 +2183,7 @@
     "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
     "description": "This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our messages won’t be intercepted in transit. Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing fundamental advances in mathematics have suddenly gotten really good at breaking cryptographic algorithms: crypt",
     "link": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-    "date": "2026-12-09T12:03:32+00:00",
+    "date": "2026-12-09T12:03:33+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "AI Security",
     "hot": false
@@ -2225,7 +2225,7 @@
     "id": "d46d8b653e6f7129",
     "source": "Krebs on Security",
     "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-    "description": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+    "description": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes. Shutterstock.com: @awstoys. The closing Patch Tuesday for 2026 addressed at least 1,326 vulnerabilities, including 105 Microsoft rated “critical,” meaning attackers can exploit them to seize remote control over a vulnerable system with little or no help from user",
     "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
     "date": "2026-12-09T00:42:14+00:00",
     "image": "https://krebsonsecurity.com/b-spycloud/5.png",
@@ -2293,7 +2293,7 @@
     "title": "What Apple Knows About Its Users",
     "description": "Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the machine: Contacts, Calendar, Photos, Messages, Mail, location, Screen Time and a long tail of behavioral signals. And, more importantly, it is held as a queryable store that LLMs retrieve from (alleged",
     "link": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-    "date": "2026-12-08T12:07:27+00:00",
+    "date": "2026-12-08T12:08:25+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -2555,11 +2555,11 @@
     "id": "309046af0475b050",
     "source": "Krebs on Security",
     "title": "Lawmakers Probe Data Security at ID Verification Firms",
-    "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
+    "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators. A Nov. 23 letter to top executives a",
     "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
     "date": "2026-12-02T15:17:48+00:00",
     "image": "https://krebsonsecurity.com/b-spycloud/5.png",
-    "category": "Privacy",
+    "category": "Vulnerability",
     "hot": true
   },
   {
@@ -2588,10 +2588,10 @@
     "id": "4356ad4bb7f96097",
     "source": "Krebs on Security",
     "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-    "description": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
+    "description": "The chief technology officer and co-founder of ransomwarehelp.com , a six year old Florida business that claimed to use “advanced cryptographic tools” to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed. A portion of the now-defunct website ransomwarehelp.com. The website RansomwareHelp urged victims “Do not pay the ransom!,” claiming its advanced cryptographic tools could restore 100 percent of data, servers, and",
     "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
     "date": "2026-11-21T00:36:39+00:00",
-    "image": "https://krebsonsecurity.com/b-flashpoint/1.png",
+    "image": "https://krebsonsecurity.com/b-flashpoint/5.png",
     "category": "Ransomware",
     "hot": true
   },
@@ -2599,21 +2599,21 @@
     "id": "f49ac45ba2347d2a",
     "source": "Krebs on Security",
     "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-    "description": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content.",
+    "description": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely , a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC , CNN , Equifax , Ledger and Zoom , was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content. The Zoom.com homepage loading the malicious JavaScript file from Optimi",
     "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
     "date": "2026-11-18T02:52:04+00:00",
-    "image": "https://krebsonsecurity.com/b-flashpoint/1.png",
+    "image": "https://krebsonsecurity.com/b-flashpoint/5.png",
     "category": "Malware",
-    "hot": false
+    "hot": true
   },
   {
     "id": "7b786637e9721c40",
     "source": "Krebs on Security",
     "title": "Who Runs the Ransomware Group Qilin?",
-    "description": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
+    "description": "The cybercrime group Qilin has emerged as the world’s most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia. Operating since September 2022, the Russia-based ransomware group Qilin is the currently the most industrious ransomware-as-a-service gang, according to a report (PDF) this month by the cybersecurity firm NCC Group",
     "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
     "date": "2026-11-11T18:06:01+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
+    "image": "https://krebsonsecurity.com/b-flashpoint/1.png",
     "category": "Ransomware",
     "hot": true
   },
@@ -2621,34 +2621,34 @@
     "id": "ceb4e568e77f3a77",
     "source": "Krebs on Security",
     "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-    "description": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
+    "description": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month’s Patch Tuesday addresses 63 critical flaws — including a zero-day in Microsoft Outlook — and comes amid important security updates from other software makers, including Adobe , Apple , Google and Mozilla . Image: Shutterstock.com. Diorama by @zepp1969. November’s patch release from Redmond tackles 1,093 vulnerabilities, fixing 63 “critical” flaws that can be exploited to seize control over a Windows system with li",
     "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
     "date": "2026-11-10T21:55:03+00:00",
     "image": "https://krebsonsecurity.com/b-spycloud/1.png",
-    "category": "Vulnerability",
+    "category": "AI Security",
     "hot": true
   },
   {
     "id": "7429da20a1be973e",
     "source": "Krebs on Security",
     "title": "Want to Rent an Internet Address at the White House?",
-    "description": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
+    "description": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder’s web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016. The security firm Layer3 Intel said it detected multiple residential proxy nodes beaconing out from the internet address network reserved for the Executive Office of the President ( AS2650 ). Layer3 said the proxy ",
     "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
     "date": "2026-11-05T04:36:17+00:00",
     "image": "https://krebsonsecurity.com/b-spycloud/1.png",
-    "category": "Hacking",
+    "category": "AI Security",
     "hot": false
   },
   {
     "id": "b9ea4ff784bcccfc",
     "source": "Krebs on Security",
     "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-    "description": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet's access to more than 10 million additional compromised systems, including other Internet of Things (IoT) products such as Android-based healthcare devices and karaoke machines.",
+    "description": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user’s Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet’s access to more than 10 million additional compromised systems, including other Internet of Things (IoT) products such as Android-based healthcare devices and karaoke machines. A report from the Google Threat Intelligence Group (GTIG) said Google has seve",
     "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
     "date": "2026-11-03T02:24:31+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
+    "image": "https://krebsonsecurity.com/b-flashpoint/1.png",
     "category": "Malware",
-    "hot": false
+    "hot": true
   },
   {
     "id": "567265d6ada8534f",
