@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:30:08.897700+00:00",
+  "updated": "2026-12-19T08:28:50.941854+00:00",
   "sources": [
     {
       "name": "The Hacker News",
@@ -16,8 +16,9 @@
     {
       "name": "Krebs on Security",
       "url": "https://krebsonsecurity.com/feed/",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "Dark Reading",
@@ -110,8 +111,8 @@
   ],
   "image_fallback": {
     "enabled": true,
-    "articles_checked": 145,
-    "images_found": 139,
+    "articles_checked": 135,
+    "images_found": 131,
     "by_source": {
       "BleepingComputer": 11,
       "Schneier on Security": 10,
@@ -120,8 +121,7 @@
       "SecurityWeek": 10,
       "Help Net Security": 10,
       "CISA Advisories": 30,
-      "NIST Cybersecurity": 40,
-      "Krebs on Security": 8
+      "NIST Cybersecurity": 40
     }
   }
 }
