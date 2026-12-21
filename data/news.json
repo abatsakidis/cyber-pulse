@@ -1,5 +1,225 @@
 [
   {
+    "id": "5c7b56819fa38f49",
+    "source": "Cyber Security News",
+    "title": "Google Gemini Flaw Let Anyone See Other Users’ Private Chat Titles Without Login",
+    "description": "Google fixed a privacy vulnerability in its Gemini web app that let people see titles from other users’ private chats without signing in. Security researcher Paul Koeck found that Gemini’s live task notifications carried conversation titles across accounts, sometimes before a task had finished. The exposure did not require a victim to click a link or share a conversation. It did not reveal full prompts, Gemini’s replies, or chat histories. In his December 19 disclosure , Koeck said Google marked the issue as fixed on November 19, 2026. A follow-up test nine days later produced no conversation ",
+    "link": "https://cybersecuritynews.com/google-gemini-chat-titles-vulnerability/",
+    "date": "2026-12-21T08:45:52+00:00",
+    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/dcf72845-02b8-48b1-2a87-6b367e52da00/public",
+    "category": "Vulnerability",
+    "hot": false
+  },
+  {
+    "id": "dead5f95b5b480bf",
+    "source": "SecurityWeek",
+    "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+    "description": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .",
+    "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+    "date": "2026-12-21T08:37:18+00:00",
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/07/AI-artificial-intelligence-alliance.webp",
+    "category": "AI Security",
+    "hot": false
+  },
+  {
+    "id": "97b45ee0335dd9e4",
+    "source": "Cyber Security News",
+    "title": "Five 7-Zip ZS Vulnerabilities Expose Users to Memory Leaks and Potential Code Execution",
+    "description": "GitHub Security Lab disclosed five vulnerabilities in 7-Zip ZS that can crash the archive tool, expose data from its memory , or potentially let an attacker run code. The December 18, 2026, disclosure covers a separate version of 7-Zip that adds support for more compression methods. Users should update to v26.05-v1.5.7-R1 or a newer release that includes the fixes. Researcher Jaroslav Lobačevski tested a build made shortly after the v25.01-v1.5.7-R4 release. Some flaws also affect earlier builds that include the same compression or file-handling features. The GitHub Security Lab advisory docum",
+    "link": "https://cybersecuritynews.com/five-7-zip-zs-vulnerabilities/",
+    "date": "2026-12-21T08:32:31+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Five-7-Zip-ZS-Vulnerabilities-Expose-Users-to-Memory-Leaks-and-Potential-Code-Execution.webp",
+    "category": "Vulnerability",
+    "hot": false
+  },
+  {
+    "id": "afe96ea4f1e2672a",
+    "source": "Help Net Security",
+    "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+    "description": "Native Instruments is emailing customers who may be affected by a data breach involving their account information, the music technology company disclosed. The Berlin-based firm is behind music production and DJ tools such as Kontakt, Maschine and Traktor. “On 1 December 2026, Native Instruments identified that a technical access credential belonging to a related party had been used to copy a limited set of customer account information from our systems without authority. The credential had … More → The post Native Instruments discloses customer data breach caused by an unrevoked credential appe",
+    "link": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+    "date": "2026-12-21T08:28:26+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/21083237/native_instruments-1500.webp",
+    "category": "Privacy",
+    "hot": true
+  },
+  {
+    "id": "3c037798e3c93641",
+    "source": "Cyber Security News",
+    "title": "Braodo Stealer Uses GitHub-Hosted Python Malware to Steal Browser Passwords and Credit Card Data",
+    "description": "A new wave of Braodo Stealer attacks uses GitHub-hosted archives to deliver Python malware that steals saved browser passwords, session cookies, and stored credit card data from Windows computers. The malware also checks for access to Meta advertising accounts and sends collected information to the operators through Telegram. The archive brings its own Python runtime, so the malware can run even on a computer that has never had Python installed. The campaign starts with Windows batch files disguised as travel bookings, dental X-rays, wedding invitations, and project updates. Those names give r",
+    "link": "https://cybersecuritynews.com/braodo-stealer/",
+    "date": "2026-12-21T08:27:54+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Braodo-Stealer-Uses-GitHub-Hosted-Python-Malware-to-Steal-Browser-Passwords-and-Credit-Card-Data.webp",
+    "category": "Malware",
+    "hot": false
+  },
+  {
+    "id": "62ebe09530eda9e3",
+    "source": "SecurityWeek",
+    "title": "Konami Data Breach May Affect 2.2 Million Records",
+    "description": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .",
+    "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+    "date": "2026-12-21T08:26:35+00:00",
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Konami.jpeg",
+    "category": "Privacy",
+    "hot": true
+  },
+  {
+    "id": "2f0e79bb9ac7c7a4",
+    "source": "Cyber Security News",
+    "title": "Samba Discloses 15 Vulnerabilities Enabling Domain Takeover, RCE and Credential Theft",
+    "description": "The Samba Team released security updates on December 17, 2026, to fix 15 vulnerabilities that could let attackers take over Active Directory domains, run code with root privileges , or steal credentials from server memory. The fixes are included in Samba 4.25.4, 4.24.11, and 4.23.15. Those releases follow the December 10 updates. Administrators still running 4.25.3, 4.24.10, or 4.23.14 need to install the new releases or apply the December 17 patches for those builds. Samba enables Linux and Unix systems to share files with Windows clients through SMB and act as Active Directory domain control",
+    "link": "https://cybersecuritynews.com/samba-discloses-vulnerabilities/",
+    "date": "2026-12-21T08:17:22+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Samba-Discloses-15-Vulnerabilities-Enabling-Domain-Takeover-Root-Code-Execution-and-Credential-Theft-.webp",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "60f04eea536efaba",
+    "source": "Security Affairs",
+    "title": "Fake Christmas invitations used to install remote control software ScreenConnect",
+    "description": "Fake Christmas invitations trick users into installing ScreenConnect remote control software, allowing attackers to access their computers. Communications announcing company parties, Christmas dinners, and get-togethers with friends become the pretext for a campaign to distribute remote access tools. A search starting in late November 2026 reportedly identified a series of fraudulent emails using seemingly legitimate invitations to trick recipients into downloading and installing ScreenConnect, a software typically used by IT teams for remote computer management and support. The campaign explo",
+    "link": "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html",
+    "date": "2026-12-21T08:06:50+00:00",
+    "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-36.png",
+    "category": "Malware",
+    "hot": false
+  },
+  {
+    "id": "9e5c4303ab32a235",
+    "source": "Cyber Security News",
+    "title": "Microsoft Accelerates Quantum-Safe Encryption Plans as AI Raises New Security Risks",
+    "description": "Microsoft is speeding up its move to quantum-safe encryption , citing advances in quantum computing and growing concern that artificial intelligence could help researchers uncover weaknesses in existing cryptography. In a December 18, 2026, update, Pavan Davuluri, Microsoft’s executive vice president for Windows and Devices, said organizations can start testing protections already available in Windows 11 version 24H2 and later, Windows Server 2025, and supported Windows 365 Cloud PCs. The most immediate concern is an attack known as “harvest now, decrypt later.” An attacker can record encrypte",
+    "link": "https://cybersecuritynews.com/microsoft-accelerates-quantum-safe-encryption-plans/",
+    "date": "2026-12-21T07:39:34+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-Accelerates-Quantum-Safe-Encryption-Plans-as-AI-Raises-New-Security-Risks.webp",
+    "category": "AI Security",
+    "hot": true
+  },
+  {
+    "id": "b7ff49e974e4fd33",
+    "source": "The Hacker News",
+    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "description": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
+    "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "date": "2026-12-21T07:27:23+00:00",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgqsEnUu4JBTOeYHV5xwUq3fJ8anAxhrYwWWJL3EpB3v_uCHLU8REnC6E1TX4kq3xMDdPGfpnl-n_CIIikjxvoc1L_L-aspJqmZBwZ1eUm61iY2SA98kgQsuj873VpZq9W7FN05oQFP1oJ1j2TVoYEn1eOaY66RLpg84dh4Ztz7on2HAK6dPOtXqW1udJA/s1600/northkorea-blockchain.jpg",
+    "category": "General Security",
+    "hot": false
+  },
+  {
+    "id": "22aea29a94a457cd",
+    "source": "Help Net Security",
+    "title": "Your compromised AI agent may look like a productive one",
+    "description": "In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents. She explains which human habits disappear when an agent does the work, and why dwell time alone tells a board too little. Gupta covers what agent logs should record, why each agent needs its own identity, and how to match an agent’s log to the system it changed. She describes a case where … More → The post Your compromised AI agent may look like a productive one appeared first on Help Net Security .",
+    "link": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
+    "date": "2026-12-21T07:00:30+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/15111019/ankita_gupta-2-akto.webp",
+    "category": "AI Security",
+    "hot": false
+  },
+  {
+    "id": "776c66d23e52d5bc",
+    "source": "Help Net Security",
+    "title": "RedAmon: Open-source AI penetration testing",
+    "description": "Most security scanners hand you a list of problems and wish you luck. RedAmon goes further: it looks for a weakness, tries to exploit it, and can then propose the code change that closes it. RedAmon is a free penetration testing framework driven by an AI agent. It’s released under the MIT license and runs in Docker on your infrastructure. You pick the AI model behind it, including a local one if your data has … More → The post RedAmon: Open-source AI penetration testing appeared first on Help Net Security .",
+    "link": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/",
+    "date": "2026-12-21T06:30:56+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/15113119/redamon-1500.webp",
+    "category": "AI Security",
+    "hot": false
+  },
+  {
+    "id": "783e397620f263da",
+    "source": "Help Net Security",
+    "title": "Your browser tabs can spy on each other through the GPU",
+    "description": "Researchers have built a browser attack called GPUScope that lets one web page work out which site or video you have open in another tab. It runs on JavaScript, and it works in Chrome, Safari, and Firefox. The team, from Ruhr University Bochum and the Max Planck Institute for Security and Privacy, reported the problem to Google, Mozilla, and Apple. All three acknowledged the risk. They are putting other kinds of vulnerabilities first, though, and … More → The post Your browser tabs can spy on each other through the GPU appeared first on Help Net Security .",
+    "link": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
+    "date": "2026-12-21T06:00:02+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/16140830/spy-browser-tab-1500.webp",
+    "category": "Vulnerability",
+    "hot": false
+  },
+  {
+    "id": "08bbb49cf897c832",
+    "source": "Help Net Security",
+    "title": "Why fake a customer when you can hijack a real one?",
+    "description": "Fraudsters are breaking into real customers’ accounts, or talking the owners into sending the money themselves. Those two schemes are now the ones U.S. financial institutions most often name when asked what fraud they see. Last year’s leader, synthetic identity fraud, where a criminal signs up as a made-up person, has dropped to fifth. Survey findings (Source: Alloy) The Harris Poll surveyed 508 fraud decision-makers at banks, credit unions, and fintechs from August to October. … More → The post Why fake a customer when you can hijack a real one? appeared first on Help Net Security .",
+    "link": "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/",
+    "date": "2026-12-21T05:30:52+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/15121533/fraud-impersonation.webp",
+    "category": "General Security",
+    "hot": false
+  },
+  {
+    "id": "0fd72b55f886a5be",
+    "source": "Help Net Security",
+    "title": "Signs of sensitive data keep turning up in workplace AI prompts",
+    "description": "Employees send a quarter of their workplace AI file uploads through free or personal accounts, and fewer than one in 20 meet the bar for using the tools effectively. NROC Security found both after analyzing about 280,000 AI interactions at selected customer organizations. More people, a lot more apps AI is turning into a habit at work. About one in four employees now uses it at least once a week, up from roughly one in … More → The post Signs of sensitive data keep turning up in workplace AI prompts appeared first on Help Net Security .",
+    "link": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
+    "date": "2026-12-21T05:00:17+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/15120259/employee-ai-use.webp",
+    "category": "AI Security",
+    "hot": false
+  },
+  {
+    "id": "f89f20246d971f33",
+    "source": "Cyber Security News",
+    "title": "Rolex Australia Confirms Data Breach, Warns Customers of Potential Phishing Attacks",
+    "description": "Rolex Australia has notified customers that an unknown third party gained unauthorized access to systems run by Swiss watchmaker Rolex SA and copied data that may include their personal information. The Australian notice lists names, phone numbers, postal addresses and email addresses as potentially exposed. It says no passwords or banking data were accessed. The immediate concern is phishing: someone could use those details to pose as Rolex and ask customers for information the intruder did not obtain. The Swiss company began sending notices on December 18, 2026, according to French Breaches.",
+    "link": "https://cybersecuritynews.com/rolex-australia-data-breach/",
+    "date": "2026-12-21T04:15:02+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Rolex-Australia-Data-Breach.webp",
+    "category": "Privacy",
+    "hot": true
+  },
+  {
+    "id": "a340907f61cc8c37",
+    "source": "BleepingComputer",
+    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "description": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "date": "2026-12-21T03:53:54+00:00",
+    "image": "https://www.bleepstatic.com/content/hl-images/2022/10/09/cyber-key.jpg",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "fee83b30adeace02",
+    "source": "Cyber Security News",
+    "title": "GPT-6.3 Astra Reportedly Unlocks BitLocker-Locked Windows PC Without Recovery Key",
+    "description": "A claim that GPT-6.3 Astra helped unlock an ASUS laptop secured with BitLocker has drawn attention, but the technical details remain undisclosed. This report talks about a supposed recovery after resetting the BIOS. It does not show that artificial intelligence cracked Microsoft’s drive encryption. The outcome seems to come from restoring the computer’s previously trusted startup settings while keeping the original security hardware in place. Anjula Hettige said a friend’s ASUS X515EA entered BitLocker recovery after its BIOS settings were reset. With no recovery key available, Hettige reporte",
+    "link": "https://cybersecuritynews.com/gpt-6-3-astra-bitlocker-recovery/",
+    "date": "2026-12-21T03:46:43+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/GPT-6.3-Astra-BitLocker-recovery.webp",
+    "category": "Vulnerability",
+    "hot": false
+  },
+  {
+    "id": "be189865a6af01d7",
+    "source": "Help Net Security",
+    "title": "GitHub AI Scan now flags weak cryptography by default",
+    "description": "GitHub added weak and classical cryptography alerts to AI Scan, a feature of GitHub code scanning, and turned them on by default for repositories that already use it. Each alert names the code or configuration involved, gives the reason for the flag, and suggests next steps. A search for algorithm names across repositories shows where they appear, but it cannot tell a reviewer whether the code uses one to secure a connection, verify a signature, … More → The post GitHub AI Scan now flags weak cryptography by default appeared first on Help Net Security .",
+    "link": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
+    "date": "2026-12-21T03:34:26+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/10/28084444/github-logo-2026.webp",
+    "category": "AI Security",
+    "hot": false
+  },
+  {
+    "id": "4880bc05de96156f",
+    "source": "Cyber Security News",
+    "title": "Eurostar Hacked: Customer’s Personal Data Exposed in Cyber Attack",
+    "description": "Eurostar has confirmed a December 17, 2026, security incident involving a supplier’s software application that may have exposed passengers’ personal information and booking details. The high-speed rail operator disclosed the incident on December 20, days before Christmas, and told Reuters that no customer payment information, passport details or passwords were compromised. Eurostar warned passengers to watch for suspicious emails, text messages and calls that refer to their journeys. The company said it took immediate action to contain the incident, opened an investigation with its cybersecuri",
+    "link": "https://cybersecuritynews.com/eurostar-hacked/",
+    "date": "2026-12-21T02:46:45+00:00",
+    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Eurostar-Hacked.webp",
+    "category": "Privacy",
+    "hot": true
+  },
+  {
     "id": "a80fa10bd511bc29",
     "source": "Help Net Security",
     "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
@@ -143,28 +363,6 @@
     "hot": true
   },
   {
-    "id": "773e3142a63abd57",
-    "source": "Cyber Security News",
-    "title": "Anthropic Restricts Claude AI Research Over Fears of Powerful Models Enabling Cyberattacks",
-    "description": "Anthropic will block certain types of AI research on its next Claude Opus model, saying its most capable systems could help others build powerful models without safeguards against cyberattacks. The December 18 announcement , written by co-founder and Responsible Scaling Officer Sam McCandlish, targets pretraining, the first stage of building a large language model (LLM). It does not impose a blanket ban on AI research or coding. The restrictions cover pretraining data, tokenizers that split text into units a model can process, model designs, methods for adjusting models during training, and re",
-    "link": "https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/",
-    "date": "2026-12-20T07:30:11+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Anthropic-Restricts-Claude-AI-Research.webp",
-    "category": "AI Security",
-    "hot": false
-  },
-  {
-    "id": "0d47c74ce6ef7431",
-    "source": "Cyber Security News",
-    "title": "Critical Vite Flaw Exploited to Steal Claude Code, Codex and Cloud Credentials",
-    "description": "A critical Vite flaw is being exploited to deploy a backdoor targeting Claude Code, OpenAI Codex, and cloud credentials. Lupovis detected the first attack request on December 12, 2026, and observed three attack-kit versions within seven hours. The malware hid in the Vite development server and searched for AI coding tool logins and other secrets. The flaw, tracked as CVE-2026-140097, lets attackers read files outside the project or run code with the permissions of the account running Vite. No login or developer interaction is required, but the attacker must be able to reach the development ser",
-    "link": "https://cybersecuritynews.com/critical-vite-flaw-exploited/",
-    "date": "2026-12-20T06:07:55+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Critical-Vite-Flaw-Exploited-to-Steal-Claude-Code-Codex-and-Cloud-Credentials.webp",
-    "category": "AI Security",
-    "hot": true
-  },
-  {
     "id": "4434afb64e5007f2",
     "source": "Security Affairs",
     "title": "Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure",
@@ -284,28 +482,6 @@
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg",
     "category": "Vulnerability",
     "hot": false
-  },
-  {
-    "id": "af7f0cf219bfd5b0",
-    "source": "Cyber Security News",
-    "title": "Microsoft’s Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
-    "description": "An authorized Microsoft security scan triggered an Azure Storage outage that disrupted virtual machines, databases, and other cloud services across multiple public Azure regions on December 13 and 14, 2026. In its preliminary post-incident review , Microsoft said the scan exposed a software defect that caused some storage servers to stop handling requests. The company found no evidence of malicious activity or unauthorized access. The outage began at 17:20 UTC on December 13. Customers whose data was served by the affected infrastructure could see failed storage operations, slower responses, o",
-    "link": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/",
-    "date": "2026-12-19T02:49:03+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Microsoft-Scan-Triggered-Azure-Outage.webp",
-    "category": "General Security",
-    "hot": false
-  },
-  {
-    "id": "1f29185b2b70a963",
-    "source": "Cyber Security News",
-    "title": "New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days of Essentials",
-    "description": "New Zealand’s National Emergency Management Agency (NEMA) has issued its first dedicated household advisory on cyber disruption, asking residents to keep enough food, drinking water and other essentials to last at least three days. The guidance, published on December 14, 2026, covers both cyberattacks and major technology outages that could interrupt banking, shopping, communications and transport with little or no warning. The Get Ready advisory does not announce an imminent attack or predict a three-day outage. Instead, it applies the same approach used for earthquakes and other emergencies ",
-    "link": "https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning/",
-    "date": "2026-12-19T02:40:45+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/New-Zealand-Issues-First-Ever-Cyberattack-Warning-Urging-Households-to-Stockpile-Three-Days-of-Essentials.webp",
-    "category": "Hacking",
-    "hot": true
   },
   {
     "id": "0778ae1d12f1e2ab",
@@ -495,28 +671,6 @@
     "hot": false
   },
   {
-    "id": "223aa5e519cc2317",
-    "source": "Cyber Security News",
-    "title": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
-    "description": "An attacker sent 267 requests to an internet-facing AI gateway between October 10 and 16, 2026, in an apparent bid to steal OpenAI API keys, AWS cloud credentials, and other secrets. The campaign, dubbed Mooncrack, targeted LiteLLM proxies and the tool interfaces used by AI agents. The gateway was a honeypot, a monitored system set up to observe attacks. None of the payloads ran, and investigators saw no credentials leave the system. LiteLLM routes requests from applications to AI model providers. That central role makes it a valuable target: one gateway can hold provider API keys, database co",
-    "link": "https://cybersecuritynews.com/ai-gateways/",
-    "date": "2026-12-18T14:57:25+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Target-AI-Gateways-to-Steal-OpenAI-API-Keys-and-AWS-Cloud-Credentials.webp",
-    "category": "AI Security",
-    "hot": false
-  },
-  {
-    "id": "bc3f1358c54238ad",
-    "source": "Cyber Security News",
-    "title": "Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure",
-    "description": "XRed, a Windows backdoor that can spread through infected files, helped drive a rise in malware detections on industrial computers in East Asia in the third quarter of 2026. Kaspersky blocked the variant mainly in mainland China and noted active spread in electric power and in companies that engineer and integrate industrial control systems (ICS). The malware combines remote control with virus- and worm-like behavior, raising the risk that an infected file will reach more than one workstation. The findings come from blocked activity, not a count of successful infections. Kaspersky’s figures sh",
-    "link": "https://cybersecuritynews.com/self-spreading-xred-malware/",
-    "date": "2026-12-18T14:57:05+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Self-Spreading-XRed-Malware-Targets-Industrial-Networks-Raising-Risks-for-Critical-Infrastructure.webp",
-    "category": "Malware",
-    "hot": true
-  },
-  {
     "id": "c163dd99961eb070",
     "source": "SecurityWeek",
     "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
@@ -535,28 +689,6 @@
     "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
     "date": "2026-12-18T14:31:09+00:00",
     "image": "https://www.securityweek.com/wp-content/uploads/2026/11/1password.jpeg",
-    "category": "Privacy",
-    "hot": true
-  },
-  {
-    "id": "a43710c106c3a43c",
-    "source": "Cyber Security News",
-    "title": "Hackers Use Fake Atlantic Council Meetings to Infect Computers With Dangerous Backdoors",
-    "description": "Hackers built a fake Atlantic Council meeting portal to deliver backdoors to Mac and Windows computers. The operation, tracked as RandApp, also used a lookalike CBS News site that hosted a fake guest invitation form. Both sites borrowed from the everyday work of foreign-policy experts: joining meetings, accepting interview requests, and speaking with journalists. The first recorded delivery dates to July 5, 2026, when VirusTotal logged a Mac download from the fake CBS News domain. The Atlantic Council lookalike appeared in records on August 13. Researchers found no evidence that the real Atlan",
-    "link": "https://cybersecuritynews.com/fake-atlantic-council-meetings/",
-    "date": "2026-12-18T14:26:44+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Hackers-Use-Fake-Atlantic-Council-Meetings-to-Infect-Computers-With-Dangerous-Backdoors.webp",
-    "category": "Malware",
-    "hot": false
-  },
-  {
-    "id": "2a0f2c343695b7fd",
-    "source": "Cyber Security News",
-    "title": "Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People",
-    "description": "Deloitte LLP’s U.S. payroll data breach affected 389,450 people, including 37,296 Texas residents, according to a December 15 filing with the Texas attorney general indexed by BreachTally . The filing lists names, Social Security numbers, dates of birth and bank account information among the data exposed. The overall count does not mean every affected person had all four types of information exposed. Deloitte said an unauthorized party accessed internal records tied to U.S. personnel payroll and that no clients or client systems were affected. The Texas filing puts a number on an incident that",
-    "link": "https://cybersecuritynews.com/deloitte-payroll-data-breach/",
-    "date": "2026-12-18T14:01:53+00:00",
-    "image": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Deloitte-Payroll-Breach.webp",
     "category": "Privacy",
     "hot": true
   },
@@ -630,7 +762,7 @@
     "id": "d06effde70301649",
     "source": "Schneier on Security",
     "title": "AI Used to Recover Shredded Documents",
-    "description": "This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many! The way I know this is done is that all the documents are put in a large clear-sided box and blown around, while a strobe-light camera takes photos. That eliminates the step of separating the pieces. I’m sure the model can deal with a few thousand photos as input as well...",
+    "description": "This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many! The way I know this is done is that all the documents are put in a large clear-sided box and blown around, while a strobe-light camera takes photos. That eliminates the step of separating the pieces. I’m sure the model can deal with a few thousand photos as input as well.",
     "link": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
     "date": "2026-12-18T12:02:07+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
@@ -704,114 +836,15 @@
     "hot": false
   },
   {
-    "id": "2abe2421f02a6fd3",
-    "source": "Help Net Security",
-    "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
-    "description": "Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud and say what they’re authorizing, such as opening an account or approving a transfer. This helps businesses confirm that the person they verified is present and explicitly approves the action while giving users a chance to spot a scam before proceeding. “Businesses need to know whether the … More → The post Persona introduces spoken authorization to defend against phishing and injection attacks appea",
-    "link": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
-    "date": "2026-12-18T11:05:52+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
-    "category": "Hacking",
-    "hot": false
-  },
-  {
-    "id": "4a08177e492a4a41",
-    "source": "SecurityWeek",
-    "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-    "description": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
-    "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-    "date": "2026-12-18T11:04:15+00:00",
-    "image": "https://www.securityweek.com/wp-content/uploads/2026/05/Drupal.jpg",
-    "category": "Vulnerability",
-    "hot": false
-  },
-  {
-    "id": "3cc99745e986e012",
-    "source": "Help Net Security",
-    "title": "Red Hat offers free readiness review to kick-start post-quantum migration",
-    "description": "Red Hat has announced the global availability of the Post-Quantum Cryptography (PQC) Readiness Review from Red Hat Consulting. This no-cost, expert-led engagement is designed to help organizations evaluate current Red Hat infrastructure and establish a practical path to quantum readiness. While fault-tolerant quantum computers are still emerging, the risk to enterprise data is already active with “harvest now, decrypt later” activities. Through this attack vector, adversaries can intercept and store encrypted traffic today to decrypt … More → The post Red Hat offers free readiness review to ki",
-    "link": "https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/",
-    "date": "2026-12-18T10:56:09+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
-    "category": "General Security",
-    "hot": false
-  },
-  {
-    "id": "70fac49ea1815041",
-    "source": "Help Net Security",
-    "title": "Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars",
-    "description": "A Russian cybercriminal who paid a state-backed hacking group to break into the control systems of oil and gas facilities, and then tried to sell one of its attacks to buyers that included the Russian government, will spend 100 months in a US federal prison. Artem Vladimirovich Revenskii, 31, of Moscow, also known as “Digit” and “Digits,” has been in US custody since November 2025 and pleaded guilty in May to conspiracy to commit wire … More → The post Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars appeared first on Help Net Security .",
-    "link": "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/",
-    "date": "2026-12-18T10:55:29+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/10/02113542/arrest.webp",
-    "category": "Hacking",
-    "hot": false
-  },
-  {
-    "id": "14f4cecf3e477c4e",
-    "source": "Help Net Security",
-    "title": "Fiorano AI Shield detects malicious requests before they reach critical business systems",
-    "description": "Fiorano Software has announced Fiorano AI Shield, an on-premise AI cybersecurity threat protection product that can sit beside API gateways, AI agents and applications. Enterprises are adopting agentic digital transformation faster than they can secure it. Prompt injection, jailbreaks, data leakage and suspicious logins now sit alongside traditional application risks that most existing cybersecurity products are not built to address. Fiorano AI Shield covers: Application and API attacks: the full OWASP Top 10, including injection, … More → The post Fiorano AI Shield detects malicious requests ",
-    "link": "https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/",
-    "date": "2026-12-18T10:49:58+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
-    "category": "AI Security",
-    "hot": true
-  },
-  {
-    "id": "e2da37e13e4560a0",
-    "source": "Security Affairs",
-    "title": "PHP Fixes 15 Security Flaws, Including Bugs Dating Back More Than 20 Years",
-    "description": "PHP fixes 15 security flaws, including five critical bugs, two of which have remained undetected for over 20 years. The latest PHP security release highlights how old code can remain a security liability for years. The development team has fixed 15 vulnerabilities across all supported PHP versions, including five rated critical. Some of the flaws affect code introduced more than 20 years ago, while others expose weaknesses in functions developers rely on to prevent command and SQL injection attacks. Two of the most concerning vulnerabilities affect PHP installations running as an Apache module",
-    "link": "https://securityaffairs.com/205863/security/php-fixes-15-security-flaws-including-bugs-dating-back-more-than-20-years.html",
-    "date": "2026-12-18T10:43:50+00:00",
-    "image": "https://securityaffairs.com/wp-content/uploads/2019/09/php-logo.png",
-    "category": "Vulnerability",
-    "hot": true
-  },
-  {
-    "id": "14ee079bc484bd99",
-    "source": "Help Net Security",
-    "title": "GitLab 19.7 adds safeguards for agent-driven software development",
-    "description": "GitLab has announced GitLab 19.7, which delivers more than 270 new capabilities that improve how teams build, secure, and release software at agent scale. New capabilities let teams govern the skills coding agents follow, catch breaking changes before they merge, find more leaked secrets with a new detection engine, and control daily agent spend. Agents write a growing share of enterprise code, and that speed only lasts when review, security checks, and spend limits keep … More → The post GitLab 19.7 adds safeguards for agent-driven software development appeared first on Help Net Security .",
-    "link": "https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/",
-    "date": "2026-12-18T10:40:22+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
-    "category": "General Security",
-    "hot": false
-  },
-  {
     "id": "2118909a71eea65e",
     "source": "BleepingComputer",
     "title": "Deloitte data breach exposed info of nearly 390,000 employees",
     "description": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
     "date": "2026-12-18T10:20:40+00:00",
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/Deloitte.jpg",
+    "image": "",
     "category": "Privacy",
     "hot": true
-  },
-  {
-    "id": "c0f79b174f8e1793",
-    "source": "Help Net Security",
-    "title": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks",
-    "description": "Customers of some 40 US and UK banks are being targeted by a phishing kit that serves its pages only when a human operator approves the visitor. The kit has been spotted impersonating Chase, Wells Fargo, Bank of America, USAA, Navy Federal Credit Union, Charles Schwab, TD Bank, Barclays, Santander and others, the urlscan Threat Research Team has found. The researchers assess with high confidence that it is designed to be used during live voice … More → The post Cloaked phishing kit built for live vishing calls targets customers of some 40 banks appeared first on Help Net Security .",
-    "link": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
-    "date": "2026-12-18T10:12:36+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/05/18153305/phishing-1500.webp",
-    "category": "Hacking",
-    "hot": false
-  },
-  {
-    "id": "8dda7cd16e35c6aa",
-    "source": "Help Net Security",
-    "title": "NIST wants forensic labs’ deepfake findings to stand up in court",
-    "description": "The U.S. National Institute of Standards and Technology (NIST) has announced a new effort to strengthen deepfake detection in digital forensics, addressing growing concerns over the authenticity of digital evidence. Through its Guardians of Forensic Evidence initiative, the agency aims to develop an evaluation framework and best practices for identifying manipulated images, videos and audio recordings. Addressing deepfake detection challenges The project aims to help forensic examiners and law enforcement agencies improve the reliability of … More → The post NIST wants forensic labs’ deepfake ",
-    "link": "https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/",
-    "date": "2026-12-18T10:01:21+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/14151926/nist-1500-a.webp",
-    "category": "General Security",
-    "hot": false
   },
   {
     "id": "eb0a1cef400e8381",
@@ -820,20 +853,9 @@
     "description": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
     "date": "2026-12-18T09:16:32+00:00",
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall.jpg",
+    "image": "",
     "category": "Vulnerability",
     "hot": true
-  },
-  {
-    "id": "75e43d24e91787ab",
-    "source": "SecurityWeek",
-    "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-    "description": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
-    "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-    "date": "2026-12-18T09:12:30+00:00",
-    "image": "https://www.securityweek.com/wp-content/uploads/2026/11/Barracuda.webp",
-    "category": "Vulnerability",
-    "hot": false
   },
   {
     "id": "cbee7ed8c9e9dfb9",
@@ -853,7 +875,7 @@
     "description": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
     "date": "2026-12-18T08:13:51+00:00",
-    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1Password.jpg",
+    "image": "",
     "category": "Malware",
     "hot": true
   },
@@ -1032,17 +1054,6 @@
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg",
     "category": "AI Security",
     "hot": true
-  },
-  {
-    "id": "8a56331c3b7fd97b",
-    "source": "BleepingComputer",
-    "title": "Germany sends Android device alerts to Keenadu malware victims",
-    "description": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-    "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-    "date": "2026-12-17T17:32:37+00:00",
-    "image": "",
-    "category": "Malware",
-    "hot": false
   },
   {
     "id": "1e841df70891881e",
@@ -1612,7 +1623,7 @@
     "description": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons. The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based auto",
     "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
     "date": "2026-12-16T03:00:29+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
+    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
     "category": "AI Security",
     "hot": true
   },
@@ -1969,17 +1980,6 @@
     "hot": true
   },
   {
-    "id": "dc57df09405d53b5",
-    "source": "The Hacker News",
-    "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-    "description": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
-    "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-    "date": "2026-12-15T08:46:42+00:00",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgORTbmcy7dgZ2SWIc3xUqA-fbcJNza8i-a6JFY9wSp9R_BhLIp0-g7hCbgrrhtZAsO3RXvdhKJ_JHf658CSSUTyn50AW1o1UE1Ny8vyqu4wCIV6A074_SnMEpM9H2h2fxdRoNDKadvLkYQ0GDEFHaWpkW5mXmJtSZjbbGjFfbSkJPx08KJ-rAOuwM7KdBZ/s1600/firefox-malware.jpg",
-    "category": "Hacking",
-    "hot": false
-  },
-  {
     "id": "f5a03db2f40363d8",
     "source": "Dark Reading",
     "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
@@ -2118,7 +2118,7 @@
     "description": "Cryptomus , a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus — currently transitioning to a new brand name “ Enigmoss ” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned. On October 8, the U.K. issued sanctions (PDF) against Cryptomus — previously known as Xeltox Enterprises and",
     "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
     "date": "2026-12-11T13:07:34+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
+    "image": "https://krebsonsecurity.com/b-flashpoint/5.png",
     "category": "Ransomware",
     "hot": true
   },
@@ -2130,7 +2130,7 @@
     "link": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
     "date": "2026-12-11T12:04:04+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
-    "category": "Privacy",
+    "category": "Vulnerability",
     "hot": false
   },
   {
@@ -2569,7 +2569,7 @@
     "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators. A Nov. 23 letter to top executives a",
     "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
     "date": "2026-12-02T15:17:48+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
+    "image": "https://krebsonsecurity.com/b-flashpoint/5.png",
     "category": "Vulnerability",
     "hot": true
   },
@@ -2602,7 +2602,7 @@
     "description": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely , a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC , CNN , Equifax , Ledger and Zoom , was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content. The Zoom.com homepage loading the malicious JavaScript file from Optimi",
     "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
     "date": "2026-11-18T02:52:04+00:00",
-    "image": "https://krebsonsecurity.com/b-flashpoint/1.png",
+    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
     "category": "Malware",
     "hot": true
   },
@@ -2613,7 +2613,7 @@
     "description": "The cybercrime group Qilin has emerged as the world’s most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia. Operating since September 2022, the Russia-based ransomware group Qilin is the currently the most industrious ransomware-as-a-service gang, according to a report (PDF) this month by the cybersecurity firm NCC Group",
     "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
     "date": "2026-11-11T18:06:01+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
+    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
     "category": "Ransomware",
     "hot": true
   },
@@ -2646,7 +2646,7 @@
     "description": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user’s Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet’s access to more than 10 million additional compromised systems, including other Internet of Things (IoT) products such as Android-based healthcare devices and karaoke machines. A report from the Google Threat Intelligence Group (GTIG) said Google has seve",
     "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
     "date": "2026-11-03T02:24:31+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
+    "image": "https://krebsonsecurity.com/b-flashpoint/1.png",
     "category": "Malware",
     "hot": true
   },
