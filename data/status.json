@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:58:42.654508+00:00",
+  "updated": "2026-12-23T01:12:43.819838+00:00",
   "sources": [
     {
       "name": "The Hacker News",
@@ -89,9 +89,8 @@
     {
       "name": "Cyber Security News",
       "url": "https://cybersecuritynews.com/feed/",
-      "ok": false,
-      "count": 0,
-      "error": "not well-formed (invalid token): line 1, column 119"
+      "ok": true,
+      "count": 10
     },
     {
       "name": "News.gr Technology",
@@ -111,16 +110,16 @@
   "image_fallback": {
     "enabled": true,
     "articles_checked": 148,
-    "images_found": 139,
+    "images_found": 145,
     "by_source": {
-      "CyberScoop": 10,
+      "BleepingComputer": 15,
       "Security Affairs": 10,
-      "BleepingComputer": 11,
+      "CyberScoop": 10,
       "SecurityWeek": 10,
       "Help Net Security": 10,
       "CISA Advisories": 30,
+      "Krebs on Security": 10,
       "Schneier on Security": 10,
-      "Krebs on Security": 8,
       "NIST Cybersecurity": 40
     }
   }
