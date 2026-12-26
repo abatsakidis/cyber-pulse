@@ -11,6 +11,17 @@
     "hot": false
   },
   {
+    "id": "896fafa04cf7d237",
+    "source": "Security Affairs",
+    "title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
+    "description": "A Linux exploit chains kernel bugs to bypass KASLR and gain unauthenticated root access through a standard TCP listener. The security researcher Hyunwoo Kim has demonstrated a way to gain remote root access to a Linux system by exploiting flaws in its TCP implementation. The attack requires no authentication and can target a service listening […]",
+    "link": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
+    "date": "2026-12-26T18:02:12+00:00",
+    "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-51.png",
+    "category": "Vulnerability",
+    "hot": false
+  },
+  {
     "id": "ad35d8f9bb322c01",
     "source": "BleepingComputer",
     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -148,7 +159,7 @@
     "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
     "description": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.",
     "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
-    "date": "2026-12-25T22:01:41+00:00",
+    "date": "2026-12-25T22:01:45+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -484,17 +495,6 @@
     "hot": false
   },
   {
-    "id": "65e26ec39f8db8ed",
-    "source": "Security Affairs",
-    "title": "Cyberattack on France’s Interior Ministry Exposes Sensitive Police Data",
-    "description": "France’s Interior Ministry confirms a cyberattack exposed police email accounts and access codes, allowing attackers to reach sensitive files. France’s Interior Ministry has confirmed a cyberattack that gave attackers access to files used by the police. Interior Minister Laurent Nuñez said the attack targeted email accounts at the Place Beauvau ministry, which employs nearly 300,000 […]",
-    "link": "https://securityaffairs.com/206335/data-breach/cyberattack-on-frances-interior-ministry-exposes-sensitive-police-data.html",
-    "date": "2026-12-24T14:41:37+00:00",
-    "image": "https://securityaffairs.com/wp-content/uploads/2018/12/travel-alert-registry-france.jpg",
-    "category": "Hacking",
-    "hot": false
-  },
-  {
     "id": "00b25fbafb7a0b36",
     "source": "Dark Reading",
     "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -599,7 +599,7 @@
     "title": "Anthropic’s 222 Cryptography Research Results",
     "description": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, “public-key encryption from symmetric cryptography” repeatedly turns out to mean unrunnable constructions with 2^2^2^2^42,000-bit keys built on broken M",
     "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
-    "date": "2026-12-24T12:07:46+00:00",
+    "date": "2026-12-24T12:07:47+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -688,7 +688,7 @@
     "description": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
     "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
     "date": "2026-12-24T06:29:15+00:00",
-    "image": "https://www.securityweek.com/wp-content/uploads/2026/02/API-security-risks.jpeg",
+    "image": "",
     "category": "AI Security",
     "hot": false
   },
@@ -853,7 +853,7 @@
     "description": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
     "date": "2026-12-23T17:40:49+00:00",
-    "image": "",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg",
     "category": "Hacking",
     "hot": false
   },
@@ -941,7 +941,7 @@
     "description": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
     "date": "2026-12-23T15:00:10+00:00",
-    "image": "",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/InfraTrust-headpic.jpg",
     "category": "AI Security",
     "hot": false
   },
@@ -952,7 +952,7 @@
     "description": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
     "date": "2026-12-23T13:54:39+00:00",
-    "image": "",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/itch-io.jpg",
     "category": "Privacy",
     "hot": true
   },
@@ -1006,7 +1006,7 @@
     "title": "Anthropic’s Offer to Fund Biology Research",
     "description": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them. These are hypotheses: things that Claude is suggesting might be true. Unlike mathematics, where AIs can determine truth without consulting the real wor",
     "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
-    "date": "2026-12-23T12:01:00+00:00",
+    "date": "2026-12-23T12:01:42+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -1447,7 +1447,7 @@
     "description": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
     "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
     "date": "2026-12-21T23:05:56+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
+    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
     "category": "Ransomware",
     "hot": false
   },
@@ -1589,7 +1589,7 @@
     "title": "Meta Spies on Muse Conversations",
     "description": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations. Basically, they will use your Muse conversations to target ads. Their announcement talks a lot about putting users in control, but we know how that goes. The ",
     "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-    "date": "2026-12-21T12:02:10+00:00",
+    "date": "2026-12-21T12:02:15+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -1677,7 +1677,7 @@
     "title": "Friday Squid Blogging: Two Hours of Squid",
     "description": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
     "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-    "date": "2026-12-18T22:03:46+00:00",
+    "date": "2026-12-18T22:04:32+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -1743,7 +1743,7 @@
     "title": "AI Used to Recover Shredded Documents",
     "description": "This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many! The way I know this is done is that all the documents are put in a large clear-sided box and blown around, while a strobe-light camera takes photos. That eliminates the step of separating the pieces. I’m sure the model can deal with a few thousand photos as input as well.",
     "link": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-    "date": "2026-12-18T12:01:55+00:00",
+    "date": "2026-12-18T12:02:07+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -1809,7 +1809,7 @@
     "title": "New Cryptanalytic Results Against ECC",
     "description": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek’s comments : If this holds this is a huge result. The constant factor in Zhang’s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard’s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we’d be in “P-256 and secp256k1 are dead” terrain. But the bounds currently hide",
     "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-    "date": "2026-12-17T12:06:30+00:00",
+    "date": "2026-12-17T19:07:22+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -2018,7 +2018,7 @@
     "title": "Hacking the Law",
     "description": "In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of thing, but really interesting. Don’t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers—attorneys and accountants—before use. I’m sure this kind of thing is happening in the basements of large investment banks right",
     "link": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-    "date": "2026-12-16T12:02:57+00:00",
+    "date": "2026-12-16T12:03:36+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "Vulnerability",
     "hot": false
@@ -2041,7 +2041,7 @@
     "description": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
     "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
     "date": "2026-12-16T03:00:29+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
+    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
     "category": "AI Security",
     "hot": true
   },
@@ -2139,7 +2139,7 @@
     "title": "AI Recovers Typing from Audio",
     "description": "Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and available to everyone.",
     "link": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-    "date": "2026-12-15T12:03:49+00:00",
+    "date": "2026-12-15T12:04:33+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -2337,7 +2337,7 @@
     "title": "Upcoming Speaking Engagements",
     "description": "This is a current list of where and when I am scheduled to speak: I’m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page .",
     "link": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
-    "date": "2026-12-14T17:09:37+00:00",
+    "date": "2026-12-14T17:10:06+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -2415,7 +2415,7 @@
     "description": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
     "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
     "date": "2026-12-11T13:07:34+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
+    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
     "category": "Malware",
     "hot": false
   },
