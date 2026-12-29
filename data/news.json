@@ -11,26 +11,378 @@
     "hot": false
   },
   {
-    "id": "7689369e67b04ebe",
+    "id": "8d360e3e4252dd70",
     "source": "Cyber Security News",
-    "title": "Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records",
-    "description": "Orlando Health confirmed that a cyberattack involving ARTEX, which it described as an AI-enabled hacking tool, disrupted hospital IT systems and access to electronic patient records. The health system said it took select systems offline on the evening of December 20 as a precaution. All Orlando Health emergency rooms in Florida remained open, but some […] The post Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/orlando-health-artex-cyberattack/",
-    "date": "2026-12-29T03:33:17+00:00",
-    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-8d34e27e68-Orlando-Health-Confirms-ARTEX-AI-Cyberattack-Disrupted-Hospital-IT-and-Patient-Records.webp/Featuredimage",
+    "title": "Critical Apache ActiveMQ Flaw Lets Hackers Execute Malicious Code Without Login",
+    "description": "Apache has disclosed a critical vulnerability in Apache ActiveMQ Classic that could let a remote attacker run malicious code without logging in. The flaw, tracked as CVE-2026-149118, affects brokers running a vulnerable release that have a WebSocket connector an attacker can reach. Apache recommends upgrading to 5.19.13 or 6.4.1, depending on the release branch. Both updates were released on December 25, 2026, a day before Apache disclosed the flaw. ActiveMQ is a Java-based message broker that passes messages between applications. Its WebSocket support lets web applications exchange messages w",
+    "link": "https://cybersecuritynews.com/apache-activemq-flaw/",
+    "date": "2026-12-29T11:14:58+00:00",
+    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-b07e78186b-Critical-Apache-ActiveMQ-Flaw-Lets-Hackers-Execute-Malicious-Code-Without-Login-.webp/Featuredimage",
+    "category": "Ransomware",
+    "hot": true
+  },
+  {
+    "id": "d1d0452ee7b3afd2",
+    "source": "CyberScoop",
+    "title": "In 2027, the hardest part of remediation will be the fix itself",
+    "description": "The surge in vulnerability disclosures at the end of 2026 likely signals what’s to come. AI is changing the economics of vulnerability research, making it possible to find, test and validate flaws that might otherwise have remained buried in widely used software for years or decades. This is good for software security, but it also highlights a problem the industry has struggled with for years. We can identify a vulnerability and make a fix available upstream in a matter of days, yet organizations can spend months or years trying to eliminate their exposure. In 2027, I suspect the gap between t",
+    "link": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
+    "date": "2026-12-29T11:00:00+00:00",
+    "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2243033680.jpg",
+    "category": "Vulnerability",
+    "hot": false
+  },
+  {
+    "id": "8ec8bdc180160dda",
+    "source": "BleepingComputer",
+    "title": "Microsoft Defender fails to block malicious sites on iPhones",
+    "description": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+    "date": "2026-12-29T10:56:50+00:00",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/Microsoft-Defender.jpg",
+    "category": "General Security",
+    "hot": false
+  },
+  {
+    "id": "9330e388c7960d85",
+    "source": "SecurityWeek",
+    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+    "description": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
+    "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+    "date": "2026-12-29T10:50:00+00:00",
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/08/Citrix-vulnerability.jpeg",
+    "category": "Vulnerability",
+    "hot": false
+  },
+  {
+    "id": "4a16c507dd683717",
+    "source": "Cyber Security News",
+    "title": "Halo Confirms Hackers Actively Exploiting Halo2Shell 0-Day Vulnerability",
+    "description": "Halo Service Solutions confirmed on December 28, 2026, that attackers had exploited the Halo2Shell zero-day vulnerability on some unpatched, self-hosted Halo instances. The flaw affects Halo’s ticket creation API and can let attackers gain administrator access without logging in. Halo said it had patched all vendor-hosted instances, including trials and test environments, and had found no evidence of compromise on its hosted platform as of its December 28 evening update. Halo first reported the ticketing flaw at 21:39 UTC on December 27 and applied firewall rules to block affected requests. Th",
+    "link": "https://cybersecuritynews.com/halo2shell-0-day-exploit/",
+    "date": "2026-12-29T10:31:12+00:00",
+    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-1e6c1d2e20-Halo-Confirms-hackers-Actively-Exploiting-Halo2Shell-0-Day-Vulnerability-.webp/Featuredimage",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "e6cd1fbcb31a652b",
+    "source": "SecurityWeek",
+    "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+    "description": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
+    "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+    "date": "2026-12-29T10:25:43+00:00",
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/06/vulnerability-software-bug.webp",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "ac43acaad47373d1",
+    "source": "Cyber Security News",
+    "title": "Top 10 Best Data Privacy Management Software in 2027 [Ranked & Scored]",
+    "description": "Privacy stopped being a policy problem and became a data-engineering problem: you cannot fulfill a deletion request against data you cannot find, and in 2027 more US states, deeper AI-governance rules, and shrinking DSAR deadlines punish teams still running privacy on spreadsheets. We scored ten platforms across discovery depth, DSAR automation, consent orchestration, and mid-market accessibility. OneTrust takes 1 as the category’s operating system; Securiti and BigID complete a podium where privacy and data security have visibly merged . Key Takeaways • 1 overall: OneTrust the broadest privac",
+    "link": "https://cybersecuritynews.com/best-data-privacy-management/",
+    "date": "2026-12-29T10:19:24+00:00",
+    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-a4fd1ea395-Best-Data-Privacy-Management-Software-_1_.webp/Featuredimage",
     "category": "AI Security",
     "hot": true
   },
   {
-    "id": "3f39f630492f1147",
-    "source": "Schneier on Security",
-    "title": "Backdoor in Debian Linux",
-    "description": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code. This backdoor was added in https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb to fix https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956 , a bug reported by the author of the commit. The bug fix adds support ",
-    "link": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
-    "date": "2026-12-29T03:13:57+00:00",
-    "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
+    "id": "706e9bed0edc925b",
+    "source": "Security Affairs",
+    "title": "U.S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog",
+    "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog : CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Fun",
+    "link": "https://securityaffairs.com/206828/security/u-s-cisa-adds-sonicwall-sma1000-six-apart-movable-type-and-rocket-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+    "date": "2026-12-29T10:17:24+00:00",
+    "image": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg",
+    "category": "Ransomware",
+    "hot": true
+  },
+  {
+    "id": "b6bbb1bb8f5ee740",
+    "source": "WIRED Security",
+    "title": "The Worst Hacks of 2026",
+    "description": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+    "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+    "date": "2026-12-29T10:00:00+00:00",
+    "image": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
+    "category": "AI Security",
+    "hot": true
+  },
+  {
+    "id": "035917583976607b",
+    "source": "Security Affairs",
+    "title": "Vim Flaw Allows Command Execution When Opening Text Files",
+    "description": "Vim flaw CVE-2026-160591 lets attackers execute commands through malicious text files. Update to version 9.2.1608 or later. Vim (Vi Improved) is a free, open-source text editor widely used by developers and system administrators. It is an enhanced version of the older Unix editor Vi and is available on Linux, Unix, macOS and Windows. A Vim vulnerability, tracked as CVE-2026-160591 (CVSS score of 8.5), allows attackers to execute operating system commands by tricking users into opening a specially crafted text file. The flaw bypasses security protections designed to limit what files can change ",
+    "link": "https://securityaffairs.com/206785/security/vim-flaw-allows-command-execution-when-opening-text-files.html",
+    "date": "2026-12-29T09:54:14+00:00",
+    "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-58.png",
+    "category": "AI Security",
+    "hot": false
+  },
+  {
+    "id": "5d2962acb17ab1aa",
+    "source": "Cyber Security News",
+    "title": "Hackers Exploit Critical Citrix XenMobile Flaw to Take Over Enterprise Servers Without Login",
+    "description": "Citrix has confirmed that attackers are exploiting a critical flaw in Citrix Endpoint Management XenMobile Server, the software businesses run on their own servers to manage employee devices. The flaw, tracked as CVE-2026-90436 , can let a remote attacker run code on a vulnerable server without signing in. Cloud Software Group urged customers to install the relevant hotfix as soon as possible in its December 28 security bulletin, CTX697472 . The bulletin confirms attacks against unprotected servers but does not say how many were compromised. The bug is in Apache Axis 1.x, an older Java compone",
+    "link": "https://cybersecuritynews.com/citrix-xenmobile-flaw/",
+    "date": "2026-12-29T09:22:12+00:00",
+    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-6412592f82-Hackers-Exploit-Critical-Citrix-Flaw-to-Take-Over-Enterprise-Servers-Without-Login.webp/Featuredimage",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "88f9dd9bceadaab8",
+    "source": "BleepingComputer",
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "date": "2026-12-29T09:16:32+00:00",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall-headpic.jpg",
+    "category": "Vulnerability",
+    "hot": false
+  },
+  {
+    "id": "630afd16b51af9aa",
+    "source": "Cyber Security News",
+    "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
+    "description": "The BunkerBuster flaw (CVE-2026-157642) exploits Linux IPv6 traffic handling to let remote attackers access services blocked by server firewalls. Researchers demonstrated the bypass on Ubuntu and Arch Linux, showing that a service could be reached over the public IPv6 internet without removing the rule meant to protect it. The official CVE record was published on December 22, 2026, six days before Ikotas Labs announced its findings . The roughly 13-year age comes from the affected kernel history. The record lists Linux 3.13 as affected and identifies some releases in the older 3.10 and 3.12 br",
+    "link": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/",
+    "date": "2026-12-29T08:56:13+00:00",
+    "image": "https://ikotaslabs.com/news/2026-12-28/video01.mp4",
+    "category": "Vulnerability",
+    "hot": false
+  },
+  {
+    "id": "f91f4bf3b7a3a40e",
+    "source": "SecurityWeek",
+    "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+    "description": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+    "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+    "date": "2026-12-29T08:42:00+00:00",
+    "image": "https://www.securityweek.com/wp-content/uploads/2026/08/PaperCut-print-management.jpeg",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "9cce844ca228ea65",
+    "source": "SecurityWeek",
+    "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+    "description": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+    "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+    "date": "2026-12-29T08:22:46+00:00",
+    "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
+    "category": "Ransomware",
+    "hot": true
+  },
+  {
+    "id": "5d703ea8cf1e10bb",
+    "source": "Cyber Security News",
+    "title": "AI Code Review Tools in 2027: 10 Leaders Scored",
+    "description": "In a mature software organisation, the pull request is the last checkpoint before code becomes someone else’s problem. It is where a colleague asks whether the change is correct, whether it is safe, and whether it belongs. That checkpoint is under strain. Automated agents now open pull requests at a pace no review rota was designed for, and the predictable human response approving faster and reading less is how vulnerabilities reach production . AI code review tools are the industry’s counterweight. They analyse every pull request in the context of the wider codebase, report likely bugs and se",
+    "link": "https://cybersecuritynews.com/ai-code-review-tools/",
+    "date": "2026-12-29T08:15:10+00:00",
+    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-956aa03b7e-AI-Code-Review-Tools.webp/Featuredimage",
+    "category": "AI Security",
+    "hot": false
+  },
+  {
+    "id": "1312a35e37409562",
+    "source": "BleepingComputer",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "description": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+    "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+    "date": "2026-12-29T08:14:58+00:00",
+    "image": "https://www.bleepstatic.com/content/hl-images/2026/10/09/Citrix.jpg",
+    "category": "Hacking",
+    "hot": true
+  },
+  {
+    "id": "6cb74c6cf124058e",
+    "source": "Security Affairs",
+    "title": "Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says",
+    "description": "Hackers reportedly breached Samsung through a compromised vendor certificate, exposing 1,600+ phone numbers and 145 employee names. A South Korean lawmaker just confirmed what cybersecurity people have been warning about for years: even a company with the biggest security budget in the country can get hit through the back door. Member of Parliament Kim Hyung-yun told Reuters on Monday that hackers broke into Samsung Electronics’ cloud systems by going after one of its vendors first, not Samsung itself. “Member of Parliament ​Kim Hyung-yun said hackers are increasingly ⁠targeting companies that",
+    "link": "https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html",
+    "date": "2026-12-29T08:09:52+00:00",
+    "image": "https://securityaffairs.com/wp-content/uploads/2022/09/Samsung-logo.jpg",
+    "category": "AI Security",
+    "hot": true
+  },
+  {
+    "id": "8728e1e1ff2c012b",
+    "source": "Cyber Security News",
+    "title": "AhnLab Warns of Suspected AI-Assisted Attacks Stealing Cloud Credentials and Corporate Data",
+    "description": "AhnLab has warned that attackers are stealing cloud credentials from internet-facing servers and using legitimate cloud services to take corporate data. In a December 28 report, the security company said the main stages of the intrusions it examined generally unfolded within a few days. Investigators found signs that artificial intelligence may have helped speed up some tasks, but they did not confirm that AI ran the attacks. The incidents exposed a monitoring gap: once attackers obtained valid credentials, they no longer needed to carry out every action on the compromised server. They could u",
+    "link": "https://cybersecuritynews.com/ai-assisted-attacks/",
+    "date": "2026-12-29T08:02:31+00:00",
+    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-32f9ce7df8-AhnLab-Warns-of-Suspected-AI-Assisted-Attacks-Stealing-Cloud-Credentials-and-Corporate-Data.webp/Featuredimage",
+    "category": "AI Security",
+    "hot": true
+  },
+  {
+    "id": "37f7c99d51c318f7",
+    "source": "The Hacker News",
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "description": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "date": "2026-12-29T07:50:25+00:00",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg",
+    "category": "AI Security",
+    "hot": true
+  },
+  {
+    "id": "c2508c6d36c4b269",
+    "source": "Help Net Security",
+    "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+    "description": "In this interview with Help Net Security, Simo Kohonen, CEO at Defused, explains what his company has learned from watching AI agents attack its decoys. He covers the tells that give agents away, from repeated user-agent formats to unusual timing, and why one artefact alone can mislead defenders. Kohonen describes what makes a decoy easy for an agent to spot, what a company should do in the first hour after finding an agent on its … More → The post AI agent attacks are noisy, predictable and beatable, says Defused CEO appeared first on Help Net Security .",
+    "link": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
+    "date": "2026-12-29T07:00:55+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/21090037/simo_kohonen-2-defused.webp",
+    "category": "AI Security",
+    "hot": false
+  },
+  {
+    "id": "88ef800b4b3d2cde",
+    "source": "Help Net Security",
+    "title": "AI is changing cybersecurity from the codebase to the factory floor",
+    "description": "AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these systems. Here are some studies exploring these issues, along with developments in AI governance, industrial security, and the cybersecurity workforce. At most companies AppSec teams aren’t the ones securing AI … More → The post AI is changing cybersecurity from the codebase to the factory floor appear",
+    "link": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+    "date": "2026-12-29T06:30:18+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/10/20093458/bot-ai-shadow-1024x574.png",
+    "category": "AI Security",
+    "hot": false
+  },
+  {
+    "id": "fdb8e883071423d9",
+    "source": "Cyber Security News",
+    "title": "Hackers Exploit Ansible Galaxy Zero-Day to Target Cloud Keys and GitHub Access Tokens",
+    "description": "An attacker exploited a previously unknown flaw in Ansible Galaxy, the public registry for Ansible automation collections and roles, according to security firm Lava. The intrusion reportedly began on December 7, 2026, and exposed Amazon Web Services access keys and Galaxy administrator credentials. The Ansible community confirmed the security incident on December 28 but did not confirm how the attacker got in or whether any packages were altered. Galaxy went offline on December 26. The community said it rotated credentials and invalidated all Galaxy sessions while investigators worked to estab",
+    "link": "https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/",
+    "date": "2026-12-29T06:28:51+00:00",
+    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-0c271363f8-Hackers-Exploit-Ansible-Galaxy-Zero-Day-to-Target-Cloud-Keys-and-GitHub-Access-Tokens.webp/Featuredimage",
+    "category": "AI Security",
+    "hot": true
+  },
+  {
+    "id": "06f4a3d911f61973",
+    "source": "Help Net Security",
+    "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+    "description": "Straja is a security app designed to detect phishing attempts and online fraud. It is available for iOS, iPadOS, and Android. The company also offers a Chrome extension and web-based scanning tools. I tested the iPhone app. Getting started The Home screen presents a checklist for running a first security check, enabling notifications, and checking an email address for data exposure. My security health score increased from 30 to 70 out of 100 after I … More → The post Product showcase: Straja checks suspicious messages and links for signs of fraud appeared first on Help Net Security .",
+    "link": "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/",
+    "date": "2026-12-29T06:00:41+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/28172816/straja.webp",
+    "category": "Hacking",
+    "hot": false
+  },
+  {
+    "id": "6bfa62a434de1eb8",
+    "source": "Help Net Security",
+    "title": "Automation overtakes humans in responding to high-impact security incidents",
+    "description": "The share of organizations where systems act automatically under human oversight during high-impact security incidents grew from 9% to 40% in a year, a survey of 302 U.S. cybersecurity leaders by threat intelligence company Anomali shows. Over the same period, humans went from holding primary decision authority at nearly three quarters of organizations to 47%, respondents said. Another 10% let systems act with limited oversight, which puts automated response at half of organizations. The survey … More → The post Automation overtakes humans in responding to high-impact security incidents appear",
+    "link": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
+    "date": "2026-12-29T05:30:17+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/07091606/ai-hand-automate.webp",
     "category": "General Security",
     "hot": false
+  },
+  {
+    "id": "ff50c824b02cfed4",
+    "source": "Cyber Security News",
+    "title": "Critical Flaw in xmlseclibs PHP Library With 101 Million Installs Lets Hackers Forge Signed XML Documents",
+    "description": "A flaw in xmlseclibs, a PHP library with more than 101 million installs on Packagist, can cause affected applications to accept forged XML signatures as valid. Maintainer Rob Richards disclosed the issue on December 26 in GitHub advisory GHSA-mwcm-wf7h-hmgq . The advisory rates the flaw High, not Critical, and lists no CVE ID. Fixes are available in versions 3.2.1 and 5.0.3. The install figure shows how widely the package has been distributed, not how many applications are vulnerable. Some projects install xmlseclibs directly, while others receive it through another dependency. Whether a deplo",
+    "link": "https://cybersecuritynews.com/xmlseclibs-php-library-flaw/",
+    "date": "2026-12-29T05:21:02+00:00",
+    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-e846a5ed59-Critical-Flaw-in-PHP-Library-With-101-Million-Installs-Lets-Hackers-Forge-Signed-XML-Document.webp/Featuredimage",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "761748072332ab8e",
+    "source": "Help Net Security",
+    "title": "Most public safety workers worry about colleagues snooping in sensitive records",
+    "description": "Police, fire, EMS and 911 staff were more likely to name insider misuse than ransomware as their field’s biggest cybersecurity risk. Mark43 surveyed 472 of them across the United States. About one in five picked deliberate misuse by people who already have access. About one in ten picked ransomware. The records at stake cover victims, witnesses and suspects. An outside attacker has to break in to reach them. An employee with a valid login can … More → The post Most public safety workers worry about colleagues snooping in sensitive records appeared first on Help Net Security .",
+    "link": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
+    "date": "2026-12-29T05:00:33+00:00",
+    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/07/04180217/hands-person-1500.webp",
+    "category": "Ransomware",
+    "hot": true
+  },
+  {
+    "id": "2dc5b0bdeb041249",
+    "source": "Cyber Security News",
+    "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
+    "description": "An attacker broke into Citrix Endpoint Management (CEM) cloud on December 24, 2026, and copied customer data from the service, which businesses use to manage employee devices. Citrix says it cut off the attacker’s access, rebuilt the service on new servers, and notified affected customers directly. The company is treating all credentials and keys stored for affected customers as exposed, even if they were encrypted. Citrix Cloud Breach The attacker exploited CVE-2026-90436, a known vulnerability affecting Apache Axis 1.4, a component that handles messages between applications. The vulnerabilit",
+    "link": "https://cybersecuritynews.com/citrix-cloud-breach/",
+    "date": "2026-12-29T04:54:25+00:00",
+    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261229-38355e31a3-Citrix-Cloud-Breach.webp/Featuredimage",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "8e372b6657e085f6",
+    "source": "The Hacker News",
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "description": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+    "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+    "date": "2026-12-29T04:18:04+00:00",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPxaUQOIcWFYmMpbAc9xiLug0R7W2zdc10q95I2mjt-6q-r8BS-a_wxUzQU_YbdioReNLph2vwgdR8-G6r1uVz_uXktMS1n1K2cBDvYvy-nar4zqy1ZrTkckk-zsrkSWu5F9vFsp3RKpkQX75PYISRitWvtWUC4i7wad2gJ7KEYweeHNuD3v5cyLxotZqU/s1600/halo2shell.jpg",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "fea844602d9f3515",
+    "source": "The Hacker News",
+    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "description": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
+    "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+    "date": "2026-12-29T04:07:44+00:00",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png",
+    "category": "Hacking",
+    "hot": true
+  },
+  {
+    "id": "93b62a799d7fc0ca",
+    "source": "The Hacker News",
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "description": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
+    "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+    "date": "2026-12-29T03:48:40+00:00",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
+    "category": "Hacking",
+    "hot": true
+  },
+  {
+    "id": "692673851344f6e1",
+    "source": "The Hacker News",
+    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+    "description": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
+    "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "date": "2026-12-29T03:36:54+00:00",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg",
+    "category": "Vulnerability",
+    "hot": true
+  },
+  {
+    "id": "501ca574c9526c43",
+    "source": "The Hacker News",
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+    "description": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+    "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+    "date": "2026-12-29T03:18:00+00:00",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCuWfWrDWgwR8xEkVlwuPvFvj-Sgp3k-aBtlIMpRWgSjPa3MXxbNjDH-6amkQ-tahBhb-WYK4QBPlauEATQ8OhdsNt0aGLonLG4tnBJcqZ8gYgn25kGF1CvFBOjuMo35ila0axuwK-cGmG7zxaQkeBfoiFPS4WuVjPExnHuy-0yi9S7LIyJXg7AY9KoeU/s1600/vega.png",
+    "category": "AI Security",
+    "hot": false
+  },
+  {
+    "id": "501efc385bbda1b9",
+    "source": "The Hacker News",
+    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+    "description": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+    "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+    "date": "2026-12-29T03:17:05+00:00",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
+    "category": "Hacking",
+    "hot": true
   },
   {
     "id": "d410554f1e4e9aa2",
@@ -91,11 +443,11 @@
     "id": "3facd935cc61a817",
     "source": "Security Affairs",
     "title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find",
-    "description": "Anthropic removed a hidden Claude Desktop scanner that collected 136 device data fields after researchers exposed the undisclosed feature. Anthropic included a hidden scanner in Claude Desktop, and outside researchers had to examine the app’s code to discover how much information it collected. The company has now removed the feature from its latest releases, but […]",
+    "description": "Anthropic removed a hidden Claude Desktop scanner that collected 136 device data fields after researchers exposed the undisclosed feature. Anthropic included a hidden scanner in Claude Desktop, and outside researchers had to examine the app’s code to discover how much information it collected. The company has now removed the feature from its latest releases, but only after researchers exposed it. The component, called Umber Finch, was hidden inside an encrypted file bundled with the app. A Chinese developer known as Wild Variable examined version 20.3155.1 and found that the scanner ran 153 sy",
     "link": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
     "date": "2026-12-28T19:18:30+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2026/02/Anthropic-Claude-Code-Security.png",
-    "category": "General Security",
+    "category": "Malware",
     "hot": false
   },
   {
@@ -132,9 +484,9 @@
     "hot": false
   },
   {
-    "id": "3e5b214a00f06ab9",
+    "id": "afddf78acd76f291",
     "source": "The Hacker News",
-    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
     "description": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
     "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
     "date": "2026-12-28T17:00:39+00:00",
@@ -146,11 +498,11 @@
     "id": "a54e2df1458619cb",
     "source": "CyberScoop",
     "title": "Google is putting crypto-cracking guardrails on Gemini",
-    "description": "Google is restricting how its newest Gemini models can be used against the cryptography that protects most of the internet. The post Google is putting crypto-cracking guardrails on Gemini appeared first on CyberScoop .",
+    "description": "Google said it has begun rolling out safeguards on its latest Gemini artificial intelligence models that will prevent their use in breaking or weakening widely used encryption protocols. The announcement, published Sunday , covers attempts to break widely used cryptographic schemes, weaken the hardness assumptions on which cryptography rests, and reduce gaps between computational complexity classes in ways that affect cryptography. Hardness assumptions are the mathematical problems whose difficulty encryption security depends on, and complexity classes sort problems by the computing effort nee",
     "link": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
     "date": "2026-12-28T16:59:13+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2309791505-1.jpg",
-    "category": "General Security",
+    "category": "AI Security",
     "hot": false
   },
   {
@@ -168,7 +520,7 @@
     "id": "a8eb62737071b653",
     "source": "The Hacker News",
     "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-    "description": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+    "description": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
     "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
     "date": "2026-12-28T16:27:40+00:00",
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg",
@@ -234,12 +586,12 @@
     "id": "7cf824a97cd562b4",
     "source": "Security Affairs",
     "title": "The Hidden Links Between Dataflow Security, Mossad Veterans and Israel’s Cyber Industry",
-    "description": "Italian-founded hacking firm Dataflow Security has built close ties to Israeli intelligence, raising questions about exploit sales and oversight. Dataflow Security, an Italian cyberweapons company founded by Luca Todesco in 2019, has become an important player in Israel’s offensive cyber industry. Todesco was just 22 when he founded the company, which develops exploits used to […]",
+    "description": "Italian-founded hacking firm Dataflow Security has built close ties to Israeli intelligence, raising questions about exploit sales and oversight. Dataflow Security , an Italian cyberweapons company founded by Luca Todesco in 2019, has become an important player in Israel’s offensive cyber industry. Todesco was just 22 when he founded the company, which develops exploits used to break into phones and computers and spy on their users. An investigation by IrpiMedia reveals the company’s close connections to Israel’s intelligence community. One key figure is Eyal Tsir Cohen, who has managed two Is",
     "link": "https://securityaffairs.com/206739/intelligence/the-hidden-links-between-dataflow-mossad-veterans-and-israels-cyber-industry.html",
     "date": "2026-12-28T15:07:53+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-57.png",
-    "category": "Vulnerability",
-    "hot": false
+    "category": "Malware",
+    "hot": true
   },
   {
     "id": "51fe654d27482efb",
@@ -286,28 +638,6 @@
     "hot": false
   },
   {
-    "id": "3ad053d7817d7582",
-    "source": "Cyber Security News",
-    "title": "North Korean Hackers Use Fake Teams Meetings to Steal Crypto Wallets From 1,900 Victims",
-    "description": "North Korean hackers used fake Microsoft Teams and Zoom meetings to spread malware in a campaign that compromised more than 1,900 victims across more than two dozen countries. The group, tracked as Cloverworm and also known as BlueNoroff, stole nearly two terabytes of data, including crypto wallet files, recovery phrases, and corporate credentials. The victim […] The post North Korean Hackers Use Fake Teams Meetings to Steal Crypto Wallets From 1,900 Victims appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/fake-teams-meetings/",
-    "date": "2026-12-28T13:57:12+00:00",
-    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-b71123e550-North-Korean-Hackers-Use-Fake-Teams-Meetings-to-Steal-Crypto-Wallets-From-1_900-Victims.webp/Featuredimage",
-    "category": "Malware",
-    "hot": false
-  },
-  {
-    "id": "e47ad1034c789a51",
-    "source": "Cyber Security News",
-    "title": "AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours",
-    "description": "A single operator used AI hacking agents to survey Uzbekistan’s internet-facing infrastructure in just over 16 hours. The agents recorded 9,378 hosts and logged access to 37 systems across government, finance, telecommunications, hosting, and other businesses. One of those systems was later identified as a honeypot, a decoy designed to attract intruders. The figures come […] The post AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/ai-hacking-agents/",
-    "date": "2026-12-28T13:54:41+00:00",
-    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-7352e6153e-AI-Hacking-Agents-Break-Into-Dozens-of-Government-and-Business-Systems-in-Just-16-Hours.webp/Featuredimage",
-    "category": "AI Security",
-    "hot": false
-  },
-  {
     "id": "464320843b07f776",
     "source": "BleepingComputer",
     "title": "Microsoft Teams now lets admins block custom file extensions",
@@ -316,50 +646,6 @@
     "date": "2026-12-28T13:28:56+00:00",
     "image": "https://www.bleepstatic.com/content/hl-images/2026/10/23/Microsoft-Teams-phishing.jpg",
     "category": "General Security",
-    "hot": false
-  },
-  {
-    "id": "942d192cfe85edd4",
-    "source": "Cyber Security News",
-    "title": "Silver Fox Hackers Spread ValleyRAT Malware Through Telegram Phishing Attacks in Belarus",
-    "description": "A Telegram message disguised as an urgent purchase order led to a ValleyRAT infection at an organization in Belarus in October 2026. The message carried a ZIP archive containing a malicious Windows shortcut. Running that shortcut set off a series of downloads that ended with a remote access trojan capable of taking screenshots, running commands, […] The post Silver Fox Hackers Spread ValleyRAT Malware Through Telegram Phishing Attacks in Belarus appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/silver-fox-hackers-2/",
-    "date": "2026-12-28T13:07:48+00:00",
-    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-6ac5127934-Silver-Fox-Hackers-Spread-ValleyRAT-Malware-Through-Telegram-Phishing-Attacks-in-Belarus.webp/Featuredimage",
-    "category": "Malware",
-    "hot": false
-  },
-  {
-    "id": "7c5a57d2fb22088c",
-    "source": "Cyber Security News",
-    "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
-    "description": "New York, United States, December 27th, 2026, CyberNewswire Cryptography Consulting LLC today released the Post-Quantum Transition Guide, a free resource to help organizations plan their migration to post-quantum cryptography. The guide includes a read-only audit prompt and a companion skill for artificial intelligence (AI) coding agents. “What are we sending over the wire today that […] The post Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/post-quantum-cryptography-migration-guide/",
-    "date": "2026-12-28T12:54:49+00:00",
-    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-ac2b96e0d4-Post-Quantum-Cryptography.webp/Featuredimage",
-    "category": "General Security",
-    "hot": false
-  },
-  {
-    "id": "972b1cf70fa66012",
-    "source": "Cyber Security News",
-    "title": "New Android Malware Disguised as File Manager Can Spy Through Cameras and Steal SMS Codes",
-    "description": "A newly identified Android malware sample poses as a File Manager app but can access a phone’s front and rear cameras, watch its screen, and read text messages. The malicious installer, CoreServices.apk, contains a remote access trojan (RAT), a program that lets an operator monitor or control an infected device from elsewhere. The ability to […] The post New Android Malware Disguised as File Manager Can Spy Through Cameras and Steal SMS Codes appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/new-android-malware-disguised-as-file-manager/",
-    "date": "2026-12-28T12:38:20+00:00",
-    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-4a30b32e9c-New-Android-Malware-Disguised-as-File-Manager-Can-Spy-Through-Cameras-and-Steal-SMS-Codes.webp/Featuredimage",
-    "category": "Malware",
-    "hot": false
-  },
-  {
-    "id": "2c70dad16240f3d0",
-    "source": "Cyber Security News",
-    "title": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers",
-    "description": "Security researcher Hyunwoo Kim demonstrated that two previously patched Linux kernel vulnerabilities can be chained to achieve remote code execution (RCE) with root privileges on an older Debian server without logging in. In research published December 24, 2026, Kim showed that a standard Nginx listener on Debian 9.1 “Stretch” was enough to expose the vulnerable […] The post Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/linux-tcp-rce-exploit/",
-    "date": "2026-12-28T12:31:59+00:00",
-    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-74fd47403d-Linux-TCP-RCE-exploit.webp/Featuredimage",
-    "category": "Vulnerability",
     "hot": false
   },
   {
@@ -385,14 +671,14 @@
     "hot": true
   },
   {
-    "id": "7744a46a11032459",
-    "source": "Cyber Security News",
-    "title": "Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected",
-    "description": "WordPress websites faced 15 billion attack requests that Wordfence’s web application firewall blocked or logged in the third quarter of 2026, an increase of 44.3% from the previous quarter. Separately, Wordfence detected malware on about 606,000 sites, up 5.7%. The figures measure different things: one counts requests, including repeat traffic, while the other counts sites […] The post Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/hackers-target-wordpress-websites/",
-    "date": "2026-12-28T12:07:57+00:00",
-    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-72f92f9414-Hackers-Target-WordPress-Websites-With-15-Billion-Attack-Requests_-606_000-Sites-Found-Infected.webp/Featuredimage",
-    "category": "Malware",
+    "id": "3f39f630492f1147",
+    "source": "Schneier on Security",
+    "title": "Backdoor in Debian Linux",
+    "description": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code. This backdoor was added in https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb to fix https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956 , a bug reported by the author of the commit. The bug fix adds support ",
+    "link": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+    "date": "2026-12-28T12:03:41+00:00",
+    "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
+    "category": "General Security",
     "hot": false
   },
   {
@@ -410,33 +696,11 @@
     "id": "493620e3131fb53b",
     "source": "Security Affairs",
     "title": "INTERPOL ‘s Operation HAECHI VII Seizes USD 142 Million, Identifies 5,760 Suspects",
-    "description": "INTERPOL’s HAECHI VII operation identified 5,760 suspects and seized $142 million in assets across 48 countries in five months. INTERPOL just put a number on five months of global policing against online scams, and it’s a big one. Operation HAECHI VII ran from July through November across 48 countries, going after voice phishing, romance scams, […]",
+    "description": "INTERPOL’s HAECHI VII operation identified 5,760 suspects and seized $142 million in assets across 48 countries in five months. INTERPOL just put a number on five months of global policing against online scams, and it’s a big one. Operation HAECHI VII ran from July through November across 48 countries, going after voice phishing, romance scams , sextortion, investment fraud, illegal gambling money laundering, business email compromise and e-commerce fraud. The provisional tally: thousands of suspects identified and well over a hundred million dollars clawed back. “According to provisional resu",
     "link": "https://securityaffairs.com/206725/security/interpol-operation-haechi-vii-seizes-usd-142-million-identifies-5760-suspects.html",
     "date": "2026-12-28T10:52:06+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2020/01/Interpol-Goldfish-Alpha-operation.jpg",
-    "category": "Hacking",
-    "hot": false
-  },
-  {
-    "id": "5626c6b7d64c3407",
-    "source": "Cyber Security News",
-    "title": "New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts",
-    "description": "A Windows infostealer called AmcaStealer poses as a Microsoft system service and bypasses a Chrome security feature designed to protect browser data. First seen on December 4, 2026, the malware can collect saved passwords, session cookies, payment details, and cryptocurrency wallet data. It also tampers with the Discord desktop app, where it can capture new […] The post New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/new-windows-malware/",
-    "date": "2026-12-28T10:51:32+00:00",
-    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-bc342b3ae5-New-Windows-Malware-Bypasses-Chrome-Security-to-Steal-Passwords-and-Hijack-Accounts.webp/Featuredimage",
-    "category": "Malware",
-    "hot": false
-  },
-  {
-    "id": "0c6dd5a2e1c0a417",
-    "source": "Cyber Security News",
-    "title": "Anthropic’s Claude Desktop Quietly Scanned Users’ PCs for Hardware and Security Details",
-    "description": "Anthropic says it has switched off a Claude Desktop experiment that checked computers used by some account holders for signs of abuse. A researcher who examined the app found that the Windows version could gather hardware identifiers, check whether Microsoft Defender and BitLocker were enabled, and count keyboard and mouse activity inside the Claude window. […] The post Anthropic’s Claude Desktop Quietly Scanned Users’ PCs for Hardware and Security Details appeared first on Cyber Security News .",
-    "link": "https://cybersecuritynews.com/claude-desktop-device-check/",
-    "date": "2026-12-28T10:16:23+00:00",
-    "image": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261228-f53d7ce4b4-Claude-Desktop-device-check.webp/Featuredimage",
-    "category": "General Security",
+    "category": "Ransomware",
     "hot": false
   },
   {
@@ -465,12 +729,12 @@
     "id": "e65f43b2f414de6c",
     "source": "Security Affairs",
     "title": "Cyberattacks Put Banks on Alert as AI Accelerates Threats Against Financial Institutions",
-    "description": "AI-powered attacks raise risks for banks, exposing weaknesses in digital services, payment systems and customer data. The latest cybersecurity incidents involving Bank of Cyprus and India’s Axis Bank highlight the growing pressure on the financial sector. Banks face attacks that can disrupt digital services, expose customer information and threaten payment operations. The situation is becoming […]",
+    "description": "AI-powered attacks raise risks for banks, exposing weaknesses in digital services, payment systems and customer data. The latest cybersecurity incidents involving Bank of Cyprus and India’s Axis Bank highlight the growing pressure on the financial sector. Banks face attacks that can disrupt digital services, expose customer information and threaten payment operations. The situation is becoming more challenging as attackers adopt AI-powered tools to automate reconnaissance, identify vulnerabilities and execute intrusions faster. The two incidents reported on December 27 offer clear examples of ",
     "link": "https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html",
     "date": "2026-12-28T09:51:00+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-55.png",
     "category": "AI Security",
-    "hot": false
+    "hot": true
   },
   {
     "id": "c8fc6e55bfb4ed89",
@@ -487,12 +751,12 @@
     "id": "413c07460a46d441",
     "source": "Security Affairs",
     "title": "EZTV Hacked: Hundreds of TV Downloads Swapped for Windows Malware",
-    "description": "Hackers compromised torrent site EZTV, replacing download links with Windows malware that’s barely detected by antivirus tools. If you use EZTV to download TV shows, you should check your downloads folder. The popular BitTorrent site, known to users for nearly 20 years, has been hacked. Attackers replaced working episode links with malicious files designed to […]",
+    "description": "Hackers compromised torrent site EZTV, replacing download links with Windows malware that’s barely detected by antivirus tools. If you use EZTV to download TV shows, you should check your downloads folder. The popular BitTorrent site, known to users for nearly 20 years, has been hacked. Attackers replaced working episode links with malicious files designed to infect Windows computers. “The famous TV show download site EZTV has been compromised. Cybercriminals have replaced many download links with files containing malware designed for Windows computers.” reads the report published by FrenchBre",
     "link": "https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html",
     "date": "2026-12-28T08:19:09+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-54.png",
     "category": "Malware",
-    "hot": false
+    "hot": true
   },
   {
     "id": "46bebcfbbf1399be",
@@ -630,34 +894,23 @@
     "id": "b028ddc35ec42841",
     "source": "Security Affairs",
     "title": "Vodafone UK Contacts 25,000 Customers After Cyberattack",
-    "description": "Vodafone says hackers accessed limited data from fewer than 25,000 UK customers, adding to a wave of cyberattacks hitting British companies. Vodafone is the latest British company to report a cyberattack this December. The telecom operator said hackers accessed parts of its systems on December 22 and obtained information about some of its UK customers. […]",
+    "description": "Vodafone says hackers accessed limited data from fewer than 25,000 UK customers, adding to a wave of cyberattacks hitting British companies. Vodafone is the latest British company to report a cyberattack this December. The telecom operator said hackers accessed parts of its systems on December 22 and obtained information about some of its UK customers. The number affected is small compared with its 30 million customers, but the timing adds to a growing wave of attacks. The telco giant said its communication services were not affected. “The FTSE 100-listed company, which operates the largest mo",
     "link": "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html",
     "date": "2026-12-27T21:57:18+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2014/06/VODAFONE.jpg",
-    "category": "Hacking",
-    "hot": false
+    "category": "Privacy",
+    "hot": true
   },
   {
     "id": "0c9b85aabfb8a894",
     "source": "Security Affairs",
     "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 14",
-    "description": "Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape I’m thrilled to announce the release of my new book! This is a project I’ve devoted a great deal of work and research to, driven by the desire to explore what lies behind cybercrime and how […]",
+    "description": "Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape I’m thrilled to announce the release of my new book! This is a project I’ve devoted a great deal of work and research to, driven by the desire to explore what lies behind cybercrime and how it is evolving into a global industry. The Cybercrime Factory: The New Illegal Industry at the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence What happens behind the scenes of cybercrime? The Cybercrime Factory takes you inside a global illegal industry",
     "link": "https://securityaffairs.com/206653/ai/security-affairs-ai-cybersecurity-newsletter-round-14.html",
     "date": "2026-12-27T19:12:45+00:00",
     "image": "https://securityaffairs.com/wp-content/uploads/2026/09/Security-Affairs-NewsLetter-AI-Cyber.jpg",
     "category": "AI Security",
-    "hot": false
-  },
-  {
-    "id": "2ec813d71aaaace3",
-    "source": "Security Affairs",
-    "title": "Russia Suspected of GPS Spoofing Against Thousands of British Flights",
-    "description": "More than 2,300 UK airline flights faced GPS spoofing in a year, with suspected Russian interference raising concerns over aviation safety. Russia is suspected of GPS spoofing British passenger planes, and the activity has continued for a year without most passengers knowing. Aviation intelligence firm SkAI Data Services has collected the data, now reported by […]",
-    "link": "https://securityaffairs.com/206627/cyber-warfare-2/russia-suspected-of-gps-spoofing-against-thousands-of-british-flights.html",
-    "date": "2026-12-27T17:24:59+00:00",
-    "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-53.png",
-    "category": "General Security",
-    "hot": false
+    "hot": true
   },
   {
     "id": "14915696dffd69ff",
@@ -671,17 +924,6 @@
     "hot": true
   },
   {
-    "id": "75262dfc59761836",
-    "source": "Security Affairs",
-    "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 128",
-    "description": "Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter I’m thrilled to announce the release of my new book! This is a project I’ve devoted a great deal of work and research to, driven by the desire to explore what lies behind cybercrime […]",
-    "link": "https://securityaffairs.com/206609/breaking-news/security-affairs-malware-newsletter-round-128.html",
-    "date": "2026-12-27T16:17:04+00:00",
-    "image": "https://securityaffairs.com/wp-content/uploads/2026/09/securityaffairs-malware-newsletter.jpg",
-    "category": "Malware",
-    "hot": false
-  },
-  {
     "id": "226966ca6ac1c2d9",
     "source": "BleepingComputer",
     "title": "Rogers warns of data breach impacting internet and TV customers",
@@ -691,17 +933,6 @@
     "image": "https://www.bleepstatic.com/content/hl-images/2026/12/27/rogers-header.jpg",
     "category": "Privacy",
     "hot": true
-  },
-  {
-    "id": "085f3f09d8716165",
-    "source": "Security Affairs",
-    "title": "Security Affairs newsletter Round 610 by Pierluigi Paganini – INTERNATIONAL EDITION",
-    "description": "A new round of the weekly Security Affairs newsletter has arrived! Every week, the best security articles from Security Affairs are free in your email box. Enjoy a new round of the weekly SecurityAffairs newsletter, including international press. I’m thrilled to announce the release of my new book! This is a project I’ve devoted a […]",
-    "link": "https://securityaffairs.com/206578/breaking-news/security-affairs-newsletter-round-610-by-pierluigi-paganini-international-edition-2.html",
-    "date": "2026-12-27T14:51:56+00:00",
-    "image": "https://securityaffairs.com/wp-content/uploads/2026/09/securityaffairs-newsletter.jpg",
-    "category": "General Security",
-    "hot": false
   },
   {
     "id": "07c3544978fb55e5",
@@ -734,17 +965,6 @@
     "date": "2026-12-26T15:32:34+00:00",
     "image": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg",
     "category": "Vulnerability",
-    "hot": false
-  },
-  {
-    "id": "2d0de0b1ec84d2ce",
-    "source": "BleepingComputer",
-    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-    "description": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
-    "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-    "date": "2026-12-26T14:31:40+00:00",
-    "image": "https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg",
-    "category": "Hacking",
     "hot": false
   },
   {
@@ -797,7 +1017,7 @@
     "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
     "description": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.",
     "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
-    "date": "2026-12-25T22:01:45+00:00",
+    "date": "2026-12-25T22:01:41+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -834,28 +1054,6 @@
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
     "category": "Vulnerability",
     "hot": true
-  },
-  {
-    "id": "445db1cf4a01efeb",
-    "source": "BleepingComputer",
-    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-    "description": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-    "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-    "date": "2026-12-25T15:21:32+00:00",
-    "image": "",
-    "category": "General Security",
-    "hot": false
-  },
-  {
-    "id": "b7127f32ecce13b9",
-    "source": "SecurityWeek",
-    "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-    "description": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .",
-    "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-    "date": "2026-12-25T12:33:46+00:00",
-    "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
-    "category": "Malware",
-    "hot": false
   },
   {
     "id": "7f4715a4d9ef600e",
@@ -913,21 +1111,10 @@
     "hot": false
   },
   {
-    "id": "760041c2edc41e2c",
-    "source": "BleepingComputer",
-    "title": "Singapore healthcare data breach impacts 1.1 million people",
-    "description": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-    "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-    "date": "2026-12-24T20:35:45+00:00",
-    "image": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg",
-    "category": "AI Security",
-    "hot": true
-  },
-  {
     "id": "2f98b317fa1639dc",
     "source": "CyberScoop",
     "title": "Exposed servers reveal how AI agents are going after the US government",
-    "description": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers. The post Exposed servers reveal how AI agents are going after the US government appeared first on CyberScoop .",
+    "description": "Autonomous AI agents running an open-source hacking framework attacked or probed 51 U.S. government organizations and broke into defense suppliers, according to research published Wednesday by SOCRadar. The company’s Threat Research Unit based its findings on five servers used by attackers that had been left exposed to the internet, which held agent transcripts, custom scripts and stolen data. Across five campaigns recorded on those servers, operators chose the targets while the agents handled scanning, exploitation and documentation. The majority of the activity, which grew over the past two ",
     "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
     "date": "2026-12-24T18:55:23+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296886678-1.jpg",
@@ -938,7 +1125,7 @@
     "id": "9e66494694ca2760",
     "source": "CyberScoop",
     "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
-    "description": "The long-awaited document was signed off by Secretary of Defense Pete Hegseth. The post Pentagon unveils new cyber strategy that highlights AI threats and opportunities appeared first on CyberScoop .",
+    "description": "The post Pentagon unveils new cyber strategy that highlights AI threats and opportunities appeared first on CyberScoop .",
     "link": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
     "date": "2026-12-24T17:36:29+00:00",
     "image": "https://defensescoop.com/wp-content/uploads/sites/8/2023/12/Generative-AI.jpg",
@@ -960,7 +1147,7 @@
     "id": "31058cdcf99471f7",
     "source": "CyberScoop",
     "title": "Trump’s AI task force tells agencies to address risks with existing laws",
-    "description": "The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government. The post Trump’s AI task force tells agencies to address risks with existing laws appeared first on CyberScoop .",
+    "description": "The post Trump’s AI task force tells agencies to address risks with existing laws appeared first on CyberScoop .",
     "link": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
     "date": "2026-12-24T14:56:44+00:00",
     "image": "https://fedscoop.com/wp-content/uploads/sites/5/2026/12/GettyImages-2297764008.jpg",
@@ -1012,45 +1199,12 @@
     "hot": true
   },
   {
-    "id": "2f00eea1ad2fe028",
-    "source": "SecurityWeek",
-    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-    "description": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
-    "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-    "date": "2026-12-24T12:34:14+00:00",
-    "image": "https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg",
-    "category": "Vulnerability",
-    "hot": true
-  },
-  {
-    "id": "4ff59228510c0c4c",
-    "source": "SecurityWeek",
-    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-    "description": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
-    "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-    "date": "2026-12-24T12:25:47+00:00",
-    "image": "https://www.securityweek.com/wp-content/uploads/2024/09/update-patch-exploited.jpeg",
-    "category": "Vulnerability",
-    "hot": false
-  },
-  {
-    "id": "ca41a9589fc28398",
-    "source": "SecurityWeek",
-    "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-    "description": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
-    "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-    "date": "2026-12-24T12:19:04+00:00",
-    "image": "https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg",
-    "category": "Vulnerability",
-    "hot": true
-  },
-  {
     "id": "2e2e432c23571e0e",
     "source": "Schneier on Security",
     "title": "Anthropic’s 222 Cryptography Research Results",
     "description": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, “public-key encryption from symmetric cryptography” repeatedly turns out to mean unrunnable constructions with 2^2^2^2^42,000-bit keys built on broken M",
     "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
-    "date": "2026-12-24T12:07:47+00:00",
+    "date": "2026-12-24T12:07:46+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -1111,28 +1265,6 @@
     "hot": true
   },
   {
-    "id": "6b60c4443ff526b1",
-    "source": "Help Net Security",
-    "title": "Healthcare has the worst record on identity recovery testing",
-    "description": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application identities, API keys and AI agents fall under the category of non-human identities. These accounts and credentials allow applications and automated processes to access services, exchange information and perform tasks across corporate networks. Around … More → The post Healthcare has the worst record on identity recovery t",
-    "link": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
-    "date": "2026-12-24T05:30:29+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/05/14074133/identity-face-1500.webp",
-    "category": "Hacking",
-    "hot": false
-  },
-  {
-    "id": "b11cc35abf63933b",
-    "source": "Help Net Security",
-    "title": "Mobile phishing on employee devices is up 380%",
-    "description": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company’s 2026 Global Mobile Threat Report puts the rise in phishing events detected on employee devices at 380% since January 2025, and the number of devices on which employees clicked malicious links grew 110% in … More → The post Mobile phishing on employee devices is up 380% appeared first on Help Net Security .",
-    "link": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
-    "date": "2026-12-24T05:00:27+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2025/11/17085051/scam-danger-mobile.webp",
-    "category": "Hacking",
-    "hot": false
-  },
-  {
     "id": "59e2de6d58cf0a22",
     "source": "Dark Reading",
     "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
@@ -1180,11 +1312,11 @@
     "id": "1ab0cd95cab2b4fb",
     "source": "CyberScoop",
     "title": "House leaders press financial industry on quantum-era encryption",
-    "description": "Bipartisan leaders of the House Financial Services and Intelligence committees are urging 48 banking, payments, and digital asset trade groups to launch a \"cryptographic sprint\" toward post-quantum encryption. The post House leaders press financial industry on quantum-era encryption appeared first on CyberScoop .",
+    "description": "A bipartisan group of leaders from two House committees overseeing the financial system and intelligence community are calling on financial institutions to speed their transition to post-quantum cryptography. The letter, sent Tuesday, was signed by Reps. French Hill and Rick Crawford, the Arkansas Republicans who chair the House Financial Services and Intelligence committees, and Reps. Maxine Waters of California and Jim Himes of Connecticut, the respective panels’ ranking Democrats. It was sent to 48 trade associations spanning banking, insurance, credit unions, payments and digital assets, a",
     "link": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
     "date": "2026-12-23T18:15:10+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2262195818.jpg",
-    "category": "General Security",
+    "category": "Cyberwarfare",
     "hot": false
   },
   {
@@ -1202,7 +1334,7 @@
     "id": "c875b0dceb952b54",
     "source": "CyberScoop",
     "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
-    "description": "The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them. The post Palo Alto Networks to buy offensive AI security startup Terra Security appeared first on CyberScoop .",
+    "description": "Palo Alto Networks said Wednesday that it intends to acquire Terra Security, an agentic offensive security platform, in order to add offensive testing tools to its defense platform. The companies did not disclose financial terms. Israeli tech outlet Calcalist reported that Palo Alto will pay $550 million for the two-year-old startup. Terra’s product runs swarms of AI agents that probe web applications, APIs, AI systems, cloud services, identity systems and networks. The agents chain individual weaknesses into attack paths and report which ones are actually exploitable. The software can apply t",
     "link": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
     "date": "2026-12-23T16:55:31+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2292613886-1.jpg",
@@ -1292,7 +1424,7 @@
     "title": "Anthropic’s Offer to Fund Biology Research",
     "description": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them. These are hypotheses: things that Claude is suggesting might be true. Unlike mathematics, where AIs can determine truth without consulting the real wor",
     "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
-    "date": "2026-12-23T12:01:42+00:00",
+    "date": "2026-12-23T12:01:00+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -1350,39 +1482,6 @@
     "date": "2026-12-23T10:00:46+00:00",
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
     "category": "Hacking",
-    "hot": false
-  },
-  {
-    "id": "fc00e696718ec053",
-    "source": "Help Net Security",
-    "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
-    "description": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecutors say El Mainy collected more than $6.9 million in ransoms and did not always destroy the stolen data after victims paid. Victims paid to have their … More → The post Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums appeared first on Help Net Security .",
-    "link": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
-    "date": "2026-12-23T09:58:27+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/04/22102933/sentence-1500.webp",
-    "category": "Hacking",
-    "hot": true
-  },
-  {
-    "id": "0315040d1a4b4889",
-    "source": "Help Net Security",
-    "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
-    "description": "Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and handle support tickets, and they connect it to their email, login systems and business applications. The database stored credentials for those connections. Hundreds of customers have reported attempts to exploit them, Ivanti said in its security advisory. “This … More → The post AI-driven attack forces Ivanti to shut down its cloud ITSM platform appeared first o",
-    "link": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
-    "date": "2026-12-23T09:18:19+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/09/25140511/ivanti-2-1500.webp",
-    "category": "AI Security",
-    "hot": false
-  },
-  {
-    "id": "db7815ced6268b4e",
-    "source": "Help Net Security",
-    "title": "Google DeepMind adds security checks between AI agents and their actions",
-    "description": "Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations. An initial rollout is underway in Antigravity’s Auto mode and for code execution in the Gemini app. “The key advance behind our security oversight agent is to invoke AI selectively,” Pushmeet Kohli, Chief Scientist, Google … More → The post Google DeepMind adds security checks between AI agents and t",
-    "link": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
-    "date": "2026-12-23T09:06:57+00:00",
-    "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/06/13142919/google-1500-6.webp",
-    "category": "AI Security",
     "hot": false
   },
   {
@@ -1477,12 +1576,12 @@
     "id": "89af11dfc14b7456",
     "source": "CyberScoop",
     "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
-    "description": "The U.S. Postal Service says it contained an intrusion and kept holiday operations running after a new extortion group known as The Cabal claimed to have stolen internal databases and user records. The post USPS confirms cyberattack after extortion group claims theft of customer, employee data appeared first on CyberScoop .",
+    "description": "The U.S. Postal Service said it investigated and contained a cyberattack after a data theft extortion group calling itself “The Cabal” claimed to have stolen customer, employee and financial data from the agency. In a statement to CyberScoop, the Postal Service said it initiated its “established cybersecurity incident response procedures” upon identifying suspicious activity and “took appropriate steps to investigate, contain, and remediate the activity.” “The incident has been contained, and remediation measures have been implemented,” the agency told CyberScoop, adding that investigators hav",
     "link": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
     "date": "2026-12-22T17:49:30+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-1228095613.jpg",
-    "category": "Ransomware",
-    "hot": false
+    "category": "AI Security",
+    "hot": true
   },
   {
     "id": "957d89555378470a",
@@ -1496,70 +1595,15 @@
     "hot": true
   },
   {
-    "id": "972656634650dfab",
-    "source": "The Hacker News",
-    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-    "description": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
-    "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-    "date": "2026-12-22T17:31:20+00:00",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
-    "category": "Hacking",
-    "hot": false
-  },
-  {
     "id": "bb42846aa435c8fd",
     "source": "CyberScoop",
     "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
-    "description": "The MobileBackup zero-day may have been used in targeted attacks that leveraged spyware. The post Apple patches iPhone flaws, including one suspected in targeted attacks appeared first on CyberScoop .",
+    "description": "Apple’s latest iOS software update addressed three security vulnerabilities, including a zero-day the company said may have been exploited in an extremely sophisticated attack against specific targeted individuals on earlier versions of iOS. The exploited flaw, tracked as CVE-2026-145459, resides in MobileBackup, which handles device backups. Apple said a maliciously crafted SQLite database processed during a backup could run arbitrary code, and that it closed the gap by restricting the folders where such databases are handled. Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab reporte",
     "link": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
     "date": "2026-12-22T17:06:17+00:00",
     "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2305304745.jpg",
     "category": "Malware",
     "hot": true
-  },
-  {
-    "id": "f446016d2fadf320",
-    "source": "CyberScoop",
-    "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
-    "description": "The intruders relied on automated tooling that abused the platform's legitimate functions rather than a known flaw, and Ivanti has not set a date to restore service. The post Ivanti takes ITSM cloud offline after automated attack using AI tools appeared first on CyberScoop .",
-    "link": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
-    "date": "2026-12-22T15:46:05+00:00",
-    "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2025/04/WAWPWY.jpg",
-    "category": "AI Security",
-    "hot": false
-  },
-  {
-    "id": "381226840b68becd",
-    "source": "The Hacker News",
-    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-    "description": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
-    "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-    "date": "2026-12-22T14:53:38+00:00",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg",
-    "category": "AI Security",
-    "hot": false
-  },
-  {
-    "id": "55ff1f1dc7b67645",
-    "source": "The Hacker News",
-    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-    "description": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6",
-    "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-    "date": "2026-12-22T12:01:04+00:00",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1600/gpt-6.2.jpg",
-    "category": "AI Security",
-    "hot": false
-  },
-  {
-    "id": "ad353d551fefe387",
-    "source": "The Hacker News",
-    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-    "description": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
-    "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-    "date": "2026-12-22T12:00:00+00:00",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRct8hniNpVqVPJdZAJ9zTLJF66Tjw58rnBDom-IRm5rDQOpN-_kWIwX0HWpfF_nA27jrwAU_uP32hdLvCJvzpm-bNmKNJrxaQTI6s8vpgS8NWnlOi_bqwdtsG2WRitVTERIofP7BzSDVpdv_XXVzKugOT1zAkOGFXOI09tCLafJXP7SL9X5SZy5jq3fM/s1600/monk.jpg",
-    "category": "AI Security",
-    "hot": false
   },
   {
     "id": "a6554990b2975fc7",
@@ -1571,39 +1615,6 @@
     "image": "https://www.cisa.gov/profiles/cisad8_gov/themes/custom/gesso/dist/images/us_flag_small.png",
     "category": "Vulnerability",
     "hot": false
-  },
-  {
-    "id": "28d943a1238e492f",
-    "source": "The Hacker News",
-    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-    "description": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard",
-    "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-    "date": "2026-12-22T08:51:20+00:00",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg",
-    "category": "Vulnerability",
-    "hot": true
-  },
-  {
-    "id": "d5934dae4095f093",
-    "source": "The Hacker News",
-    "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-    "description": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
-    "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-    "date": "2026-12-22T07:33:08+00:00",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg",
-    "category": "Ransomware",
-    "hot": false
-  },
-  {
-    "id": "127d041696a20499",
-    "source": "The Hacker News",
-    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-    "description": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
-    "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-    "date": "2026-12-22T02:39:40+00:00",
-    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg",
-    "category": "Vulnerability",
-    "hot": true
   },
   {
     "id": "1dcd173c21728afd",
@@ -1620,12 +1631,12 @@
     "id": "8bb2545383ca440f",
     "source": "Krebs on Security",
     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-    "description": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
+    "description": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters , a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google. First emerging in 2020, ShinyHunters has taken credit for hundreds of data breaches that followed a tried-and-true playbook: Gain access to protected databases and threaten to publish the stol",
     "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
     "date": "2026-12-21T23:05:56+00:00",
     "image": "https://krebsonsecurity.com/b-flashpoint/1.png",
     "category": "Ransomware",
-    "hot": false
+    "hot": true
   },
   {
     "id": "9efdcc66517883db",
@@ -1688,7 +1699,7 @@
     "title": "Meta Spies on Muse Conversations",
     "description": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations. Basically, they will use your Muse conversations to target ads. Their announcement talks a lot about putting users in control, but we know how that goes. The ",
     "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-    "date": "2026-12-21T12:02:15+00:00",
+    "date": "2026-12-21T12:02:10+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -1754,7 +1765,7 @@
     "title": "Friday Squid Blogging: Two Hours of Squid",
     "description": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
     "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-    "date": "2026-12-18T22:04:32+00:00",
+    "date": "2026-12-18T22:03:46+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -1820,7 +1831,7 @@
     "title": "AI Used to Recover Shredded Documents",
     "description": "This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many! The way I know this is done is that all the documents are put in a large clear-sided box and blown around, while a strobe-light camera takes photos. That eliminates the step of separating the pieces. I’m sure the model can deal with a few thousand photos as input as well...",
     "link": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-    "date": "2026-12-18T12:02:07+00:00",
+    "date": "2026-12-18T12:01:55+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -1886,7 +1897,7 @@
     "title": "New Cryptanalytic Results Against ECC",
     "description": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek’s comments : If this holds this is a huge result. The constant factor in Zhang’s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard’s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we’d be in “P-256 and secp256k1 are dead” terrain. But the bounds currently hide",
     "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-    "date": "2026-12-17T19:07:22+00:00",
+    "date": "2026-12-17T12:06:30+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -2095,7 +2106,7 @@
     "title": "Hacking the Law",
     "description": "In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of thing, but really interesting. Don’t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers—attorneys and accountants—before use. I’m sure this kind of thing is happening in the basements of large investment banks right",
     "link": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-    "date": "2026-12-16T12:03:36+00:00",
+    "date": "2026-12-16T12:02:57+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "Vulnerability",
     "hot": false
@@ -2115,7 +2126,7 @@
     "id": "9ddb693f20bdae67",
     "source": "Krebs on Security",
     "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-    "description": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
+    "description": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons. The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX , an AI-based auto",
     "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
     "date": "2026-12-16T03:00:29+00:00",
     "image": "https://krebsonsecurity.com/b-spycloud/5.png",
@@ -2216,7 +2227,7 @@
     "title": "AI Recovers Typing from Audio",
     "description": "Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and available to everyone.",
     "link": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-    "date": "2026-12-15T12:04:33+00:00",
+    "date": "2026-12-15T12:03:49+00:00",
     "image": "https://www.schneier.com/wp-content/uploads/2019/10/rss-32px.png",
     "category": "General Security",
     "hot": false
@@ -2467,12 +2478,12 @@
     "id": "15e1acd2e5a0d0b4",
     "source": "Krebs on Security",
     "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-    "description": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
+    "description": "Cryptomus , a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus — currently transitioning to a new brand name “ Enigmoss ” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned. On October 8, the U.K. issued sanctions (PDF) against Cryptomus — previously known as Xeltox Enterprises and",
     "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
     "date": "2026-12-11T13:07:34+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
-    "category": "Malware",
-    "hot": false
+    "image": "https://krebsonsecurity.com/b-flashpoint/5.png",
+    "category": "Ransomware",
+    "hot": true
   },
   {
     "id": "51c731630a1c9da7",
@@ -2552,17 +2563,6 @@
     "hot": false
   },
   {
-    "id": "72bde024568ad659",
-    "source": "WIRED Security",
-    "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-    "description": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
-    "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-    "date": "2026-12-09T13:00:00+00:00",
-    "image": "https://media.wired.com/photos/6b18b5d2e4cdec1f3aeb752f/master/pass/The%20Malware%20Iran%20Used%20to%20Hack%20US%20Water%20Utilities%20Was%20Disruptive,%20Simple,%20and%20Likely%20AI-Coded_v2.jpg",
-    "category": "AI Security",
-    "hot": false
-  },
-  {
     "id": "4fb9499bdfbf9e6a",
     "source": "NIST Cybersecurity",
     "title": "NIST’s International Cybersecurity and Privacy Engagement Update – Looking Back on International Engagement on NIST Frameworks and Guidelines in 2026",
@@ -2577,7 +2577,7 @@
     "id": "d46d8b653e6f7129",
     "source": "Krebs on Security",
     "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-    "description": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+    "description": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes. Shutterstock.com: @awstoys. The closing Patch Tuesday for 2026 addressed at least 1,326 vulnerabilities, including 105 Microsoft rated “critical,” meaning attackers can exploit them to seize remote control over a vulnerable system with little or no help from user",
     "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
     "date": "2026-12-09T00:42:14+00:00",
     "image": "https://krebsonsecurity.com/b-spycloud/5.png",
@@ -2588,21 +2588,21 @@
     "id": "309046af0475b050",
     "source": "Krebs on Security",
     "title": "Lawmakers Probe Data Security at ID Verification Firms",
-    "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
+    "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators. A Nov. 23 letter to top executives a",
     "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
     "date": "2026-12-02T15:17:48+00:00",
     "image": "https://krebsonsecurity.com/b-spycloud/1.png",
-    "category": "Privacy",
+    "category": "Vulnerability",
     "hot": true
   },
   {
     "id": "4356ad4bb7f96097",
     "source": "Krebs on Security",
     "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-    "description": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
+    "description": "The chief technology officer and co-founder of ransomwarehelp.com , a six year old Florida business that claimed to use “advanced cryptographic tools” to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed. A portion of the now-defunct website ransomwarehelp.com. The website RansomwareHelp urged victims “Do not pay the ransom!,” claiming its advanced cryptographic tools could restore 100 percent of data, servers, and",
     "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
     "date": "2026-11-21T00:36:39+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
+    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
     "category": "Ransomware",
     "hot": true
   },
@@ -2610,21 +2610,21 @@
     "id": "f49ac45ba2347d2a",
     "source": "Krebs on Security",
     "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-    "description": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content.",
+    "description": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely , a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC , CNN , Equifax , Ledger and Zoom , was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content. The Zoom.com homepage loading the malicious JavaScript file from Optimi",
     "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
     "date": "2026-11-18T02:52:04+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
+    "image": "https://krebsonsecurity.com/b-flashpoint/1.png",
     "category": "Malware",
-    "hot": false
+    "hot": true
   },
   {
     "id": "7b786637e9721c40",
     "source": "Krebs on Security",
     "title": "Who Runs the Ransomware Group Qilin?",
-    "description": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
+    "description": "The cybercrime group Qilin has emerged as the world’s most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia. Operating since September 2022, the Russia-based ransomware group Qilin is the currently the most industrious ransomware-as-a-service gang, according to a report (PDF) this month by the cybersecurity firm NCC Group",
     "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
     "date": "2026-11-11T18:06:01+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
+    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
     "category": "Ransomware",
     "hot": true
   },
@@ -2632,22 +2632,22 @@
     "id": "ceb4e568e77f3a77",
     "source": "Krebs on Security",
     "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-    "description": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
+    "description": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month’s Patch Tuesday addresses 63 critical flaws — including a zero-day in Microsoft Outlook — and comes amid important security updates from other software makers, including Adobe , Apple , Google and Mozilla . Image: Shutterstock.com. Diorama by @zepp1969. November’s patch release from Redmond tackles 1,093 vulnerabilities, fixing 63 “critical” flaws that can be exploited to seize control over a Windows system with li",
     "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
     "date": "2026-11-10T21:55:03+00:00",
-    "image": "https://krebsonsecurity.com/b-spycloud/5.png",
-    "category": "Vulnerability",
+    "image": "https://krebsonsecurity.com/b-spycloud/1.png",
+    "category": "AI Security",
     "hot": true
   },
   {
     "id": "7429da20a1be973e",
     "source": "Krebs on Security",
     "title": "Want to Rent an Internet Address at the White House?",
-    "description": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
+    "description": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder’s web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016. The security firm Layer3 Intel said it detected multiple residential proxy nodes beaconing out from the internet address network reserved for the Executive Office of the President ( AS2650 ). Layer3 said the proxy ",
     "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
     "date": "2026-11-05T04:36:17+00:00",
     "image": "https://krebsonsecurity.com/b-spycloud/1.png",
-    "category": "Hacking",
+    "category": "AI Security",
     "hot": false
   },
   {
